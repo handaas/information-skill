@@ -27,10 +27,53 @@ from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 from common import REPORT_BANNER, REPORT_TYPE, attach_pagination, call_tool_once, collect_detail_pages, die, json_dumps, load_json_file, paid_call_scope, print_json
 import mcp_client
+from info_conclusions import synthesize_info_conclusions
 from semantic_review import prepare_draft
 from render_report import render_html, render_markdown, html_to_pdf
+from info_feed_model import build_info_feed_model
+from info_hygiene import clean_info_payload, summarize_info_hygiene
+from info_forensics import build_info_forensics
+from info_cross_probe import probe_intelligence_consistency
+from deliver_info_digest import write_info_digest_markdown
+from deliver_info_workbook import build_info_workbook
+from deliver_info_feed import write_info_feed_html
 
 SAMPLE_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "report.example.json"
+
+
+def _safe_filename(name: str) -> str:
+    cleaned = re.sub(r'[\\/:*?"<>|\s]+', "_", str(name or "").strip()).strip("_")
+    return (cleaned or "目标资讯")[:40]
+
+
+def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> List[Dict[str, str]]:
+    """Produce Digest Brief (.md), Multi-Feed Workbook (.xlsx) & Feed Explorer (.html)."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    subject = payload.get("subject") or {}
+    ds = payload.get("data_source") or {}
+    en = ds.get("enabled_modules") or {}
+    deep_on = bool(en.get("deep_probe_enabled", True))
+    core = payload.setdefault("core_analysis", {})
+    if "info_feed" not in core:
+        core["info_feed"] = build_info_feed_model(payload, dry_run=bool(ds.get("dry_run")))
+    if "info_forensics" not in core:
+        core["info_forensics"] = build_info_forensics(
+            payload, dry_run=bool(ds.get("dry_run")), deep_probe_enabled=deep_on
+        )
+    safe_name = _safe_filename(str(subject.get("enterprise") or subject.get("match_raw") or "目标资讯"))
+    md_path = out_dir / f"多源情报与舆论晨报_{safe_name}.md"
+    xlsx_path = out_dir / f"多源资讯与共现台账_{safe_name}.xlsx"
+    html_path = out_dir / f"多源资讯监测与共现看板_{safe_name}.html"
+    write_info_digest_markdown(payload, md_path)
+    build_info_workbook(payload, xlsx_path)
+    write_info_feed_html(payload, html_path)
+    deliverables = [
+        {"kind": "digest_md", "title": "多源情报与舆论晨报（Markdown）", "path": str(md_path)},
+        {"kind": "xlsx", "title": "多源资讯与共现台账（Excel）", "path": str(xlsx_path)},
+        {"kind": "feed_html", "title": "多源资讯监测与共现追踪看板（HTML）", "path": str(html_path)},
+    ]
+    payload["deliverables"] = deliverables
+    return deliverables
 
 # Information MCP tools.
 T_SEARCH = "information_search"
@@ -783,9 +826,26 @@ def build_dry_run_payload(raw: str, keyword_type: str, opts: Mapping[str, Any]) 
         subject["matchKeyword"] = subject_sample["enterprise"]
     if subject_sample.get("resolve_reason"):
         subject["resolve_reason"] = subject_sample["resolve_reason"]
-    core = sample.get("core_analysis") or {}
+    core = copy.deepcopy(sample.get("core_analysis") or {})
+    audits: List[Dict[str, Any]] = []
+    for k, lbl in (("company_news", "企业资讯(样例)"), ("industry_news", "行业资讯(样例)"), ("topic_news", "主题资讯(样例)")):
+        if isinstance(core.get(k), list):
+            cleaned_ch, aud_ch = clean_info_payload(core[k], dataset=lbl)
+            core[k] = cleaned_ch
+            audits.append(aud_ch)
+    data_hygiene, reprint_map = summarize_info_hygiene(audits)
     metrics = sample.get("metrics") or []
-    return apply_content_review(_assemble(subject, core, metrics, dry_run=True, opts=opts))
+    report = apply_content_review(_assemble(subject, core, metrics, dry_run=True, opts=opts))
+    deep_on = bool(opts.get("deep_probe", True))
+    report.setdefault("data_source", {})["data_hygiene"] = data_hygiene
+    report["data_source"]["enabled_modules"] = {"deep_probe_enabled": deep_on}
+    report.setdefault("core_analysis", {})["info_forensics"] = build_info_forensics(
+        report,
+        reprint_map=reprint_map,
+        dry_run=True,
+        deep_probe_enabled=deep_on,
+    )
+    return synthesize_info_conclusions(report)
 
 
 # --------------------------------------------------------------------------- #
@@ -957,7 +1017,15 @@ def _search_args_for(keyword: str, opts: Mapping[str, Any], page_size: int) -> D
 
 
 @paid_call_scope
-def build_payload(raw: str, keyword_type: str, opts: Mapping[str, Any], max_pages: int = 1) -> Dict[str, Any]:
+def build_payload(
+    raw: str,
+    keyword_type: str,
+    opts: Mapping[str, Any],
+    max_pages: int = 1,
+    *,
+    deep_probe: bool = False,
+    probe_top: int = 10,
+) -> Dict[str, Any]:
     if isinstance(max_pages, bool) or not isinstance(max_pages, int) or max_pages < 1:
         raise ValueError("max_pages 必须为正整数")
     resolved = resolve_enterprise_name(raw)
@@ -1003,7 +1071,8 @@ def build_payload(raw: str, keyword_type: str, opts: Mapping[str, Any], max_page
     # information_topic 与 information_search 复用同一上游产品（6a60928a935bb6a5c6bbd68f）
     # 且参数完全一致（matchKeyword/pubDate/pageIndex/pageSize）→ 复用已付费检索结果，不重复计费。
     topic_args = _search_args_for(raw, opts, page_size)
-    if topic_args == industry_args:
+    reused_topic = topic_args == industry_args
+    if reused_topic:
         topic_news = industry_news
     else:
         topic_news = collect_detail_pages(
@@ -1012,6 +1081,21 @@ def build_payload(raw: str, keyword_type: str, opts: Mapping[str, Any], max_page
             max_pages=max_pages,
         )
     topic_total = _safe_total(topic_news) if isinstance(topic_news, dict) else None
+
+    # First-step MCP data hygiene: collapse syndicated duplicates per channel with reprint count preserved
+    hygiene_audits: List[Dict[str, Any]] = []
+    if not _is_api_error(company_news):
+        company_news, h_co = clean_info_payload(company_news, dataset="企业资讯")
+        hygiene_audits.append(h_co)
+    if not _is_api_error(industry_news):
+        industry_news, h_ind = clean_info_payload(industry_news, dataset="全文/行业资讯")
+        hygiene_audits.append(h_ind)
+    if reused_topic:
+        topic_news = industry_news
+    elif not _is_api_error(topic_news):
+        topic_news, h_top = clean_info_payload(topic_news, dataset="主题跟踪资讯")
+        hygiene_audits.append(h_top)
+    data_hygiene, reprint_map = summarize_info_hygiene(hygiene_audits)
 
     subject = build_subject(raw, resolved, keyword_type, opts)
     core_opts = {**opts, "enterprise": enterprise}
@@ -1023,7 +1107,21 @@ def build_payload(raw: str, keyword_type: str, opts: Mapping[str, Any], max_page
         {"企业资讯": company_news, "企业资讯监控": monitor_stats, "资讯全文检索": industry_news, "资讯主题跟踪": topic_news},
     )
     report = apply_content_review(report)
-    return attach_pagination(report, {"企业资讯": company_news, "资讯全文检索": industry_news, "资讯主题跟踪": topic_news})
+    report = attach_pagination(report, {"企业资讯": company_news, "资讯全文检索": industry_news, "资讯主题跟踪": topic_news})
+
+    probe_res: Optional[Dict[str, Any]] = None
+    if deep_probe and probe_top > 0 and enterprise:
+        probe_res = probe_intelligence_consistency(enterprise)
+    report.setdefault("core_analysis", {})["info_forensics"] = build_info_forensics(
+        report,
+        reprint_map=reprint_map,
+        probe_result=probe_res,
+        dry_run=False,
+        deep_probe_enabled=bool(deep_probe),
+    )
+    report.setdefault("data_source", {})["data_hygiene"] = data_hygiene
+    report["data_source"]["enabled_modules"] = {"deep_probe_enabled": bool(deep_probe)}
+    return synthesize_info_conclusions(report)
 
 
 # --------------------------------------------------------------------------- #
@@ -1044,6 +1142,9 @@ def main() -> None:
     parser.add_argument("--output", help="输出 JSON 路径；省略则打印到 stdout")
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
+    parser.add_argument("--probe-top", type=int, default=10, help="L4跨经营/风控MCP情报一致性核验上限参数（默认10）")
+    parser.add_argument("--no-deep-probe", action="store_true", help="禁用L4跨经营/风控MCP情报一致性交叉验证（交付物自动隐藏对应板块与章节）")
+    parser.add_argument("--no-deliverables", action="store_true", help="跳过生成晨报 Markdown、Excel 与追踪看板 HTML")
     args = parser.parse_args()
 
     opts = {
@@ -1052,6 +1153,7 @@ def main() -> None:
         "sentiment": args.sentiment,
         "view": args.view,
         "page_size": args.page_size,
+        "deep_probe": not args.no_deep_probe,
     }
 
     if not args.dry_run:
@@ -1061,15 +1163,31 @@ def main() -> None:
     if args.dry_run:
         payload = build_dry_run_payload(args.enterprise, args.keyword_type, opts)
     else:
-        payload = build_payload(args.enterprise, args.keyword_type, opts, args.max_pages)
+        payload = build_payload(
+            args.enterprise,
+            args.keyword_type,
+            opts,
+            args.max_pages,
+            deep_probe=not args.no_deep_probe,
+            probe_top=max(0, args.probe_top),
+        )
 
     payload = prepare_draft(payload)
+
+    if not args.no_deliverables:
+        deliv_dir = None
+        if args.report_output:
+            deliv_dir = pathlib.Path(args.report_output).expanduser().parent
+        elif args.output:
+            deliv_dir = pathlib.Path(args.output).expanduser().parent
+        if deliv_dir is not None:
+            generate_deliverables(payload, deliv_dir)
 
     if args.output:
         out = pathlib.Path(args.output).expanduser()
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json_dumps(payload, pretty=True), encoding="utf-8")
-        print_json({"ok": True, "json": str(out), "dry_run": args.dry_run})
+        print_json({"ok": True, "json": str(out), "dry_run": args.dry_run, "deliverables": payload.get("deliverables", [])})
     else:
         print_json(payload)
 

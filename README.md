@@ -156,6 +156,20 @@ python scripts/compose_report.py \
 
 HTML 打开时先显示生成期内嵌的静态 SVG 图表，无需 JavaScript；允许 JavaScript 时再以 ECharts 增强 tooltip、图例等交互，交互失败仍保留静态图表。静态优先渲染不保证会剥离 SVG / 图片或只展示 HTML 源码的平台能显示图表。
 
+<!-- DOMAIN_DELIVERABLES_README_DOC -->
+### 领域原生交付物（Multi-Format Deliverables）
+
+除标准 `report.html` / `report.md` / `report.json` 外，默认还在同一输出目录自动生成贴合本领域工作流的高价值交付件：
+
+| 文件 | 说明 |
+| --- | --- |
+| `多源情报与舆论晨报_<主体>.md` | 适合直接分发或归档的 Markdown 多源情报晨报 |
+| `多源资讯与共现台账_<主体>.xlsx` | 3-Sheet 资讯台账（情报摘要总览 / 企业与关联方动态 / 行业与专题资讯） |
+| `多源资讯监测与共现看板_<主体>.html` | 纯离线交互多源资讯监测与共现追踪看板（高频共现条形图 + 关键词筛选 + 静态 `<svg>` 保底），零外部 CDN |
+
+- 依赖扩展：`openpyxl`；可在命令行附加 `--no-deliverables` 仅输出基础 HTML/MD/JSON。
+- **核验与边界**：资讯共现仅反映同篇/同期检索出现频次，不推断股权控制或业务供货关系；`--search` 模式不自动归属特定企业。
+
 ### 重渲染已有 JSON
 
 不重新调用 MCP，直接从已有 JSON 重渲染：
