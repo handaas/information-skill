@@ -134,7 +134,7 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
     if deep_on:
         cc = forensics.get("consistency_check") or {}
         if cc:
-            kpi_rows.append(["L4 情报一致性验证", cc.get("verdict", "-"), "跨企业经营（融资/动向）与风控（评分/诉讼）MCP 核验"])
+            kpi_rows.append(["L4 情报一致性验证", cc.get("verdict", "-"), "企业经营动向与司法风控交叉核验"])
     r = _table(ws1, r + 1, ["指标名称", "当前值", "口径说明"], kpi_rows, [26, 26, 56], wrap_cols={3})
 
     ws1.cell(r, 1, "二、L3 情报主题聚类与媒体权威分层").font = _SEC_FONT
@@ -200,22 +200,22 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
 
     # Sheet 4 (Opt-in): L4 跨MCP情报一致性核验 — skipped completely when --no-deep-probe
     if deep_on:
-        ws4 = wb.create_sheet("跨MCP情报一致性核验")
+        ws4 = wb.create_sheet("情报一致性核验(L4)")
         cc = forensics.get("consistency_check") or {}
         r4 = _banner(
             ws4,
             4,
-            f"{model['subject_name']} · L4 跨企业经营与风控 MCP 情报一致性交叉验证",
+            f"{model['subject_name']} · L4 经营动向与司法风控情报一致性交叉验证",
             f"一致性结论：{cc.get('verdict', '-')}（对照融资历程、经营动向标签与司法风险底盘）",
         )
         chk_rows = [[c["dimension"], c["media_signal"], c["cross_mcp_fact"], c["status"]] for c in (cc.get("checks") or [])]
         _table(
             ws4, r4,
-            ["核验维度", "媒体情报侧信号", "跨经营/风控 MCP 事实", "一致性判定"],
+            ["核验维度", "媒体情报侧信号", "经营与风控对照事实", "一致性判定"],
             chk_rows,
             [24, 28, 48, 18],
             wrap_cols={2, 3}, center_cols={4},
-            empty_msg="当前为纯关键词/主题模式或跨 MCP 暂未返回企业对照记录。",
+            empty_msg="当前为纯关键词/主题模式或经营与风控维度暂未返回企业对照记录。",
         )
         ws4.freeze_panes = "A5"
 

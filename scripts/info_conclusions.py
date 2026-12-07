@@ -250,7 +250,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
         det = "；".join(f"{c.get('dimension')}({c.get('media_signal')} vs {c.get('cross_mcp_fact')})" for c in chks[:2]) if isinstance(chks, list) and chks else ""
         out.append(_mk(
             "中关注" if any(k in str(cc.get("verdict") or "") for k in ("背离", "预警", "高")) else "核心发现",
-            conf, cs, "L4跨MCP情报一致性校验",
+            conf, cs, "L4情报一致性交叉核验",
             f"{cc.get('verdict', '跨源校验')}：{det or '已完成舆论与经营/风控交叉核验'}",
             "交叉比对新闻舆论热度与风险/经营实采指标",
             "针对舆论热点与经营/风控底盘背离的线索开展人工原文抽核",

@@ -49,7 +49,7 @@ def render_info_digest_markdown(payload: Mapping[str, Any]) -> str:
     if deep_on:
         cc = forensics.get("consistency_check") or {}
         if cc:
-            lines.append(f"| L4 情报一致性核验 | {cc.get('verdict', '-')} | 跨企业经营（融资/动向）与风控（评分/诉讼）MCP 交叉验证 |")
+            lines.append(f"| L4 情报一致性核验 | {cc.get('verdict', '-')} | 企业经营动向与司法风控交叉验证 |")
     lines.append("")
     for d in model.get("disclosures") or []:
         lines.append(f"- **边界声明**：{d}")
@@ -87,16 +87,16 @@ def render_info_digest_markdown(payload: Mapping[str, Any]) -> str:
     # Chapter 四 (Opt-in): STRICTLY omitted when deep_on=False (Chapters 一、二、三 stay cleanly numbered)
     if deep_on:
         cc = forensics.get("consistency_check") or {}
-        lines.extend(["", "## 四、跨经营与风控 MCP 情报一致性交叉验证", ""])
+        lines.extend(["", "## 四、经营动向与司法风控情报一致性交叉验证", ""])
         if cc.get("checks"):
             lines.append(f"- **核验结论**：{cc.get('verdict', '-')}")
             lines.append("")
-            lines.append("| 核验维度 | 媒体情报侧信号 | 跨经营/风控 MCP 事实 | 一致性判定 |")
+            lines.append("| 核验维度 | 媒体情报侧信号 | 经营与风控对照事实 | 一致性判定 |")
             lines.append("|---|---|---|---|")
             for chk in cc["checks"]:
                 lines.append(f"| {chk['dimension']} | {chk['media_signal']} | {chk['cross_mcp_fact']} | {chk['status']} |")
         else:
-            lines.append("- 当前为纯关键词/主题模式或目标企业跨 MCP 暂未返回对照记录。")
+            lines.append("- 当前为纯关键词/主题模式或目标企业经营与风控维度暂未返回对照记录。")
 
     lines.append("")
     return "\n".join(lines)

@@ -278,7 +278,7 @@ def build_info_forensics(
     if not deep_probe_enabled:
         consistency: Dict[str, Any] = {}
     elif probe_result is not None:
-        consistency = _evaluate_consistency(probe_result, topic_counts) if probe_result.get("probed") else {"verdict": "跨MCP暂不可用", "checks": [], "trend_tags": [], "probe": dict(probe_result)}
+        consistency = _evaluate_consistency(probe_result, topic_counts) if probe_result.get("probed") else {"verdict": "暂未返回对照记录", "checks": [], "trend_tags": [], "probe": dict(probe_result)}
     elif dry_run and subject_type != "topic":
         consistency = _evaluate_consistency(_build_dry_run_consistency_probe(enterprise), topic_counts)
     else:

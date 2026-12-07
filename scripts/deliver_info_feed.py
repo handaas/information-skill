@@ -110,7 +110,7 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
         for k in kpis
     )
     disc_html = '<div class="notice">' + "".join(f'<div>• {_esc(d)}</div>' for d in model.get("disclosures") or []) + "</div>"
-    hygiene_bar = f'<div class="hygiene-bar"><strong>MCP 首步数据质检（同题转载归并）：</strong>{_esc(hygiene_text)}</div>' if hygiene_text else ""
+    hygiene_bar = f'<div class="hygiene-bar"><strong>首步数据核查（同题转载归并）：</strong>{_esc(hygiene_text)}</div>' if hygiene_text else ""
 
     # L3 Forensics Card: Topic Clusters + Media Tiers + Propagation Ranking
     topic_chips = "".join(
@@ -145,12 +145,12 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
             for c in (cc.get("checks") or [])
         )
         if chk_trs:
-            l4_body = f'<table><thead><tr><th>核验维度</th><th>媒体侧信号</th><th>跨经营/风控 MCP 事实</th><th>判定</th></tr></thead><tbody>{chk_trs}</tbody></table>'
+            l4_body = f'<table><thead><tr><th>核验维度</th><th>媒体侧信号</th><th>经营与风控对照事实</th><th>判定</th></tr></thead><tbody>{chk_trs}</tbody></table>'
         else:
-            l4_body = '<p style="margin:0;color:var(--muted);font-size:12.5px;">当前为纯关键词/主题模式或跨 MCP 暂未返回企业对照记录。</p>'
+            l4_body = '<p style="margin:0;color:var(--muted);font-size:12.5px;">当前为纯关键词/主题模式或经营与风控维度暂未返回企业对照记录。</p>'
         l4_html = (
             '<div class="card">'
-            f'<div class="panel-title">L4 跨企业经营/风控 MCP 情报一致性核验：{_esc(cc.get("verdict", "待对照"))}</div>'
+            f'<div class="panel-title">L4 经营与风控情报一致性核验：{_esc(cc.get("verdict", "待对照"))}</div>'
             f'{l4_body}</div>'
         )
 
