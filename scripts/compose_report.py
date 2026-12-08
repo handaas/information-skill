@@ -546,7 +546,7 @@ def build_core_analysis(
     }
 
     sections = [
-        {"key": "company_news_statistics", "title": "企业资讯统计", "kind": "kv", "note": "情感分布（正/负/中/未知）；情感为上游模型标签"},
+        {"key": "company_news_statistics", "title": "企业资讯统计", "kind": "kv", "note": "情感分布（正/负/中/未知）；情感为风险/舆情模型标签"},
         {"key": "sentiment_dist", "title": "资讯情感分布", "kind": "donut", "note": "按情感类别统计资讯数量占比",
          "chart": {"name": "情感", "value": "数量"}, "columns": [("情感", "情感"), ("数量", "数量")]},
         {"key": "sentiment_trend", "title": "舆情情感趋势", "kind": "multi_line", "note": "按月份统计情感分布",
@@ -731,7 +731,7 @@ def build_insights(subject: Mapping[str, Any], core: Mapping[str, Any], metrics:
             insights.append({
                 "feature": "资讯声量月度变化",
                 "evidence": f"声量峰值出现在“{ta['peak_period']}”（{ta['peak_value']:.0f} 条）；{ta['compare_period']} 与 {ta['base_period']} 相比，{ta.get('yoy') or ta['direction']}{extra}。",
-                "interpretation": "该变化仅描述上游返回的月度样本条数，样本量小时波动很大；不能单独解释为关注度上升或话题冷却。",
+                "interpretation": "该变化仅描述公开登记记录的月度样本条数，样本量小时波动很大；不能单独解释为关注度上升或话题冷却。",
             })
 
     # 4. 负面趋势研判（负面声量走向）
@@ -742,7 +742,7 @@ def build_insights(subject: Mapping[str, Any], core: Mapping[str, Any], metrics:
             insights.append({
                 "feature": "负面标签月度变化",
                 "evidence": f"负面标签峰值出现在“{nta['peak_period']}”（{nta['peak_value']:.0f} 条）；{nta['compare_period']} 与 {nta['base_period']} 相比，{nta.get('yoy') or nta['direction']}{extra}。",
-                "interpretation": "负面条数变化仅描述上游情感标签的月度样本；下降原因无法由数量判断，仍需核验事件、时间窗口与转载去重。",
+                "interpretation": "负面条数变化仅描述情感模型标签的月度样本；下降原因无法由数量判断，仍需核验事件、时间窗口与转载去重。",
             })
 
     # 企业资讯与全文检索使用不同产品、查询范围和时间口径，禁止相除派生份额。
@@ -1152,8 +1152,8 @@ def main() -> None:
     parser.add_argument("--output", help="输出 JSON 路径；省略则打印到 stdout")
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
-    parser.add_argument("--probe-top", type=int, default=10, help="L4跨经营/风控MCP情报一致性核验上限参数（默认10）")
-    parser.add_argument("--no-deep-probe", action="store_true", help="禁用L4跨经营/风控MCP情报一致性交叉验证（交付物自动隐藏对应板块与章节）")
+    parser.add_argument("--probe-top", type=int, default=10, help="经营与风险交叉核对上限参数（默认10）")
+    parser.add_argument("--no-deep-probe", action="store_true", help="禁用经营与风险交叉核对（交付物自动省略对应板块与章节）")
     parser.add_argument("--no-deliverables", action="store_true", help="跳过生成晨报 Markdown、Excel 与追踪看板 HTML")
     args = parser.parse_args()
 

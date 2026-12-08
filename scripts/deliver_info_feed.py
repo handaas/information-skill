@@ -98,11 +98,11 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
     fk = forensics.get("summary_kpis") or {}
     td = forensics.get("temporal_density") or {}
     kpis = list(model.get("kpis") or [])
-    kpis.append({"label": "L3 核心主题 / 权威媒体", "value": f"{fk.get('authority_media_share', '-')}", "hint": f"主主题：{fk.get('top_topic', '-')} ｜ 7/30/90d：{td.get('last_7d', 0)}/{td.get('last_30d', 0)}/{td.get('last_90d', 0)}"})
+    kpis.append({"label": "核心主题 / 权威媒体", "value": f"{fk.get('authority_media_share', '-')}", "hint": f"主主题：{fk.get('top_topic', '-')} ｜ 7/30/90d：{td.get('last_7d', 0)}/{td.get('last_30d', 0)}/{td.get('last_90d', 0)}"})
     if deep_on:
         cc = forensics.get("consistency_check") or {}
         if cc:
-            kpis.append({"label": "L4 情报一致性核验", "value": str(cc.get("verdict", "-")), "hint": "跨经营动向/融资与风控诉讼交叉验证"})
+            kpis.append({"label": "经营与风险交叉核对", "value": str(cc.get("verdict", "-")), "hint": "跨经营动向/融资与风控诉讼交叉验证"})
     kpi_html = "".join(
         f'<div class="kpi"><div class="kl">{_esc(k["label"])}</div>'
         f'<div class="kv">{_esc(k["value"])}</div>'
@@ -127,7 +127,7 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
     ) or '<tr><td colspan="5" style="color:#64748b;">暂无传播排行样本。</td></tr>'
     l3_html = (
         '<div class="card">'
-        f'<div class="panel-title">L3 情报主题聚类、媒体权威分层与传播排行（时间密度：{_esc(td.get("status", "-"))}）</div>'
+        f'<div class="panel-title">情报主题聚类、媒体权威分层与传播排行（时间密度：{_esc(td.get("status", "-"))}）</div>'
         f'<div style="margin-bottom:10px;">{topic_chips}</div>'
         '<table><thead><tr><th>标题</th><th>主题归类</th><th>媒体层级</th><th>转载数</th><th>日期</th></tr></thead>'
         f'<tbody>{prop_trs}</tbody></table></div>'
@@ -150,7 +150,7 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
             l4_body = '<p style="margin:0;color:var(--muted);font-size:12.5px;">当前为纯关键词/主题模式或经营与风控维度暂未返回企业对照记录。</p>'
         l4_html = (
             '<div class="card">'
-            f'<div class="panel-title">L4 经营与风控情报一致性核验：{_esc(cc.get("verdict", "待对照"))}</div>'
+            f'<div class="panel-title">经营与风控交叉核对：{_esc(cc.get("verdict", "待对照"))}</div>'
             f'{l4_body}</div>'
         )
 

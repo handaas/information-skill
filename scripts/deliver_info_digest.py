@@ -45,11 +45,11 @@ def render_info_digest_markdown(payload: Mapping[str, Any]) -> str:
     ])
     for k in model.get("kpis") or []:
         lines.append(f"| {k['label']} | {k['value']} | {k['hint']} |")
-    lines.append(f"| L3 核心主题 / 权威媒体占比 | {fk.get('top_topic', '-')} / {fk.get('authority_media_share', '-')} | 近7/30/90天曝光：{td.get('last_7d', 0)} / {td.get('last_30d', 0)} / {td.get('last_90d', 0)} 篇（{td.get('status', '-')}） |")
+    lines.append(f"| 核心主题 / 权威媒体占比 | {fk.get('top_topic', '-')} / {fk.get('authority_media_share', '-')} | 近7/30/90天曝光：{td.get('last_7d', 0)} / {td.get('last_30d', 0)} / {td.get('last_90d', 0)} 篇（{td.get('status', '-')}） |")
     if deep_on:
         cc = forensics.get("consistency_check") or {}
         if cc:
-            lines.append(f"| L4 情报一致性核验 | {cc.get('verdict', '-')} | 企业经营动向与司法风控交叉验证 |")
+            lines.append(f"| 经营与风险交叉核对 | {cc.get('verdict', '-')} | 企业经营动向与司法风控交叉验证 |")
     lines.append("")
     for d in model.get("disclosures") or []:
         lines.append(f"- **边界声明**：{d}")
@@ -61,7 +61,7 @@ def render_info_digest_markdown(payload: Mapping[str, Any]) -> str:
     else:
         lines.append("- 当前查询未返回企业主体资讯明细。")
 
-    lines.extend(["", "## 二、L3 情报主题聚类、权威媒体与传播排行", ""])
+    lines.extend(["", "## 二、情报主题聚类、权威媒体与传播排行", ""])
     clusters = list(forensics.get("topic_clusters") or [])
     if clusters:
         lines.append("- **主题分布**：" + "、".join(f"{c['topic']}（{c['unique_count']}篇/含转载{c['total_mentions']}次）" for c in clusters[:6]))

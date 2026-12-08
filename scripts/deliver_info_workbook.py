@@ -126,18 +126,18 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
     ws1.title = "情报摘要总览"
     sub1 = f"生成时间：{model['generated_at']} | 跨产品条目独立口径" + (f" | 质检：{hygiene_text}" if hygiene_text else "")
     r = _banner(ws1, 3, f"{model['subject_name']} · 多源资讯监测、主题聚类与共现总览", sub1)
-    ws1.cell(r, 1, "一、核心指标与 L3/L4 情报态势").font = _SEC_FONT
+    ws1.cell(r, 1, "一、核心指标与情报态势").font = _SEC_FONT
     fk = forensics.get("summary_kpis") or {}
     td = forensics.get("temporal_density") or {}
     kpi_rows = [[k["label"], k["value"], k["hint"]] for k in model["kpis"]]
-    kpi_rows.append(["L3 核心情报主题 / 权威媒体", f"{fk.get('top_topic', '-')} / {fk.get('authority_media_share', '-')}", f"近7/30/90天曝光 {td.get('last_7d', 0)}/{td.get('last_30d', 0)}/{td.get('last_90d', 0)} 篇（{td.get('status', '-')}）"])
+    kpi_rows.append(["核心情报主题 / 权威媒体", f"{fk.get('top_topic', '-')} / {fk.get('authority_media_share', '-')}", f"近7/30/90天曝光 {td.get('last_7d', 0)}/{td.get('last_30d', 0)}/{td.get('last_90d', 0)} 篇（{td.get('status', '-')}）"])
     if deep_on:
         cc = forensics.get("consistency_check") or {}
         if cc:
-            kpi_rows.append(["L4 情报一致性验证", cc.get("verdict", "-"), "企业经营动向与司法风控交叉核验"])
+            kpi_rows.append(["经营与风险交叉核对", cc.get("verdict", "-"), "企业经营动向与司法风控交叉核验"])
     r = _table(ws1, r + 1, ["指标名称", "当前值", "口径说明"], kpi_rows, [26, 26, 56], wrap_cols={3})
 
-    ws1.cell(r, 1, "二、L3 情报主题聚类与媒体权威分层").font = _SEC_FONT
+    ws1.cell(r, 1, "二、情报主题聚类与媒体权威分层").font = _SEC_FONT
     l3_rows = (
         [["主题聚类", c["topic"], f"独立 {c['unique_count']} 篇 / 含转载 {c['total_mentions']} 次"] for c in (forensics.get("topic_clusters") or [])]
         + [["媒体层级", t["tier"], f"{t['count']} 篇（约 {t['share_pct']}%）"] for t in (forensics.get("media_tiers") or [])]
@@ -156,7 +156,7 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
     r2 = _banner(ws2, 6, f"{model['subject_name']} · 传播排行、企业主体资讯与共现实体", f"企业资讯样本 {len(model['company_rows'])} 条 | 共现关联实体 {len(model['related_enterprises'])} 个")
     prop = list(forensics.get("propagation_ranking") or [])
     if prop:
-        ws2.cell(r2, 1, "一、多媒转载传播排行（L3 折叠同题后保留精确转载数）").font = _SEC_FONT
+        ws2.cell(r2, 1, "一、多媒转载传播排行（折叠同题后保留精确转载数）").font = _SEC_FONT
         r2 = _table(
             ws2, r2 + 1,
             ["资讯标题", "主题归类", "媒体权威分级", "转载次数", "首发/传播媒体", "发布时间"],
@@ -200,12 +200,12 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
 
     # Sheet 4 (Opt-in): L4 跨MCP情报一致性核验 — skipped completely when --no-deep-probe
     if deep_on:
-        ws4 = wb.create_sheet("情报一致性核验(L4)")
+        ws4 = wb.create_sheet("经营与风险交叉核对")
         cc = forensics.get("consistency_check") or {}
         r4 = _banner(
             ws4,
             4,
-            f"{model['subject_name']} · L4 经营动向与司法风控情报一致性交叉验证",
+            f"{model['subject_name']} · 经营动向与司法风控交叉核对",
             f"一致性结论：{cc.get('verdict', '-')}（对照融资历程、经营动向标签与司法风险底盘）",
         )
         chk_rows = [[c["dimension"], c["media_signal"], c["cross_mcp_fact"], c["status"]] for c in (cc.get("checks") or [])]

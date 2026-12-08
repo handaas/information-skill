@@ -180,7 +180,7 @@ def _first_list(raw: Any) -> List[Dict[str, Any]]:
     if isinstance(obj, list):
         return [x for x in obj if isinstance(x, dict)]
     if isinstance(obj, Mapping):
-        for k in ("resultList", "items", "list", "rows", "records", "data", "financingList", "trendList"):
+        for k in ("fpFinancingList", "resultList", "items", "list", "rows", "records", "data", "financingList", "trendList"):
             v = obj.get(k)
             if isinstance(v, list):
                 return [x for x in v if isinstance(x, dict)]
@@ -386,11 +386,15 @@ async def _probe_async(enterprise: str) -> Dict[str, Any]:
             if _is_err(r):
                 errors.append(f"{lbl}探测失败: {r.get('_error')}")
 
+        fin_obj = _as_result(fin_res) if not _is_err(fin_res) else {}
         fin_items = _first_list(fin_res) if not _is_err(fin_res) else []
+        fin_total = _pick_int(fin_obj, "fpFinancingCount", "financingCount", "total") if isinstance(fin_obj, Mapping) else 0
+        if not fin_total:
+            fin_total = len(fin_items)
         fin_summary = [
             {
-                "round": _text(f.get("financingRound") or f.get("round") or f.get("financeRound")) or "-",
-                "date": _text(f.get("financingDate") or f.get("pubDate") or f.get("date"), limit=10) or "-",
+                "round": _text(f.get("financingSeries") or f.get("financingRound") or f.get("round") or f.get("financeRound")) or "-",
+                "date": _text(f.get("financingTime") or f.get("financingDate") or f.get("pubDate") or f.get("date"), limit=10) or "-",
                 "amount": _text(f.get("financingAmount") or f.get("amount")) or "-",
             }
             for f in fin_items[:5]
@@ -406,7 +410,7 @@ async def _probe_async(enterprise: str) -> Dict[str, Any]:
         return {
             "enterprise": enterprise,
             "probed": len(errors) < 4,
-            "financing_count": len(fin_items),
+            "financing_count": fin_total,
             "financing_samples": fin_summary,
             "trend_tags": trend_tags,
             "risk_score": str(sc.get("score") or sc.get("risk_score") or "-"),

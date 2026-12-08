@@ -105,7 +105,7 @@ def _pagination_gate(report: Mapping[str, Any]) -> Dict[str, Any]:
 
 def _detail_conf(sample_n: int, gate: Mapping[str, Any], *, is_stats: bool = False, is_l4: bool = False) -> Tuple[str, float]:
     if is_l4:
-        return "高置信(跨源核验)", 1.0
+        return "高置信(多维交叉核对)", 1.0
     if is_stats:
         return "高置信(全量统计)", 0.95
     trunc = gate.get("truncated") or []
@@ -113,7 +113,7 @@ def _detail_conf(sample_n: int, gate: Mapping[str, Any], *, is_stats: bool = Fal
         return f"中置信(样本{sample_n}条)", 0.85
     if trunc and sample_n > 0:
         lbl, f, t = trunc[0]
-        return f"样本观察({f}/{t}条，建议--max-pages 5)", 0.68
+        return f"样本观察({f}/{t}条，可扩样复核)", 0.68
     if sample_n > 0:
         return f"样本观察(样本{sample_n}条)", 0.72
     return "线索观察(待补采)", 0.60
@@ -216,7 +216,7 @@ def _apply_conclusions(
             extra_bits.append(consolidated_limit_note)
         if gate["small_truncated"]:
             lbl, f, t = gate["truncated"][0]
-            gate_txt = f"采样边界提示：{lbl}当前仅采集 {f}/{t} 条，明细级规律标注为「样本观察」，如需全量统计请使用 --max-pages 5 或更高预算。"
+            gate_txt = f"采样边界提示：{lbl}当前仅采集 {f}/{t} 条，明细级规律标注为「样本观察」，如需全量统计可扩大分页采样范围复核。"
             if "采样边界提示" not in str(caliber.get("limit") or ""):
                 extra_bits.append(gate_txt)
         if extra_bits:
@@ -237,7 +237,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
         conf, cs = _detail_conf(int(fk.get("unique_stories") or 0), gate)
         t_txt = "、".join(f"{t.get('topic')}({t.get('unique_count', 0)}篇)" for t in topics[:3])
         out.append(_mk(
-            "核心发现", conf, cs, "L3热点议题与传播聚合",
+            "核心发现", conf, cs, "热点议题与传播聚合",
             f"去重聚合 {fk.get('unique_stories', 0)} 篇独立情报（权威媒体占比 {fk.get('authority_media_share', '-')}），头部议题：{t_txt}",
             f"近 90 天曝光 {(f.get('temporal_density') or {}).get('last_90d', 0)} 篇，节奏定位「{fk.get('density_status', '-')}」",
             "围绕头部传播议题梳理晨报重点，并对权威财媒报道实施持续定向监测",
@@ -250,8 +250,8 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
         det = "；".join(f"{c.get('dimension')}({c.get('media_signal')} vs {c.get('cross_mcp_fact')})" for c in chks[:2]) if isinstance(chks, list) and chks else ""
         out.append(_mk(
             "中关注" if any(k in str(cc.get("verdict") or "") for k in ("背离", "预警", "高")) else "核心发现",
-            conf, cs, "L4情报一致性交叉核验",
-            f"{cc.get('verdict', '跨源校验')}：{det or '已完成舆论与经营/风控交叉核验'}",
+            conf, cs, "经营与风险交叉核对",
+            f"{cc.get('verdict', '多维交叉核对')}：{det or '已完成舆论与经营/风控交叉核验'}",
             "交叉比对新闻舆论热度与风险/经营实采指标",
             "针对舆论热点与经营/风控底盘背离的线索开展人工原文抽核",
         ))
