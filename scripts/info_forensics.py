@@ -26,8 +26,8 @@ _TOPIC_RULES: Sequence[tuple[str, Sequence[str]]] = (
     ("市场中标与榜单荣誉", ("中标", "入围", "入选", "榜单", "获奖", "获评", "专精特新", "小巨人", "百强", "500强")),
 )
 
-_TIER1_MEDIA = ("新华社", "人民日报", "人民网", "央视", "中国政府网", "经济日报", "光明日报", "证券时报", "上海证券报", "中国证券报", "证券日报", "第一财经", "财新", "澎湃", "21世纪经济报道")
-_TIER2_MEDIA = ("36氪", "界面", "虎嗅", "钛媒体", "新浪财经", "东方财富", "同花顺", "财联社", "每日经济新闻", "南方财经", "经济观察报", "机器之心", "晚点", "格隆汇", "智通财经", "网易财经", "腾讯新闻", "搜狐财经")
+_TIER1_MEDIA = ("新华社", "新华网", "人民日报", "人民网", "央视", "中国新闻网", "中新网", "中国政府网", "经济日报", "光明日报", "证券时报", "上海证券报", "中国证券报", "证券日报", "第一财经", "财新", "澎湃", "21世纪经济报道", "联合早报", "中国基金报")
+_TIER2_MEDIA = ("36氪", "界面", "虎嗅", "钛媒体", "新浪财经", "新浪科技", "东方财富", "同花顺", "财联社", "每日经济新闻", "南方财经", "经济观察报", "机器之心", "晚点", "格隆汇", "智通财经", "网易财经", "腾讯新闻", "腾讯网", "搜狐财经", "IT之家", "科创板日报", "蓝鲸", "观察者网", "凤凰网")
 
 
 def _s(v: Any, default: str = "-") -> str:
@@ -74,17 +74,27 @@ def _media_tier(source: str) -> str:
 
 
 def _build_dry_run_consistency_probe(enterprise: str) -> Dict[str, Any]:
+    import risk_time_split
+    sample_lp = {
+        "edTotal": 0,
+        "limitedTotal": 0,
+        "enforcementTotal": 1,
+        "enforcementList": [{"efCaseCreateTime": "2021-05-12", "efCaseNumberDetail": "(2021)粤0305执1208号"}],
+        "caKaitingTotal": 2,
+        "caKaitingList": [{"caRelatedCaseNumber": f"({dt.date.today().year})粤0305民初8801号", "caType": "开庭公告"}],
+        "jdTotal": 3,
+        "jdList": [{"jdCaseNumber": "(2022)粤0305民初4012号", "jdPublishDate": "2022-09-18"}],
+    }
     return {
         "enterprise": enterprise,
         "probed": True,
         "financing_count": 3,
         "financing_samples": [
-            {"round": "B+轮（样例）", "date": "2025-10-18", "amount": "数亿元人民币"}
+            {"round": "B+轮（样例）", "date": "2025-10-18", "amount": "数亿元人民币", "investors": "示例创投"}
         ],
-        "trend_tags": ["新增融资", "入选榜单", "异地中标", "人员扩张"],
-        "risk_score": "86",
-        "risk_level": "低风险（样例）",
-        "judicial": {"enforcement": 0, "dishonest": 0, "limited": 0, "hearings": 1, "judgements": 2},
+        "trend_tags": ["近3月人员扩张", "近6月新增融资", "近3月异地中标", "近12月新增资质：企业技术中心"],
+        "risk_dual_track": risk_time_split.analyze_risk_bundle_dual(litigation_profile=sample_lp),
+        "judicial": {"enforcement": 1, "dishonest": 0, "limited": 0, "hearings": 2, "judgements": 3, "announcements": 0},
         "errors": [],
     }
 
@@ -98,47 +108,76 @@ def _evaluate_consistency(probe: Mapping[str, Any], topic_counts: Mapping[str, i
     ex = int(jud.get("enforcement") or 0)
     kt = int(jud.get("hearings") or 0)
     ws = int(jud.get("judgements") or 0)
+    dual = probe.get("risk_dual_track") if isinstance(probe.get("risk_dual_track"), Mapping) else {}
+    dims = dual.get("dimensions") if isinstance(dual.get("dimensions"), Mapping) else {}
+    cur_enf = int((dims.get("enforcement") or {}).get("current") or 0)
+    hist_enf = int((dims.get("enforcement") or {}).get("historical") or 0)
+    cur_items = list(dual.get("current_items") or [])
+    hist_items = list(dual.get("historical_items") or [])
+    has_current_high = bool(sx or xg or cur_enf > 0 or any(it.get("severity") == "high" for it in cur_items))
 
     media_fin = topic_counts.get("融资扩产与资本运作", 0)
     media_risk = topic_counts.get("风险警示与合规争议", 0)
     media_growth = topic_counts.get("战略合作与生态签约", 0) + topic_counts.get("新品发布与技术突破", 0) + topic_counts.get("市场中标与榜单荣誉", 0)
 
+    if dual:
+        enf_clause = (
+            f"近12月新增被执行 {cur_enf} 条 / 历史被执行 {hist_enf} 条"
+            if (cur_enf or hist_enf)
+            else f"累计被执行 {ex} 条"
+        )
+        risk_fact = (
+            f"失信、限高及近期执行：失信 {sx} / 限高 {xg} / {enf_clause}；"
+            f"全量涉诉：开庭 {kt} / 文书 {ws}；"
+            f"时效分层判定：{dual.get('verdict', '-')}"
+        )
+    else:
+        risk_fact = f"失信 {sx} / 限高 {xg} / 被执行 {ex} / 开庭 {kt} / 文书 {ws}"
+
+    if has_current_high:
+        risk_status = "请核对近期执行、失信或限高记录"
+    elif cur_items or media_risk > 0:
+        risk_status = "请复核近期诉讼或相关报道"
+    elif hist_items:
+        risk_status = "本次仅查到历史记录"
+    else:
+        risk_status = "本次未查到近期司法记录"
+
     checks: List[Dict[str, str]] = [
         {
             "dimension": "融资与资本扩张一致性",
             "media_signal": f"融资扩产类报道 {media_fin} 篇",
-            "cross_mcp_fact": f"经营侧检出历史融资 {fin_n} 轮" + (f"（最新：{probe['financing_samples'][0]['round']} / {probe['financing_samples'][0]['date']}）" if probe.get("financing_samples") else ""),
+            "cross_mcp_fact": f"经营侧检出历史融资 {fin_n} 轮" + (f"（最新：{probe['financing_samples'][0]['round']} / {probe['financing_samples'][0]['date']} / {probe['financing_samples'][0]['amount']}）" if probe.get("financing_samples") else ""),
             "status": "信号印证" if (media_fin > 0 and fin_n > 0) else ("单侧披露待核" if (media_fin > 0 or fin_n > 0) else "暂无资本信号"),
         },
         {
             "dimension": "经营动向与增长声量一致性",
             "media_signal": f"合作/新品/中标类报道 {media_growth} 篇",
             "cross_mcp_fact": "经营动向标签：" + ("、".join(tags[:8]) if tags else "暂未返回动向标签"),
-            "status": "动向共振" if (media_growth > 0 and tags) else "常规参考",
+            "status": "动向共振" if (media_growth > 0 and tags) else ("经营侧活跃" if tags else "常规参考"),
         },
         {
-            "dimension": "风险预警与司法底盘一致性",
+            "dimension": "近期及历史司法记录",
             "media_signal": f"风险警示类报道 {media_risk} 篇",
-            "cross_mcp_fact": f"风控评分 {probe.get('risk_score', '-')}（{probe.get('risk_level', '-')}）；失信 {sx} / 限高 {xg} / 被执行 {ex} / 开庭 {kt} / 文书 {ws}",
-            "status": "风险交叉警报" if (sx or xg or ex) else ("存在涉诉/舆情待核" if (media_risk > 0 or kt > 0) else "底盘未见红线"),
+            "cross_mcp_fact": risk_fact,
+            "status": risk_status,
         },
     ]
 
-    if sx or xg or ex:
-        verdict = "需关注风险背离/红线"
+    if has_current_high:
+        verdict = "请核对近期执行、失信或限高记录"
     elif (media_fin > 0 and fin_n > 0) or (media_growth > 0 and tags):
-        verdict = "经营信号与公开情报高度一致"
+        verdict = "报道涉及的主题在经营记录中也有对应项目"
     else:
-        verdict = "基础一致性核验完成"
+        verdict = "未找到可以相互印证的经营记录"
 
     return {
         "verdict": verdict,
         "checks": checks,
         "trend_tags": tags,
         "financing_count": fin_n,
-        "risk_score": probe.get("risk_score", "-"),
-        "risk_level": probe.get("risk_level", "-"),
-        "probe": dict(probe),
+        "risk_dual_verdict": str(dual.get("verdict") or "-"),
+        "probe": {k: v for k, v in probe.items() if k != "trend_raw"},
     }
 
 

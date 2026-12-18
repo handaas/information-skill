@@ -118,9 +118,9 @@ def clean_info_payload(payload: Any, *, dataset: str) -> Tuple[Any, Dict[str, An
         raw_count += 1
         row = dict(raw)
 
-        title_raw = row.get("newsTitle") or row.get("title") or row.get("标题") or ""
-        src_raw = str(row.get("newsSource") or row.get("source") or row.get("mediaName") or row.get("来源") or "").strip()
-        pub_field = next((k for k in ("newsPublishTime", "publishTime", "pubDate", "pubTime", "发布时间") if row.get(k) not in (None, "")), None)
+        title_raw = row.get("informationTitle") or row.get("newsTitle") or row.get("title") or row.get("标题") or ""
+        src_raw = str(row.get("informationSource") or row.get("newsSource") or row.get("source") or row.get("mediaName") or row.get("来源") or "").strip()
+        pub_field = next((k for k in ("informationPublishTime", "newsPublishTime", "publishTime", "pubDate", "pubTime", "发布时间") if row.get(k) not in (None, "")), None)
         pub_norm = ""
         if pub_field:
             pub_norm, err = normalize_pub_date(row[pub_field])
@@ -164,7 +164,7 @@ def clean_info_payload(payload: Any, *, dataset: str) -> Tuple[Any, Dict[str, An
         if rc > 1:
             syndicated_groups += 1
             max_reprint = max(max_reprint, rc)
-        ttl = str(item.get("newsTitle") or item.get("title") or item.get("标题") or "").strip()
+        ttl = str(item.get("informationTitle") or item.get("newsTitle") or item.get("title") or item.get("标题") or "").strip()
         if ttl:
             reprint_map[norm_headline(ttl)] = {
                 "title": ttl,

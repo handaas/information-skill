@@ -73,6 +73,20 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
                 },
             )
         )
+    if forensics.get("topic_clusters"):
+        top_t = list(forensics["topic_clusters"])[:8][::-1]
+        charts.append(
+            _chart_block(
+                "核心商业议题聚类分布（去重独立报道篇数）",
+                "bar",
+                {
+                    "type": "bar",
+                    "orient": "h",
+                    "names": [str(t.get("topic") or "-")[:16] for t in top_t],
+                    "values": [int(t.get("unique_count") or 0) for t in top_t],
+                },
+            )
+        )
     if model.get("related_enterprises"):
         top_e = model["related_enterprises"][:8][::-1]
         charts.append(
@@ -150,7 +164,7 @@ def render_info_feed_html(payload: Mapping[str, Any]) -> str:
             l4_body = '<p style="margin:0;color:var(--muted);font-size:12.5px;">当前为纯关键词/主题模式或经营与风控维度暂未返回企业对照记录。</p>'
         l4_html = (
             '<div class="card">'
-            f'<div class="panel-title">经营与风控交叉核对：{_esc(cc.get("verdict", "待对照"))}</div>'
+            f'<div class="panel-title">经营与司法记录对照：{_esc(cc.get("verdict", "待对照"))}</div>'
             f'{l4_body}</div>'
         )
 
@@ -232,16 +246,20 @@ function filterFeeds(){{
 }}
 (function(){{
   if(typeof echarts==='undefined'||typeof handaasChartOption!=='function')return;
+  var charts=[];
   document.querySelectorAll('.chart-frame').forEach(function(frame){{
     var c=frame.querySelector('.chart-canvas');if(!c)return;
     try{{
       var opt=handaasChartOption(JSON.parse(c.getAttribute('data-spec')||'null'));
-      if(!opt)return;c.style.display='block';
+      if(!opt)return;
       var ch=echarts.init(c);ch.setOption(opt);
-      frame.setAttribute('data-chart-state','interactive');
-      var st=frame.querySelector('.chart-static');if(st)st.style.display='none';
+      frame.setAttribute('data-chart-state','ready');
+      charts.push(ch);
     }}catch(e){{}}
   }});
+  if(charts.length){{
+    window.addEventListener('resize',function(){{charts.forEach(function(ch){{try{{ch.resize();}}catch(e){{}}}});}});
+  }}
 }})();
 </script>
 </body>

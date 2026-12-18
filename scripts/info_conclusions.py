@@ -253,7 +253,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
             conf, cs, "经营与风险交叉核对",
             f"{cc.get('verdict', '多维交叉核对')}：{det or '已完成舆论与经营/风控交叉核验'}",
             "交叉比对新闻舆论热度与风险/经营实采指标",
-            "针对舆论热点与经营/风控底盘背离的线索开展人工原文抽核",
+            "针对舆论热点与经营及司法记录背离的线索开展人工原文抽核",
         ))
     return out
 

@@ -209,7 +209,7 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
             f"一致性结论：{cc.get('verdict', '-')}（对照融资历程、经营动向标签与司法风险底盘）",
         )
         chk_rows = [[c["dimension"], c["media_signal"], c["cross_mcp_fact"], c["status"]] for c in (cc.get("checks") or [])]
-        _table(
+        r4 = _table(
             ws4, r4,
             ["核验维度", "媒体情报侧信号", "经营与风控对照事实", "一致性判定"],
             chk_rows,
@@ -217,6 +217,20 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
             wrap_cols={2, 3}, center_cols={4},
             empty_msg="当前为纯关键词/主题模式或经营与风控维度暂未返回企业对照记录。",
         )
+        dual = payload.get("risk_dual_track") if isinstance(payload.get("risk_dual_track"), Mapping) else {}
+        if dual and (dual.get("current_items") or dual.get("historical_items")):
+            ws4.cell(r4, 1, f"二、司法风险时效分层明细（切分点：{dual.get('cutoff_date', '-')} ｜ 判定：{dual.get('verdict', '-')}）").font = _SEC_FONT
+            dual_rows = (
+                [["当前存续 / 近12月", str(x.get("category") or "-"), str(x.get("label") or "-"), "优先核验"] for x in (dual.get("current_items") or [])]
+                + [["历史已结 / 12月前", str(x.get("category") or "-"), str(x.get("label") or "-"), "背景参考"] for x in (dual.get("historical_items") or [])]
+            )
+            _table(
+                ws4, r4 + 1,
+                ["风险时效层", "风险类别", "明细说明", "关注级"],
+                dual_rows,
+                [24, 28, 48, 18],
+                wrap_cols={3}, center_cols={1, 4},
+            )
         ws4.freeze_panes = "A5"
 
     out = pathlib.Path(output_path)

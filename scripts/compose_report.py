@@ -35,6 +35,7 @@ def html_to_pdf(h, p): return None
 
 
 
+from common import billing_unconfirmed
 from common import REPORT_BANNER, REPORT_TYPE, attach_pagination, call_tool_once, collect_detail_pages, die, json_dumps, load_json_file, paid_call_scope, print_json
 import mcp_client
 from info_conclusions import synthesize_info_conclusions
@@ -46,7 +47,23 @@ from info_forensics import build_info_forensics
 from info_cross_probe import probe_intelligence_consistency
 from deliver_info_digest import write_info_digest_markdown
 from deliver_info_workbook import build_info_workbook
-from deliver_info_feed import write_info_feed_html
+from deliver_info_feed import render_info_feed_html, write_info_feed_html
+from info_scenarios import (
+    build_dry_run_compare_bundle,
+    build_dry_run_track_bundle,
+    collect_compare_bundle,
+    collect_track_bundle,
+    get_scenario_meta,
+    resolve_scenario_mode,
+)
+from deliver_info_scenarios import (
+    build_compare_workbook,
+    build_info_scenario_docx,
+    build_track_workbook,
+    render_compare_cockpit_html,
+    render_info_scenario_brief_markdown,
+    render_track_cockpit_html,
+)
 
 SAMPLE_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "report.example.json"
 
@@ -57,10 +74,35 @@ def _safe_filename(name: str) -> str:
 
 
 def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> List[Dict[str, str]]:
-    """Produce Digest Brief (.md), Multi-Feed Workbook (.xlsx) & Feed Explorer (.html)."""
+    """Produce V3 deliverables for enterprise, track, or compare scenarios (ZERO .html/.md/.pdf on disk)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     subject = payload.get("subject") or {}
     ds = payload.get("data_source") or {}
+    scen_mode = resolve_scenario_mode(payload)
+    meta = get_scenario_meta(scen_mode)
+
+    if scen_mode in ("track", "compare"):
+        raw_lbl = str(subject.get("enterprise") or subject.get("keywords") or subject.get("matchKeyword") or subject.get("match_raw") or "资讯分析")
+        safe_name = _safe_filename(raw_lbl)
+        docx_path = out_dir / f"{meta['docx_prefix']}_{safe_name}.docx"
+        if scen_mode == "track":
+            cockpit_html = render_track_cockpit_html(payload)
+            xlsx_path = out_dir / f"{meta['xlsx_prefix']}_{safe_name}.xlsx"
+            build_track_workbook(payload, xlsx_path)
+            build_info_scenario_docx(payload, docx_path, cockpit_html=cockpit_html)
+            deliverables = [
+                {"kind": "docx", "title": f"{meta['docx_prefix']}（Word可编辑）", "path": str(docx_path)},
+                {"kind": "xlsx", "title": f"{meta['xlsx_prefix']}（Excel台账）", "path": str(xlsx_path)},
+            ]
+        else:
+            cockpit_html = render_compare_cockpit_html(payload)
+            build_info_scenario_docx(payload, docx_path, cockpit_html=cockpit_html)
+            deliverables = [
+                {"kind": "docx", "title": f"{meta['docx_prefix']}（Word可编辑）", "path": str(docx_path)},
+            ]
+        payload["deliverables"] = deliverables
+        return deliverables
+
     en = ds.get("enabled_modules") or {}
     deep_on = bool(en.get("deep_probe_enabled", True))
     core = payload.setdefault("core_analysis", {})
@@ -71,16 +113,11 @@ def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> Lis
             payload, dry_run=bool(ds.get("dry_run")), deep_probe_enabled=deep_on
         )
     safe_name = _safe_filename(str(subject.get("enterprise") or subject.get("match_raw") or "目标资讯"))
-    md_path = out_dir / f"多源情报与舆论晨报_{safe_name}.md"
-    xlsx_path = out_dir / f"多源资讯与共现台账_{safe_name}.xlsx"
-    html_path = out_dir / f"多源资讯监测与共现看板_{safe_name}.html"
-    write_info_digest_markdown(payload, md_path)
-    build_info_workbook(payload, xlsx_path)
-    write_info_feed_html(payload, html_path)
+    docx_path = out_dir / f"{meta['docx_prefix']}_{safe_name}.docx"
+    in_memory_html = render_info_feed_html(payload)
+    build_info_scenario_docx(payload, docx_path, cockpit_html=in_memory_html)
     deliverables = [
-        {"kind": "digest_md", "title": "多源情报与舆论晨报（Markdown）", "path": str(md_path)},
-        {"kind": "xlsx", "title": "多源资讯与共现台账（Excel）", "path": str(xlsx_path)},
-        {"kind": "feed_html", "title": "多源资讯监测与共现追踪看板（HTML）", "path": str(html_path)},
+        {"kind": "docx", "title": f"{meta['docx_prefix']}（Word可编辑）", "path": str(docx_path)},
     ]
     payload["deliverables"] = deliverables
     return deliverables
@@ -89,7 +126,6 @@ def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> Lis
 T_SEARCH = "information_search"
 T_COMPANY_NEWS = "information_company_news"
 T_INDUSTRY_NEWS = "information_industry_news"
-T_TOPIC = "information_topic"
 T_MONITOR = "information_monitor"
 
 DEFAULT_MONITOR_VIEW = "statistics"
@@ -119,9 +155,9 @@ def _is_empty_response(value: Any) -> bool:
 
 def _is_api_error(value: Any) -> bool:
     """Return True only for failed calls; platform empty-data text is not an error."""
-    if value is None or _is_empty_response(value):
-        return False
     if isinstance(value, str):
+        if _is_empty_response(value):
+            return False
         text = value.lower()
         return any(token in text for token in (
             "接口调用失败", "查询失败", "状态码：4", "状态码：5",
@@ -135,6 +171,8 @@ def _is_api_error(value: Any) -> bool:
         code = value.get("code")
         if code not in (None, 0, "0", 200, "200", 10001, "10001"):
             return True
+        if _is_empty_response(value):
+            return False
         return any(_is_api_error(value.get(key)) for key in ("text", "message", "msg") if key in value)
     return False
 
@@ -234,15 +272,25 @@ def _int(value: Any) -> Optional[int]:
         return None
 
 
-def _safe_call(tool: str, arguments: Dict[str, Any]) -> Any:
+def _safe_call(tool: str, arguments: Dict[str, Any], *, timeout: int = 45) -> Any:
     try:
-        result = call_tool_once(mcp_client.call_tool, tool, arguments)
-        # Detect API error responses (405, etc.) and return error marker
+        result = call_tool_once(lambda t, a: mcp_client.call_tool(t, a, timeout=timeout), tool, arguments)
+        pending = billing_unconfirmed(result)
+        if pending:
+            return pending
         if _is_api_error(result):
-            return {"_error": "API错误", "_raw": result}
+            code = "API_ERROR"
+            if (isinstance(result, dict) and result.get("isError") is not True
+                    and result.get("is_error") is not True and result.get("success") is not False):
+                service_code = result.get("code")
+                if service_code in ("CONNECT_TIMEOUT", "ACCESS_DENIED", "INVALID_RESPONSE"):
+                    code = service_code
+                elif service_code in ("PARAMETER_ERROR", 400, "400", 21008, "21008"):
+                    code = "PARAMETER_ERROR"
+            return {"_error": "接口查询失败", "code": code}
         return result
-    except Exception as exc:
-        return {"_error": str(exc)}
+    except Exception:
+        return {"_error": "资讯服务连接未成功", "code": "TRANSPORT_ERROR"}
 
 
 def _safe_total(payload: Any) -> Any:
@@ -855,6 +903,9 @@ def build_dry_run_payload(raw: str, keyword_type: str, opts: Mapping[str, Any]) 
         dry_run=True,
         deep_probe_enabled=deep_on,
     )
+    dry_probe = ((report["core_analysis"]["info_forensics"].get("consistency_check") or {}).get("probe") or {})
+    if deep_on and isinstance(dry_probe.get("risk_dual_track"), dict):
+        report["risk_dual_track"] = dry_probe["risk_dual_track"]
     return synthesize_info_conclusions(report)
 
 
@@ -1031,7 +1082,7 @@ def build_payload(
     raw: str,
     keyword_type: str,
     opts: Mapping[str, Any],
-    max_pages: int = 1,
+    max_pages: int = 6,
     *,
     deep_probe: bool = False,
     probe_top: int = 10,
@@ -1066,31 +1117,49 @@ def build_payload(
     }
     monitor_stats = _safe_call(T_MONITOR, monitor_args) if enterprise else {"text": "查询数据为空"}
 
-    # 3. 全文检索资讯（matchKeyword=关键词；同 raw）
-    # NOTE: information_industry_news is a DEAD product (returns {error:"产品不存在",code:"11014"}).
-    # Use information_search instead — same args, returns resultList with title/source/time/link.
+    # 3. 全文检索。仅服务确认未建立上游连接时允许一次降页重试。
+    search_attempts: List[Dict[str, Any]] = []
+    search_failure_code: Optional[str] = None
+
+    def search_page(tool: str, args: Dict[str, Any]) -> Any:
+        nonlocal search_failure_code
+        result = _safe_call(tool, args)
+        if _is_api_error(result):
+            search_failure_code = result.get("code", "API_ERROR") if isinstance(result, dict) else "API_ERROR"
+        return result
+
+    def record_attempt(result: Dict[str, Any]) -> None:
+        meta = result["_pagination"]
+        search_attempts.append({
+            "page_size": meta["page_size"],
+            "requests": meta["pages_fetched"],
+            "failure_code": search_failure_code,
+        })
+
     industry_args = _search_args_for(raw, opts, page_size)
     industry_news = collect_detail_pages(
-        _safe_call, T_SEARCH, industry_args,
+        search_page, T_SEARCH, industry_args,
         get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error,
         max_pages=max_pages,
     )
-    industry_total = _safe_total(industry_news) if isinstance(industry_news, dict) else None
-
-    # 4. 资讯主题跟踪（matchKeyword=关键词）
-    # information_topic 与 information_search 复用同一上游产品（6a60928a935bb6a5c6bbd68f）
-    # 且参数完全一致（matchKeyword/pubDate/pageIndex/pageSize）→ 复用已付费检索结果，不重复计费。
-    topic_args = _search_args_for(raw, opts, page_size)
-    reused_topic = topic_args == industry_args
-    if reused_topic:
-        topic_news = industry_news
-    else:
-        topic_news = collect_detail_pages(
-            _safe_call, T_TOPIC, topic_args,
+    record_attempt(industry_news)
+    primary_pagination = industry_news["_pagination"]
+    if (
+        search_failure_code == "CONNECT_TIMEOUT"
+        and primary_pagination["failed_page"] == 1
+        and not primary_pagination["rows_scanned"]
+        and page_size > 20
+        and max_pages > primary_pagination["pages_fetched"]
+    ):
+        search_failure_code = None
+        fallback_args = {**industry_args, "pageSize": 20}
+        industry_news = collect_detail_pages(
+            search_page, T_INDUSTRY_NEWS, fallback_args,
             get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error,
-            max_pages=max_pages,
+            max_pages=min(max_pages - primary_pagination["pages_fetched"], 3),
         )
-    topic_total = _safe_total(topic_news) if isinstance(topic_news, dict) else None
+        record_attempt(industry_news)
+    industry_total = _safe_total(industry_news) if isinstance(industry_news, dict) else None
 
     # First-step MCP data hygiene: collapse syndicated duplicates per channel with reprint count preserved
     hygiene_audits: List[Dict[str, Any]] = []
@@ -1100,11 +1169,9 @@ def build_payload(
     if not _is_api_error(industry_news):
         industry_news, h_ind = clean_info_payload(industry_news, dataset="全文/行业资讯")
         hygiene_audits.append(h_ind)
-    if reused_topic:
-        topic_news = industry_news
-    elif not _is_api_error(topic_news):
-        topic_news, h_top = clean_info_payload(topic_news, dataset="主题跟踪资讯")
-        hygiene_audits.append(h_top)
+    # 企业专题和全文检索是同一产品、同一口径，直接使用同一批结果。
+    topic_news = industry_news
+    topic_total = industry_total
     data_hygiene, reprint_map = summarize_info_hygiene(hygiene_audits)
 
     subject = build_subject(raw, resolved, keyword_type, opts)
@@ -1118,10 +1185,15 @@ def build_payload(
     )
     report = apply_content_review(report)
     report = attach_pagination(report, {"企业资讯": company_news, "资讯全文检索": industry_news, "资讯主题跟踪": topic_news})
+    report["data_source"]["news_search_attempts"] = search_attempts
 
     probe_res: Optional[Dict[str, Any]] = None
     if deep_probe and probe_top > 0 and enterprise:
         probe_res = probe_intelligence_consistency(enterprise)
+    if probe_res and isinstance(probe_res.get("risk_dual_track"), dict) and (
+        probe_res["risk_dual_track"].get("current_items") or probe_res["risk_dual_track"].get("historical_items")
+    ):
+        report["risk_dual_track"] = probe_res["risk_dual_track"]
     report.setdefault("core_analysis", {})["info_forensics"] = build_info_forensics(
         report,
         reprint_map=reprint_map,
@@ -1140,15 +1212,23 @@ def build_payload(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compose an information big-data report via the information MCP.")
-    parser.add_argument("--enterprise", required=True, help="企业全称、关键词或主题词（企业资讯按企业名称直查；行业/主题按关键词检索）")
+    parser.add_argument("--mode", default="auto", choices=["auto", "enterprise", "track", "compare"], help="分析模式：auto/enterprise（单企业监测）、track（细分赛道全景追踪）、compare（多企业横向对标）")
+    parser.add_argument("--enterprise", default=None, help="企业全称或赛道关键词（单企业监测或 --mode track 追踪关键词）")
+    parser.add_argument("--track", "--keyword", dest="track_keyword", default=None, help="赛道/行业追踪关键词（传入时自动启用 --mode track）")
+    parser.add_argument("--related-topics", default=None, help="赛道追踪模式下的关联专题词（逗号分隔，如 具身智能,灵巧手）")
+    parser.add_argument("--compare", default=None, help="多企业横向对标列表（逗号分隔 2–6 家企业全称，传入时自动启用 compare 模式）")
     parser.add_argument("--keyword-type", default="name", help="主体类型：name/nameId/regNumber/socialCreditCode（企业资讯工具）")
-    parser.add_argument("--pub-start", default=None, help="发布时间起始日期（行业资讯/主题跟踪），如 2025-01-01")
-    parser.add_argument("--pub-end", default=None, help="发布时间截止日期（行业资讯/主题跟踪），如 2025-06-30")
+    parser.add_argument("--pub-start", default=None, help="发布时间起始日期（行业资讯/主题跟踪），如 2026-06-01")
+    parser.add_argument("--pub-end", default=None, help="发布时间截止日期（行业资讯/主题跟踪），如 2026-12-08")
     parser.add_argument("--sentiment", default=None, choices=["0", "1", "2", "3"], help="企业资讯情感过滤：0=负面/1=正面/2=中性/3=未知")
     parser.add_argument("--view", default=None, choices=["details", "statistics"], help="企业资讯监控视图：details=明细/statistics=统计（默认）")
     parser.add_argument("--page-size", type=int, default=None, help="分页大小（最多 50）")
-    parser.add_argument("--max-pages", type=int, default=1, help="各资讯明细接口最多付费翻页数（默认 1；仅在明确需要更多结论/证据时增大）")
-    parser.add_argument("--dry-run", action="store_true", help="不调用真实 MCP，使用样例数据组装报告骨架")
+    parser.add_argument("--max-pages", type=int, default=6, help="各资讯明细接口最多翻页数（默认 6）")
+    parser.add_argument("--track-monthly-samples", action="store_true", help="赛道原窗达到查询上限时，将明细页预算按自然月分配")
+    parser.add_argument("--related-topic-pages", type=int, help="每个关联专题独立页数预算，1 至 50，默认最多 3 页")
+    parser.add_argument("--related-topic-monthly-samples", action="store_true", help="关联专题达到查询上限时，将其剩余页数预算按自然月分配")
+    parser.add_argument("--compare-news-pages", action="append", default=[], metavar="企业=页数", help="为对标列表中的指定企业设置资讯页数，1 至 200，可重复指定不同企业")
+    parser.add_argument("--dry-run", action="store_true", help="不调用真实接口，使用样例数据组装报告骨架")
     parser.add_argument("--output", help="输出 JSON 路径；省略则打印到 stdout")
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
@@ -1157,30 +1237,87 @@ def main() -> None:
     parser.add_argument("--no-deliverables", action="store_true", help="跳过生成晨报 Markdown、Excel 与追踪看板 HTML")
     args = parser.parse_args()
 
-    opts = {
-        "pub_start": args.pub_start,
-        "pub_end": args.pub_end,
-        "sentiment": args.sentiment,
-        "view": args.view,
-        "page_size": args.page_size,
-        "deep_probe": not args.no_deep_probe,
-    }
+    mode = args.mode
+    if args.compare:
+        mode = "compare"
+    elif args.track_keyword:
+        mode = "track"
+    if args.track_monthly_samples and mode != "track":
+        die("--track-monthly-samples 仅适用于赛道追踪模式")
+    if (args.related_topic_pages is not None or args.related_topic_monthly_samples) and mode != "track":
+        die("关联专题分页参数仅适用于赛道追踪模式")
+    if args.related_topic_pages is not None and not 1 <= args.related_topic_pages <= 50:
+        die("--related-topic-pages 必须为 1 至 50 的整数")
+    if args.compare_news_pages and mode != "compare":
+        die("--compare-news-pages 仅适用于多企业对标模式")
 
     if not args.dry_run:
         if args.max_pages is not None and args.max_pages < 1:
             die("--max-pages 必须为正整数")
 
-    if args.dry_run:
-        payload = build_dry_run_payload(args.enterprise, args.keyword_type, opts)
+    if mode == "compare":
+        raw_list = [x.strip() for x in re.split(r"[,，;；]+", str(args.compare or args.enterprise or "")) if x.strip()]
+        if len(raw_list) < 2:
+            die("--compare 模式至少需要提供 2 家企业（逗号分隔）")
+        overrides: Dict[str, int] = {}
+        for override in args.compare_news_pages:
+            name, _, raw_pages = override.rpartition("=")
+            name = name.strip()
+            try:
+                pages = int(raw_pages)
+            except ValueError:
+                die("--compare-news-pages 格式为 企业=页数，页数应为 1 至 200")
+            if raw_list[:6].count(name) != 1 or name in overrides or not 1 <= pages <= 200:
+                die("--compare-news-pages 须为对标列表中唯一的企业指定 1 至 200 页")
+            overrides[name] = pages
+        if args.dry_run:
+            payload = build_dry_run_compare_bundle(raw_list)
+        else:
+            peer_pages = min(args.max_pages or 2, 3) if args.max_pages == 6 else max(1, min(args.max_pages or 2, 4))
+            payload = collect_compare_bundle(
+                raw_list, max_pages=peer_pages, page_size=args.page_size or 50, news_pages_by_peer=overrides,
+            )
+    elif mode == "track":
+        track_kw = (args.track_keyword or args.enterprise or "").strip()
+        if not track_kw:
+            die("--mode track 模式必须提供赛道关键词（--enterprise 或 --track）")
+        rel_topics = [x.strip() for x in re.split(r"[,，;；]+", str(args.related_topics or "")) if x.strip()] if args.related_topics else None
+        if args.dry_run:
+            payload = build_dry_run_track_bundle(track_kw, pub_start=args.pub_start, pub_end=args.pub_end, related_topics=rel_topics)
+        else:
+            payload = collect_track_bundle(
+                track_kw,
+                pub_start=args.pub_start,
+                pub_end=args.pub_end,
+                related_topics=rel_topics,
+                max_pages=args.max_pages or 6,
+                page_size=args.page_size or 20,
+                monthly_samples=args.track_monthly_samples,
+                related_topic_pages=args.related_topic_pages,
+                related_topic_monthly_samples=args.related_topic_monthly_samples,
+            )
     else:
-        payload = build_payload(
-            args.enterprise,
-            args.keyword_type,
-            opts,
-            args.max_pages,
-            deep_probe=not args.no_deep_probe,
-            probe_top=max(0, args.probe_top),
-        )
+        if not args.enterprise:
+            die("单企业监测模式必须提供 --enterprise（或使用 --mode track / --compare）")
+        opts = {
+            "pub_start": args.pub_start,
+            "pub_end": args.pub_end,
+            "sentiment": args.sentiment,
+            "view": args.view,
+            "page_size": args.page_size,
+            "deep_probe": not args.no_deep_probe,
+        }
+        if args.dry_run:
+            payload = build_dry_run_payload(args.enterprise, args.keyword_type, opts)
+        else:
+            payload = build_payload(
+                args.enterprise,
+                args.keyword_type,
+                opts,
+                args.max_pages,
+                deep_probe=not args.no_deep_probe,
+                probe_top=max(0, args.probe_top),
+            )
 
     payload = prepare_draft(payload)
 
