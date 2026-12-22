@@ -1,16 +1,16 @@
-# information-skill：已验收示例
+# information-skill：业务场景示例交付物
 
-本目录只展示 **4 个完全通过的真实正向场景**（最低要求4例）。
+本目录与 [README.md](../README.md)、[PRODUCT_README.md](../PRODUCT_README.md) 中的业务场景一一对应，提供可直接打开查阅的最新完整交付物组合。
 
-每例均为真实、非空、非缓存调用；技术检查、独立业务检查和离线浏览器检查全部通过。不把空数据、报错处理或仅生成页面计作通过。历史验收记录保留在本地 test-records/；本目录的 HTML/Markdown 由原 JSON 重渲染，不代表重新查询或重新验收。
+| 场景标题 | 模式 | 示例对象 | 快速查看交付物 |
+| --- | --- | --- | --- |
+| [宁德时代新能源科技股份有限公司 资讯大数据报告](info_catl/README.md) | `enterprise` | 宁德时代新能源科技股份有限公司 | [Word](info_catl/企业多源资讯监测专报_宁德时代新能源科技股份有限公司.docx) · [JSON](info_catl/data.json) |
+| [宁德时代 vs 亿纬锂能 vs 比亚迪 舆情、经营动向与司法风险横向对标分析](info_compare_battery/README.md) | `compare` | 宁德时代 vs 亿纬锂能 vs 比亚迪 | [Word](info_compare_battery/多企业舆情与司法记录对标专报_宁德时代_vs_亿纬锂能_vs_比亚迪.docx) · [JSON](info_compare_battery/data.json) |
+| [人形机器人 赛道舆情与产业动态全景分析](info_track_humanoid_robot/README.md) | `track` | 人形机器人 | [Word](info_track_humanoid_robot/行业报道与产业动态报告_人形机器人.docx) · [Excel](info_track_humanoid_robot/赛道舆情与动态台账_人形机器人.xlsx) · [JSON](info_track_humanoid_robot/data.json) |
 
-| 场景 | 真实使用需求 | 报告 |
-|---|---|---|
-| [企业资讯监控](01-company-monitor/README.md) | 跟踪比亚迪股份有限公司的企业资讯、情感统计、全文检索和主题资讯。 | [HTML](01-company-monitor/report.html) / [MD](01-company-monitor/report.md) / [JSON](01-company-monitor/report.json) |
-| [企业负面资讯筛查](02-negative-company/README.md) | 筛选华为技术有限公司的负面企业资讯，并保留统计视图。 | [HTML](02-negative-company/report.html) / [MD](02-negative-company/report.md) / [JSON](02-negative-company/report.json) |
-| [企业正面资讯抽样](06-positive-company/README.md) | 查看贵州茅台酒股份有限公司的正面企业资讯样本。 | [HTML](06-positive-company/report.html) / [MD](06-positive-company/report.md) / [JSON](06-positive-company/report.json) |
-| [企业资讯快报](07-compact-information/README.md) | 为腾讯科技（深圳）有限公司生成前 5 条资讯的管理层快报。 | [HTML](07-compact-information/report.html) / [MD](07-compact-information/report.md) / [JSON](07-compact-information/report.json) |
+## 说明与归档
 
-- [逐例验收结果](results.json) · [业务复核](review.json) · [证据摘要](evidence-index.json)
-- 完整测试记录仅存于本地 test-records/live-replaced-20261027/（仅本地审计用，不随本目录发布），不属于可展示示例。
-- 当前数据与结论限于原查询时点及公开样本；覆盖率不代表准确率或低风险。
+- 场景元数据清单：[scenarios.json](scenarios.json)
+- 以上示例均由实测数据按当前规范离线复编而成；各项指标口径、样本边界及局限详见各场景子目录 `README.md` 与报告文末「口径与边界」。
+- 早期历史验收批次（2026-10-27）原始记录保留在本地 `test-records/live-replaced-20261027/`（仅本地审计留档，不随远端仓库发布）。
+- 若场景包含 HTML 交互看板/报告，支持在浏览器中直接打开、离线交互筛选以及通过打印功能导出 PDF。

@@ -1,0 +1,5519 @@
+{
+  "schema_version": "v3",
+  "report_type": "information_analysis",
+  "title": "人形机器人行业报道与产业动态",
+  "banner": "资讯大数据报告",
+  "subject": {
+    "enterprise": "",
+    "keywords": "人形机器人",
+    "subject_type": "track",
+    "matchKeyword": "人形机器人",
+    "keywordType": "track",
+    "match_raw": "人形机器人",
+    "resolved": true,
+    "resolve_reason": "细分赛道全景追踪",
+    "pub_date_begin": "2026-06-01",
+    "pub_date_end": "2026-12-08",
+    "related_topics": [
+      "具身智能"
+    ]
+  },
+  "abstract": "【每月报道量及最多的月份】「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰：在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。",
+  "summary": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。 经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）。按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。",
+  "executive_highlights": [
+    {
+      "tone": "navy",
+      "tag": "每月报道量及最多的月份",
+      "title": "「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰",
+      "body": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。"
+    },
+    {
+      "tone": "ok",
+      "tag": "核心商业议题与叙事主线",
+      "title": "「商业化落地与量产交付」为样本中最常见的报道主题（约 27.3%）",
+      "body": "经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）。按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。"
+    },
+    {
+      "tone": "accent",
+      "tag": "活跃头部玩家与生态共现",
+      "title": "识别 20 个高频提及企业/品牌主体",
+      "body": "样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。"
+    },
+    {
+      "tone": "navy",
+      "tag": "信源权威度与风险信号提示",
+      "title": "T1/T2 权威财经科技媒体占比约 100.0%",
+      "body": "覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇，建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。"
+    }
+  ],
+  "executive_summary": [
+    "【每月报道量及最多的月份】「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰：在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。",
+    "【核心商业议题与叙事主线】「商业化落地与量产交付」为样本中最常见的报道主题（约 27.3%）：经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）。按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。",
+    "【活跃头部玩家与生态共现】识别 20 个高频提及企业/品牌主体：样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。",
+    "【信源权威度与风险信号提示】T1/T2 权威财经科技媒体占比约 100.0%：覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇，建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。"
+  ],
+  "metrics": [
+    {
+      "label": "窗口月度切片总量",
+      "value": "1,152",
+      "hint": "2026-06-01~2026-12-08 按月切片合计"
+    },
+    {
+      "label": "去重深度有效报道",
+      "value": "183",
+      "hint": "原始 235 条跨来源去重"
+    },
+    {
+      "label": "热点峰值月份",
+      "value": "2026-08 (389篇)",
+      "hint": "完整月均 186.7 篇"
+    },
+    {
+      "label": "高频提及玩家主体",
+      "value": "20 家",
+      "hint": "识别同题共现 9 组"
+    },
+    {
+      "label": "权威媒体占比",
+      "value": "约 100.0%",
+      "hint": "覆盖 5 家媒体信源"
+    },
+    {
+      "label": "主导商业主题",
+      "value": "商业化落地与量产交付",
+      "hint": "占比约 27.3%"
+    }
+  ],
+  "caliber": {
+    "match_target": "人形机器人",
+    "match_type": "行业资讯及相关专题检索（2026-06-01~2026-12-08）",
+    "data_scope": "观察主题为「人形机器人」及关联专题「具身智能」，时间窗口为 2026-06-01 至 2026-12-08；按 7 个自然月分别统计报道量（累计 1,152 篇），深度内容分析覆盖多页采样去重后的 183 篇独立报道（窗口单次查询命中总量 500 篇）。",
+    "reference_basis": "公开行业新闻资讯检索、专题资讯跟踪通道、媒体权威层级词典与标题商业信号规则模型。",
+    "products": [
+      "行业资讯检索",
+      "资讯主题跟踪"
+    ],
+    "limit": "1. 公开性边界：基于公开新闻资讯渠道检索形成，未公开的闭门融资、保密合作协议与非公开产线交付数据不在覆盖范围内。 2. 月度总量与明细样本分层：月度热度曲线采用逐自然月独立切片统计（规避单次查询 500 条上限截断）；主题聚类、玩家声量与共现基于多页深度采样的去重样本计算。 3. 报道倾向与主题按标题中的关键词划分，引用个别报道前请查看原文。 4. 时效说明：观察窗口末月如未满自然月（如截至 12-08），已标注为「进行中不完整月」，月度环比比较仅在完整自然月间执行。"
+  },
+  "core_analysis": {
+    "scenario_mode": "track",
+    "track_intelligence": {
+      "keyword": "人形机器人",
+      "pub_start": "2026-06-01",
+      "pub_end": "2026-12-08",
+      "related_topics": [
+        "具身智能"
+      ],
+      "upstream_window_total": 500,
+      "monthly_trend": [
+        {
+          "month": "2026-06",
+          "count": 122,
+          "partial": false,
+          "date_range": "2026-06-01~2026-06-30"
+        },
+        {
+          "month": "2026-07",
+          "count": 189,
+          "partial": false,
+          "date_range": "2026-07-01~2026-07-31"
+        },
+        {
+          "month": "2026-08",
+          "count": 389,
+          "partial": false,
+          "date_range": "2026-08-01~2026-08-31"
+        },
+        {
+          "month": "2026-09",
+          "count": 161,
+          "partial": false,
+          "date_range": "2026-09-01~2026-09-30"
+        },
+        {
+          "month": "2026-10",
+          "count": 103,
+          "partial": false,
+          "date_range": "2026-10-01~2026-10-31"
+        },
+        {
+          "month": "2026-11",
+          "count": 156,
+          "partial": false,
+          "date_range": "2026-11-01~2026-11-30"
+        },
+        {
+          "month": "2026-12",
+          "count": 32,
+          "partial": true,
+          "date_range": "2026-12-01~2026-12-08"
+        }
+      ],
+      "theme_clusters": [
+        {
+          "theme": "商业化落地与量产交付",
+          "count": 50,
+          "share_pct": 27.3,
+          "total_mentions": 63,
+          "sample_title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展"
+        },
+        {
+          "theme": "技术突破与具身大模型",
+          "count": 49,
+          "share_pct": 26.8,
+          "total_mentions": 61,
+          "sample_title": "海量数据淬炼智脑"
+        },
+        {
+          "theme": "行业日常动态",
+          "count": 35,
+          "share_pct": 19.1,
+          "total_mentions": 37,
+          "sample_title": "智驾收费前夜：狂欢、反悔与重塑"
+        },
+        {
+          "theme": "资本融资与上市IPO",
+          "count": 24,
+          "share_pct": 13.1,
+          "total_mentions": 30,
+          "sample_title": "DeepSeek持续加码具身智能赛道，人形机器人概念探底回升，多股涨停"
+        },
+        {
+          "theme": "政策标准与产业集群",
+          "count": 19,
+          "share_pct": 10.4,
+          "total_mentions": 24,
+          "sample_title": "揭幕！“冰丝带”迎来首届朝阳区中学生人形机器人足球联赛"
+        },
+        {
+          "theme": "供应链与风险挑战",
+          "count": 6,
+          "share_pct": 3.3,
+          "total_mentions": 8,
+          "sample_title": "震惊！华强北正把机器人打成了白菜价？"
+        }
+      ],
+      "sentiment_dist": [
+        {
+          "label": "偏正面",
+          "count": 51,
+          "share_pct": 27.9
+        },
+        {
+          "label": "偏中性",
+          "count": 124,
+          "share_pct": 67.8
+        },
+        {
+          "label": "偏谨慎/风险",
+          "count": 8,
+          "share_pct": 4.4
+        }
+      ],
+      "top_sources": [
+        {
+          "source": "腾讯网",
+          "tier": "T2 头部财经科技媒体",
+          "count": 128,
+          "share_pct": 69.9
+        },
+        {
+          "source": "IT之家",
+          "tier": "T2 头部财经科技媒体",
+          "count": 39,
+          "share_pct": 21.3
+        },
+        {
+          "source": "中国新闻网",
+          "tier": "T1 央媒与权威官媒/主流财经",
+          "count": 9,
+          "share_pct": 4.9
+        },
+        {
+          "source": "新华网",
+          "tier": "T1 央媒与权威官媒/主流财经",
+          "count": 4,
+          "share_pct": 2.2
+        },
+        {
+          "source": "联合早报",
+          "tier": "T1 央媒与权威官媒/主流财经",
+          "count": 3,
+          "share_pct": 1.6
+        }
+      ],
+      "media_tiers": [
+        {
+          "tier": "T2 头部财经科技媒体",
+          "count": 167,
+          "share_pct": 91.3
+        },
+        {
+          "tier": "T1 央媒与权威官媒/主流财经",
+          "count": 16,
+          "share_pct": 8.7
+        }
+      ],
+      "mentioned_players": [
+        {
+          "player": "小鹏",
+          "mentions": 16,
+          "reprint_total": 19,
+          "share_pct": 8.7,
+          "main_themes": "商业化落地与量产交付(9)、技术突破与具身大模型(5)",
+          "latest_date": "2026-12-06",
+          "sample_title": "小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段"
+        },
+        {
+          "player": "宇树科技",
+          "mentions": 14,
+          "reprint_total": 14,
+          "share_pct": 7.7,
+          "main_themes": "行业日常动态(6)、资本融资与上市IPO(5)",
+          "latest_date": "2026-12-01",
+          "sample_title": "好家伙！宇树机器人在韩国商场当起停车指引员，网友：卷出海了"
+        },
+        {
+          "player": "特斯拉(Optimus)",
+          "mentions": 12,
+          "reprint_total": 14,
+          "share_pct": 6.6,
+          "main_themes": "商业化落地与量产交付(4)、行业日常动态(2)",
+          "latest_date": "2026-12-05",
+          "sample_title": "马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用"
+        },
+        {
+          "player": "DeepSeek",
+          "mentions": 6,
+          "reprint_total": 10,
+          "share_pct": 3.3,
+          "main_themes": "资本融资与上市IPO(2)、技术突破与具身大模型(2)",
+          "latest_date": "2026-12-08",
+          "sample_title": "DeepSeek持续加码具身智能赛道，人形机器人概念探底回升，多股涨停"
+        },
+        {
+          "player": "优必选",
+          "mentions": 6,
+          "reprint_total": 9,
+          "share_pct": 3.3,
+          "main_themes": "技术突破与具身大模型(2)、行业日常动态(2)",
+          "latest_date": "2026-12-08",
+          "sample_title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展"
+        },
+        {
+          "player": "三星",
+          "mentions": 4,
+          "reprint_total": 4,
+          "share_pct": 2.2,
+          "main_themes": "商业化落地与量产交付(3)、技术突破与具身大模型(1)",
+          "latest_date": "2026-12-02",
+          "sample_title": "消息称三星人形机器人将采用双电池组设计，续航2-4小时"
+        },
+        {
+          "player": "小米",
+          "mentions": 3,
+          "reprint_total": 3,
+          "share_pct": 1.6,
+          "main_themes": "商业化落地与量产交付(1)、行业日常动态(1)",
+          "latest_date": "2026-12-02",
+          "sample_title": "小米发布具身领域首个通用具身多视角生成与编辑模型Xiaomi-Robotics-U1"
+        },
+        {
+          "player": "Figure AI",
+          "mentions": 2,
+          "reprint_total": 2,
+          "share_pct": 1.1,
+          "main_themes": "供应链与风险挑战(2)",
+          "latest_date": "2026-11-26",
+          "sample_title": "马斯克质疑称多数机器人演示是摆拍，Figure接招用41秒视频回击"
+        },
+        {
+          "player": "傅利叶智能",
+          "mentions": 2,
+          "reprint_total": 2,
+          "share_pct": 1.1,
+          "main_themes": "技术突破与具身大模型(2)",
+          "latest_date": "2026-11-17",
+          "sample_title": "独家｜对话傅利叶顾捷：我们会守住边界，不做大脑"
+        },
+        {
+          "player": "逐际动力",
+          "mentions": 2,
+          "reprint_total": 2,
+          "share_pct": 1.1,
+          "main_themes": "技术突破与具身大模型(2)",
+          "latest_date": "2026-12-01",
+          "sample_title": "逐际动力创始人张巍：具身智能不可能由少数企业通吃，规模化至少要等到2028年"
+        },
+        {
+          "player": "Google",
+          "mentions": 1,
+          "reprint_total": 3,
+          "share_pct": 0.5,
+          "main_themes": "技术突破与具身大模型(1)",
+          "latest_date": "2026-11-30",
+          "sample_title": "打穿谷歌Genie4！成立4个月的中国黑马亮出「真」物理世界模拟器"
+        },
+        {
+          "player": "天翼电信",
+          "mentions": 1,
+          "reprint_total": 3,
+          "share_pct": 0.5,
+          "main_themes": "商业化落地与量产交付(1)",
+          "latest_date": "2026-12-08",
+          "sample_title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展"
+        },
+        {
+          "player": "银河通用",
+          "mentions": 1,
+          "reprint_total": 2,
+          "share_pct": 0.5,
+          "main_themes": "资本融资与上市IPO(1)",
+          "latest_date": "2026-12-05",
+          "sample_title": "被同行质疑“制造虚假收入”，银河通用撑得起200亿估值吗？"
+        },
+        {
+          "player": "LG电子",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "商业化落地与量产交付(1)",
+          "latest_date": "2026-12-01",
+          "sample_title": "LG电子官宣CES2027前夕首发双足版本LGCLOiD人形机器人"
+        },
+        {
+          "player": "Meta",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "技术突破与具身大模型(1)",
+          "latest_date": "2026-10-31",
+          "sample_title": "消息称Meta与中国企业傅利叶打造人形机器人原型，号称Muse模型的物理化身"
+        },
+        {
+          "player": "MiniMax",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "行业日常动态(1)",
+          "latest_date": "2026-12-05",
+          "sample_title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人"
+        },
+        {
+          "player": "众擎机器人",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "行业日常动态(1)",
+          "latest_date": "2026-11-25",
+          "sample_title": "众擎CEO赵同阳：人形机器人进入商业化关键阶段，下一阶段比拼的是工程能力"
+        },
+        {
+          "player": "国华智能",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "商业化落地与量产交付(1)",
+          "latest_date": "2026-12-07",
+          "sample_title": "国华智能北上布局：在京建成机器人中试与组装基地"
+        },
+        {
+          "player": "智元机器人",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "技术突破与具身大模型(1)",
+          "latest_date": "2026-11-18",
+          "sample_title": "智元王闯：会干活才是人形机器人的真本事，长隆具身智能乐园已部署近500台机器人"
+        },
+        {
+          "player": "月之暗面",
+          "mentions": 1,
+          "reprint_total": 1,
+          "share_pct": 0.5,
+          "main_themes": "行业日常动态(1)",
+          "latest_date": "2026-12-05",
+          "sample_title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人"
+        }
+      ],
+      "cooccurrence_pairs": [
+        {
+          "entity_a": "优必选",
+          "entity_b": "天翼电信",
+          "pair_label": "优必选 × 天翼电信",
+          "count": 1,
+          "example_title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展"
+        },
+        {
+          "entity_a": "小米",
+          "entity_b": "小鹏",
+          "pair_label": "小米 × 小鹏",
+          "count": 1,
+          "example_title": "何小鹏带IRON人形机器人到2026广州车展小米展台互动，和李肖爽互祝大卖"
+        },
+        {
+          "entity_a": "Figure AI",
+          "entity_b": "特斯拉(Optimus)",
+          "pair_label": "Figure AI × 特斯拉(Optimus)",
+          "count": 1,
+          "example_title": "马斯克质疑称多数机器人演示是摆拍，Figure接招用41秒视频回击"
+        },
+        {
+          "entity_a": "宇树科技",
+          "entity_b": "小米",
+          "pair_label": "宇树科技 × 小米",
+          "count": 1,
+          "example_title": "雷军、李彦宏、王兴兴、曾毓群等齐聚，再谈AI与机器人未来"
+        },
+        {
+          "entity_a": "Meta",
+          "entity_b": "傅利叶智能",
+          "pair_label": "Meta × 傅利叶智能",
+          "count": 1,
+          "example_title": "消息称Meta与中国企业傅利叶打造人形机器人原型，号称Muse模型的物理化身"
+        },
+        {
+          "entity_a": "DeepSeek",
+          "entity_b": "海天瑞声",
+          "pair_label": "DeepSeek × 海天瑞声",
+          "count": 1,
+          "example_title": "梁文锋再出手！物理AI概念大爆发，海天瑞声等多股20CM涨停"
+        },
+        {
+          "entity_a": "DeepSeek",
+          "entity_b": "MiniMax",
+          "pair_label": "DeepSeek × MiniMax",
+          "count": 1,
+          "example_title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人"
+        },
+        {
+          "entity_a": "DeepSeek",
+          "entity_b": "月之暗面",
+          "pair_label": "DeepSeek × 月之暗面",
+          "count": 1,
+          "example_title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人"
+        },
+        {
+          "entity_a": "MiniMax",
+          "entity_b": "月之暗面",
+          "pair_label": "MiniMax × 月之暗面",
+          "count": 1,
+          "example_title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人"
+        }
+      ],
+      "key_events": [
+        {
+          "title": "DeepSeek持续加码具身智能赛道，人形机器人概念探底回升，多股涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A06KZ800",
+          "reprint_count": 4,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek"
+          ],
+          "players_display": "DeepSeek",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/038/935.htm",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选",
+            "天翼电信"
+          ],
+          "players_display": "优必选、天翼电信",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/037/835.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "小鹏IRON登场，人形机器人的全球竞速",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A0DFXL00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "打穿谷歌Genie4！成立4个月的中国黑马亮出「真」物理世界模拟器",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A094TD00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "Google"
+          ],
+          "players_display": "Google",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "马斯克再现大手笔，把德国百年机床厂买了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A073QS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "消息称Meta与中国企业傅利叶打造人形机器人原型，号称Muse模型的物理化身",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-31",
+          "pub_month": "2026-10",
+          "url": "https://www.ithome.com/1/020/636.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "傅利叶智能",
+            "Meta"
+          ],
+          "players_display": "傅利叶智能、Meta",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "昔日孝感首富离婚，身家75亿创业夫妻反目，公司股价年内大跌30%",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-30",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261030A0E59500",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "10秒打完6颗螺丝，人形机器人不只会后空翻！广东已有超2000台进厂干活，外国客商排队参观",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-30",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261030A035ZK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "具身智能落地，从犯错开始",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-30",
+          "pub_month": "2026-09",
+          "url": "https://news.qq.com/rain/a/20260929A0D3VG00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "记者手记：探寻人工智能产业落地破局之路",
+          "source": "新华网",
+          "sources": [
+            "新华网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-29",
+          "pub_month": "2026-09",
+          "url": "http://www.news.cn/20260929/7d4c7e684b3640188a0d0fd53936ca9f/c.html",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "人形机器人还没量产，PEEK的泡沫先吹起来了？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-29",
+          "pub_month": "2026-09",
+          "url": "https://news.qq.com/rain/a/20260929A08KD800",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "上市仅9个交易日！宇树科技股价近乎腰斩",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0A3GZ00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "股价接近腰斩，宇树科技正在疯狂补“脑”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A09IKK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "9天腰斩！宇树科技2000亿市值蒸发",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0CQI800",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "当人形、四足都拿起焊枪，背后争的是同一颗“焊接大脑”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0B21Y00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "去年的机器人跳远冠军，今年改跳舞了｜机器人发展看北京",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0AAU400",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "宇树科技10天后打新，中一签或需缴5.2万元",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0A1CI00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-07)"
+        }
+      ],
+      "articles": [
+        {
+          "title": "DeepSeek持续加码具身智能赛道，人形机器人概念探底回升，多股涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A06KZ800",
+          "reprint_count": 4,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek"
+          ],
+          "players_display": "DeepSeek",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/038/935.htm",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选",
+            "天翼电信"
+          ],
+          "players_display": "优必选、天翼电信",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "海量数据淬炼智脑",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A04K0H00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "梁文锋再出手！物理AI概念大爆发，海天瑞声等多股20CM涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A09K2W00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek",
+            "海天瑞声"
+          ],
+          "players_display": "DeepSeek、海天瑞声",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A08ULW00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek"
+          ],
+          "players_display": "DeepSeek",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "大模型公司杀入，具身大脑的剧本变了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-08",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261208A04WA600",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "震惊！华强北正把机器人打成了白菜价？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261207A07QDJ00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "揭幕！“冰丝带”迎来首届朝阳区中学生人形机器人足球联赛",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-12)",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261207A07FAS00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-12)"
+        },
+        {
+          "title": "身高2.05米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/037/853.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/037/835.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261207A0AWIJ00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "国华智能北上布局：在京建成机器人中试与组装基地",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261207A087VX00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "国华智能"
+          ],
+          "players_display": "国华智能",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "香港具身智能产业加速“进化升级”",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-07",
+          "pub_month": "2026-12",
+          "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744014.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-06",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/037/777.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "具身公司的桌子要被掀翻了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-06",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261206A0569100",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "具身大脑公司劲敌来了！不止巨头，国产AI大模型三小龙也入局了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261205A0CCL900",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/037/567.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "被同行质疑“制造虚假收入”，银河通用撑得起200亿估值吗？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261205A09YDM00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "银河通用"
+          ],
+          "players_display": "银河通用",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "八大园区托举科创团队，北京朝阳区“光智空间”拔节生长",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261205A04EO300",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "广西—北京航空航天大学东盟具身智能创新中心落地运营",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743443.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-05",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261205A0C65600",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek",
+            "MiniMax",
+            "月之暗面"
+          ],
+          "players_display": "DeepSeek、MiniMax、月之暗面",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "6G来了？机器狗巡逻，全息通话安排上了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261204A08MQE00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "英国金融时报：中国计划制定规则，防止人们迷恋机器人",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261204A05UVA00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "马斯克：特斯拉Optimus人形机器人预计2027年Q4规模化生产",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/036/794.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "首日高开90%！常州跑出一个工业具身智能IPO",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261204A0C30600",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "国产机器人芯片TOP2：一个在铺路，一个在凿山",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261204A07RML00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "抢滩具身智能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742518.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [
+            "欣旺达"
+          ],
+          "players_display": "欣旺达",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "理想汽车CEO李想：汽车行业将走向理性化整合，具身智能形成规模化经济价值至少还需五年",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-04",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/036/897.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "理想汽车"
+          ],
+          "players_display": "理想汽车",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "Counterpoint：今年Q3全球人形机器人出货突破1.6万台，服务场景成核心增长驱动力",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/036/682.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "中国航展上，人形机器兵首次亮相！",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261203A0EKS800",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "半导体重回深圳一级市场融资主线",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261203A0DIQW00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "Omdia：2031年人形机器人出货量将超112万台，灵巧手与触觉感知是商用核心瓶颈",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/036/596.htm",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "券商晨会精华：DeepSeek昇腾推理进入规模化应用关注国产推理算力及配套软件生态",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "专题-人形机器人"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261203A05DOH00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek"
+          ],
+          "players_display": "DeepSeek",
+          "channel_display": "行业资讯 / 专题-人形机器人"
+        },
+        {
+          "title": "大兴区布局机器人高端智造产业基地，首期园区年底亮相",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261203A0E2HL00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "大模型天才，集体转向机器人",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-03",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261203A0CH3700",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "北京：加快具身智能商业落地，打造国家级人形机器人数据训练场和具身数据开源平台",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261202A07TUO00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "我国拟制定标准规范人形机器人伦理设计要求",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "我国拟制定标准规范人形机器人伦理设计要求我国拟制定标准规范人形机器人伦理设计要求",
+          "source": "新华网",
+          "sources": [
+            "新华网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "多只宽基ETF放量拉升，“华”字辈多股涨停！二者提示同一件事",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261202A0AU7100",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/036/037.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "消息称三星人形机器人将采用双电池组设计，续航2-4小时",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/035/803.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "三星"
+          ],
+          "players_display": "三星",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "中国首个“合规+金融”具身智能数据出海服务载体落地天津",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741664.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "北京高精尖产业数据行动计划印发：具身智能、太空算力、集成电路有了数据集清单",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261202A0BYY200",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "人形整机厂，快要“撑”不住了？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261202A08E6600",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "小米发布具身领域首个通用具身多视角生成与编辑模型Xiaomi-Robotics-U1",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-02",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/035/837.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小米"
+          ],
+          "players_display": "小米",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "智驾收费前夜：狂欢、反悔与重塑",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A0F5KS00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "好家伙！宇树机器人在韩国商场当起停车指引员，网友：卷出海了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A0G39B00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "瞄准机器人上游！特斯拉拟购德国机床厂，机床板块拉升（附股）",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A07WLP00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人概念局部回暖光洋股份7天5板续创历史新高",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A06LC800",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "LG电子官宣CES2027前夕首发双足版本LGCLOiD人形机器人",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/035/005.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "LG电子"
+          ],
+          "players_display": "LG电子",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "上海：鼓励脑机接口与人形机器人融合的产品解决方案",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/034/819.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "自变量具身黑客松：150个任务与Astra之辩",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A07T9E00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "梁文锋加快布局物理AI，DeepSeek被曝小规模招聘具身智能人才",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/035/296.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "DeepSeek"
+          ],
+          "players_display": "DeepSeek",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "逐际动力创始人张巍：具身智能不可能由少数企业通吃，规模化至少要等到2028年",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://www.ithome.com/1/035/186.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "逐际动力"
+          ],
+          "players_display": "逐际动力",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "区领导走访“服务包”企业并调研具身智能生态基地",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-12-01",
+          "pub_month": "2026-12",
+          "url": "https://news.qq.com/rain/a/20261201A00QD900",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "小鹏IRON登场，人形机器人的全球竞速",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A0DFXL00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "打穿谷歌Genie4！成立4个月的中国黑马亮出「真」物理世界模拟器",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A094TD00",
+          "reprint_count": 3,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "Google"
+          ],
+          "players_display": "Google",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "“塑料之王”加速国产化，有望加快应用于人形机器人",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A0E17300",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "讨厌的人形机器人公司，终于被大家发现了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A0B3YO00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "人形机器人概念涨势扩大浙江荣泰等十余股涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "月度精选(2026-11)"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A07H7R00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 月度精选(2026-11)"
+        },
+        {
+          "title": "马斯克再现大手笔，把德国百年机床厂买了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A073QS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "全球具身智能黑客松深圳站：选手两天提交150个复杂任务",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740118.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "逐际动力创始人张巍：具身智能像2000年门户网站时代的互联网",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/730.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "逐际动力"
+          ],
+          "players_display": "逐际动力",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "世界模型之下，国产芯片的两场硬仗",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-30",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261130A068YN00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "单卡3小时生成12.9万动作，人形训练砍掉千倍算力开销",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A0AMRK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "64岁农民手搓63个机器人，荒了十亩地，儿子说：我爸生不逢时",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261129A0D4J500",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "优必选发布全新一代工业人形机器人WalkerS3，供应链全链条国产化率超93%",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/100.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "优必选发布全新一代工业人形机器人WalkerS3，号称“更轻、更快、更强壮、更聪明”",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/100.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "消息称三星人形机器人原型已向董事会展示，计划明年1月CES公开亮相",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/088.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "三星"
+          ],
+          "players_display": "三星",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "三星自研人形机器人将于CES2027首秀，主打“进厂打工”能力",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/056.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "三星"
+          ],
+          "players_display": "三星",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "A股现7亿元物理AI算力大单具身智能算力需求开始放量？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261129A0DALI00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "具身智能的终局玩家，可能不是机器人公司",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261129A0ATN100",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "规划热、采购冷电力机器人产业链为何难见“大结果”？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-29",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261129A08HLU00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/034/034.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年增长预期",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A0E6P600",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "特斯拉拟购德国百年机床厂资产：马斯克为Optimus量产铺路",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A0017Z00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "秀我中国丨走进人形机器人的考核现场",
+          "source": "新华网",
+          "sources": [
+            "新华网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "http://www.news.cn/20261128/38e8f4ae4dfa4d7391416e910559971a/c.html",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "大摩最新中国人形机器人产业链48家全景：大脑提速，供应商先受益",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A0AJSQ00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "海淀五年看变化|现代产业拔节生长",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A06I3W00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "道指涨近600点，美股芯片股大爆发，闪迪狂飙近16%，Anthropic涨近11%，中概股拉升，加密货币近10万人爆仓",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A04QEI00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "国家再提严防“伪科技”！17亿人形机器人中标额背后，藏着什么问题？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A04H6C00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "首个开源鸿蒙社区打造的具身智能操作系统RoboOH2.0正式发布",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/033/980.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "具身智能还在等突破，VC已经换赛道了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-28",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261128A0615B00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "拼豆、捡垃圾、跳啦啦操，超40个机器人项目在2026亦庄具身智能嘉年华“秀绝活”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A0GVGQ00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "北京亦庄发布“未来机域”具身智能国际开源社区建设计划",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A0GVHS00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A0C09B00",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "机器人的商场生意，到底谁在挣钱？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A06EI700",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "活力奔涌这五年⑪丨特色产业“长”出来，京西大地“新”起来",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A0ABL700",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "何小鹏谈“IRON人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/033/344.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "何小鹏带IRON人形机器人到2026广州车展小米展台互动，和李肖爽互祝大卖",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/033/334.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏",
+            "小米"
+          ],
+          "players_display": "小鹏、小米",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "北京海淀：新一批硬科技项目入营“Z计划”，瞄准AI、具身智能",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-27",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261127A08PLV00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "北京亦庄举办E－BotDay2026人形机器人开发者大会发布多项具身智能成果",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯",
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A09Y6100",
+          "reprint_count": 2,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯 / 关联专题-具身智能"
+        },
+        {
+          "title": "王兴兴谈“盈利不是唯一指标”：想投入去做推动人类发展的科技",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0EXP600",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "机器人企业开始排队倒闭，太惨烈了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0CUQK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "何小鹏的物理AI野心藏不住了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0COBE00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "产线火热，“退役”无门？人形机器人“身后事”谁来管",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0BAAX00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "翻倍牛股3分钟直拉涨停，此前“章盟主”爆买超3亿元",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A09L6U00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "学会对话的小鹏人形机器人，当场反问了人类一道灵魂问题",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A09ET400",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "韩国人形机器人完成活体动物手术辅助验证，机器人ETF华夏（562500）震荡回调",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0766J00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "对话何小鹏：颠覆汽车公司的可能是机器人公司",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A05K4E00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "2027年打工潮要迎拐点？普通人往哪挣钱看清了",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261125A0H5FW00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "沃尔沃把人形机器人送进工厂：先学干活，明年年中正式上岗",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/939.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "小鹏汽车：IRON人形机器人售价或将与电动汽车相当",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/755.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "马斯克质疑称多数机器人演示是摆拍，Figure接招用41秒视频回击",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/739.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)",
+            "Figure AI"
+          ],
+          "players_display": "特斯拉(Optimus)、Figure AI",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "具身智能2026下半场：订单挤水分，大脑「祛魅」，资本算细账",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A0710N00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "具身智能洗牌前夜，一场关于技术与生存的对话",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-26",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261126A05Y9Y00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "小鹏人形机器人IRON预计2027年1月进入硬件量产阶段",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-25/10737811.shtml",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "小鹏最新人形机器人来了！今年研发花了30亿，明年1月量产",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261125A0ERMD00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "和机器人对视露出慈父笑，何小鹏哽咽回顾IRON机器人被质疑",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261125A0CBV400",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人销量过万？大部分卖给了学校！真正落地工厂还离得远",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261125A09D2R00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "又一家机器人独角兽爆雷",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261125A06FMR00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "行业首次：小鹏IRON人形机器人将亲自主持2026广州车展发布会",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/263.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "小鹏IRON人形机器人官宣明年Q2正式对外发布，Q1率先在小鹏国内门店实习",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/194.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "小鹏高阶通用人形机器人IRON真机亮相：再秀自然步伐，全身76自由度，不同部位软硬度不同",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/164.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "众擎CEO赵同阳：人形机器人进入商业化关键阶段，下一阶段比拼的是工程能力",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/062.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "众擎机器人"
+          ],
+          "players_display": "众擎机器人",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "浙江“科学咖啡馆”推动具身智能走向真实场景",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-25/10737796.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "机器人奔赴实景考场沈阳具身智能产业加速突围",
+          "source": "中国新闻网",
+          "sources": [
+            "中国新闻网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-25/10737703.shtml",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "小鹏发布图灵具身智能架构（VLA3.0），贯通具身硬件、本能、小脑和大脑",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-25",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/032/159.htm",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "具身智能48小时三笔亿元级融资：热钱全绕开了“人形整机”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261124A0BBNS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人概念再度拉升维宏股份等近20股涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261124A07BTO00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "AI消费硬件，即将“入冬”？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261124A06U8S00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "小鹏放出IRON人形机器人预热视频：可自主拿起书本、倒酒、充电",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/031/818.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "小鹏"
+          ],
+          "players_display": "小鹏",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人，又冲高！宇树大涨超5%",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261124A055CP00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "北京企业推出情感机器人“小唯”：有仿生人脸，还能感知触摸",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "关联专题-具身智能"
+          ],
+          "pub_date": "2026-11-24",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261124A0CWHM00",
+          "reprint_count": 1,
+          "is_primary": false,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "关联专题-具身智能"
+        },
+        {
+          "title": "稳市“组合拳”落地，A股探底回升到位了吗？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261123A09LSQ00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "A股收评：创业板指低开高走涨超3%全市场超4600只个股上涨，151只个股涨停",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261123A09HV200",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "利好密集发布，真金白银来了！A股，这一板块涨停潮起",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261123A07Y9G00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "Figure创始人：中国机器人现在只会跳舞，供应链正在去中国化",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261123A07BSL00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "Figure AI"
+          ],
+          "players_display": "Figure AI",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "宇树科技大涨，市值重回2500亿元",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261123A05N5C00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "日本工业机器人制造商安川电机：AI人形机器人将在2030年正式推出",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-23",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/030/954.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "河南郑州：人形机器人秀“功夫”吸引观众驻足观看",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-22",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261122A0ALFF00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "浙江最小县级行政区培育出78家上市企业——创新滨江：智创“产业雨林”成长记",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-22",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261122A09GHD00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "机器人进服装厂，样衣最快3小时出炉",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-21",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261121A03VF400",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "来深圳参加APEC，外国领导人为何“盯上”超市货架？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A0B9ZJ00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "马斯克短短24小时中国行，专门从深圳飞到上海",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A010MS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人遇冷：日租价从3000继续掉到1800，7月后融资普遍下滑",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A06XBS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "马斯克从深圳飞上海，现身上海特斯拉超级工厂：想来感谢中国团队；特斯拉副总裁陶琳发文",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A06PA600",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "17款人形，三门生意，多少水分？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A06FNK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "特斯拉副总裁陶琳：马斯克24小时中国行专门从深圳飞到上海",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A04C0Z00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "马斯克从深圳飞到上海，与特斯拉超级工厂员工合影，“感谢亚太以及中国团队”，提醒“摒弃短期投机思维”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-20",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261120A03V7B00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "优必选的美女帅哥们，想进家门再等等",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-19",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261119A0F01Y00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "马斯克：预计未来12-18个月Optimus人形机器人能做家务劳动",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-19",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261119A0CT6U00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "特斯拉(Optimus)"
+          ],
+          "players_display": "特斯拉(Optimus)",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "「赛博爱豆」要来了？宇树科技将牵手韩国公司，打造机器人女团",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-19",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261119A0AYQV00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "不领工资、不喊累：人形机器人开始在赛力斯超级工厂“上班”了｜车研所",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-19",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261119A08ZKG00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "赛力斯"
+          ],
+          "players_display": "赛力斯",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "“小渔村”奇迹，欢迎抄作业",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-19",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261119A04EUS00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "“港”你知：在香港，寻找会“动手”的具身智能",
+          "source": "新华网",
+          "sources": [
+            "新华网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "http://www.news.cn/20261118/56eaab8d83804e138e44ba20800caf6a/c.html",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "最近，中小学生忙着跟机器人“较劲儿”！",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261118A0B18T00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "消息称三星电子计划在CES2027发布2款人形机器人",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/029/087.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "三星"
+          ],
+          "players_display": "三星",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "为什么是深圳",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261118A098MU00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "美联社：“中国科技正在惊艳世界”，中国机构吸引顶尖AI人才占比超美国",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261118A08QM300",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "智元王闯：会干活才是人形机器人的真本事，长隆具身智能乐园已部署近500台机器人",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/028/996.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "智元机器人"
+          ],
+          "players_display": "智元机器人",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "波士顿动力人形机器人首次进入半导体制造领域，Atlas明年在格罗方德工厂测试",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-18",
+          "pub_month": "2026-11",
+          "url": "https://www.ithome.com/1/028/700.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "波士顿动力"
+          ],
+          "players_display": "波士顿动力",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "雷军、李彦宏、王兴兴、曾毓群等齐聚，再谈AI与机器人未来",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-17",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261117A0CDUX00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技",
+            "小米"
+          ],
+          "players_display": "宇树科技、小米",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "独家｜对话傅利叶顾捷：我们会守住边界，不做大脑",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-17",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261117A0BU8H00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "傅利叶智能"
+          ],
+          "players_display": "傅利叶智能",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "先靠脸出圈，再靠单臂15kg进厂？会换电、能被训练，它盯上的是真实工位",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-17",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261117A0BRY700",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "三娃奶爸把卧室改造成“抓娃娃机”，售价795美元｜开源",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-16",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261116A0DMUB00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "人形机器人上夜班，人类在隔壁当保姆？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-16",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261116A08NLT00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "单月卖出并交付351台，贾跃亭反转了？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "行业资讯"
+          ],
+          "pub_date": "2026-11-16",
+          "pub_month": "2026-11",
+          "url": "https://news.qq.com/rain/a/20261116A08ISH00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "行业资讯"
+        },
+        {
+          "title": "消息称Meta与中国企业傅利叶打造人形机器人原型，号称Muse模型的物理化身",
+          "source": "IT之家",
+          "sources": [
+            "IT之家"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-31",
+          "pub_month": "2026-10",
+          "url": "https://www.ithome.com/1/020/636.htm",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "傅利叶智能",
+            "Meta"
+          ],
+          "players_display": "傅利叶智能、Meta",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "美国的美甲机器人已经打到“只剩一家”了？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-31",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261031A06G1X00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "昔日孝感首富离婚，身家75亿创业夫妻反目，公司股价年内大跌30%",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-30",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261030A0E59500",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "宇树现人形",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-30",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261030A06B3500",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "10秒打完6颗螺丝，人形机器人不只会后空翻！广东已有超2000台进厂干活，外国客商排队参观",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-10)"
+          ],
+          "pub_date": "2026-10-30",
+          "pub_month": "2026-10",
+          "url": "https://news.qq.com/rain/a/20261030A035ZK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-10)"
+        },
+        {
+          "title": "应对人口老龄化内政团队人形机器人发展中心开幕",
+          "source": "联合早报",
+          "sources": [
+            "联合早报"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-30",
+          "pub_month": "2026-09",
+          "url": "https://www.zaobao.com/news/singapore/story20260930-9761418",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "首台人形机器人预定后年试验与内政团队人员并肩执行任务",
+          "source": "联合早报",
+          "sources": [
+            "联合早报"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-30",
+          "pub_month": "2026-09",
+          "url": "https://www.zaobao.com/news/singapore/story20260930-9761418",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "具身智能落地，从犯错开始",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-30",
+          "pub_month": "2026-09",
+          "url": "https://news.qq.com/rain/a/20260929A0D3VG00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "记者手记：探寻人工智能产业落地破局之路",
+          "source": "新华网",
+          "sources": [
+            "新华网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-29",
+          "pub_month": "2026-09",
+          "url": "http://www.news.cn/20260929/7d4c7e684b3640188a0d0fd53936ca9f/c.html",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "人形机器人还没量产，PEEK的泡沫先吹起来了？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-09)"
+          ],
+          "pub_date": "2026-09-29",
+          "pub_month": "2026-09",
+          "url": "https://news.qq.com/rain/a/20260929A08KD800",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-09)"
+        },
+        {
+          "title": "9天腰斩！宇树科技2000亿市值蒸发",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0CQI800",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "宇树的王｜《财经》封面",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0AGIA00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "A股8月收官：宇树9天近腰斩，星宇深陷“羞辱式裁员”跌进前十",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0B4TN00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "供应链与风险挑战",
+          "sentiment": "偏谨慎/风险",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "上市仅9个交易日！宇树科技股价近乎腰斩",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A0A3GZ00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "股价接近腰斩，宇树科技正在疯狂补“脑”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-08)"
+          ],
+          "pub_date": "2026-08-31",
+          "pub_month": "2026-08",
+          "url": "https://news.qq.com/rain/a/20260831A09IKK00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "资本融资与上市IPO",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-08)"
+        },
+        {
+          "title": "A股大涨！尾盘多股跳水",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0BEWN00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "当人形、四足都拿起焊枪，背后争的是同一颗“焊接大脑”",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0B21Y00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "技术突破与具身大模型",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "去年的机器人跳远冠军，今年改跳舞了｜机器人发展看北京",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0AAU400",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "宇树科技10天后打新，中一签或需缴5.2万元",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A0A1CI00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "宇树科技"
+          ],
+          "players_display": "宇树科技",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "无人机加了条腿，跳出了一个新硬件品类",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-07)"
+          ],
+          "pub_date": "2026-07-31",
+          "pub_month": "2026-07",
+          "url": "https://news.qq.com/rain/a/20260731A08YZM00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-07)"
+        },
+        {
+          "title": "最高近百万元的“赛博伴侣”，谁会买单",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-06)"
+          ],
+          "pub_date": "2026-06-30",
+          "pub_month": "2026-06",
+          "url": "https://news.qq.com/rain/a/20260630A0AYHN00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "政策标准与产业集群",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-06)"
+        },
+        {
+          "title": "优必选AI伴侣99万，2亿单身狗“爱”不起",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-06)"
+          ],
+          "pub_date": "2026-06-30",
+          "pub_month": "2026-06",
+          "url": "https://news.qq.com/rain/a/20260630A0AJ0J00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [
+            "优必选"
+          ],
+          "players_display": "优必选",
+          "channel_display": "月度精选(2026-06)"
+        },
+        {
+          "title": "“机器人伴侣”订单破1万台，仅限成人购买！Pro版16.98万，Ultra男女版各99万、88万，公司CEO回应：量产、技术难度较高",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-06)"
+          ],
+          "pub_date": "2026-06-30",
+          "pub_month": "2026-06",
+          "url": "https://news.qq.com/rain/a/20260630A0AAO200",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "商业化落地与量产交付",
+          "sentiment": "偏正面",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-06)"
+        },
+        {
+          "title": "中国第一所机器人学校开学",
+          "source": "联合早报",
+          "sources": [
+            "联合早报"
+          ],
+          "channels": [
+            "月度精选(2026-06)"
+          ],
+          "pub_date": "2026-06-30",
+          "pub_month": "2026-06",
+          "url": "https://www.zaobao.com/news/china/story20260630-9289510",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-06)"
+        },
+        {
+          "title": "谈恋爱的人形机器人，更好卖？",
+          "source": "腾讯网",
+          "sources": [
+            "腾讯网"
+          ],
+          "channels": [
+            "月度精选(2026-06)"
+          ],
+          "pub_date": "2026-06-30",
+          "pub_month": "2026-06",
+          "url": "https://news.qq.com/rain/a/20260630A07BIM00",
+          "reprint_count": 1,
+          "is_primary": true,
+          "theme": "行业日常动态",
+          "sentiment": "偏中性",
+          "media_tier": "T2 头部财经科技媒体",
+          "players": [],
+          "players_display": "-",
+          "channel_display": "月度精选(2026-06)"
+        }
+      ],
+      "channel_stats": {
+        "行业资讯": {
+          "total": 500,
+          "fetched": 120,
+          "pages": 6
+        },
+        "专题-人形机器人": {
+          "total": 500,
+          "fetched": 20
+        },
+        "关联专题-具身智能": {
+          "total": 500,
+          "fetched": 60
+        }
+      },
+      "kpis": {
+        "monthly_sum_total": 1152,
+        "upstream_window_total": 500,
+        "peak_month": "2026-08",
+        "peak_count": 389,
+        "avg_full_month": 186.7,
+        "mom_label": "+51.5%（2026-11 vs 2026-10）",
+        "clean_articles": 183,
+        "raw_articles": 235,
+        "unique_sources": 5,
+        "authority_share_pct": 100.0,
+        "unique_players": 20,
+        "cooccur_pairs": 9,
+        "top_theme": "商业化落地与量产交付",
+        "top_theme_pct": 27.3,
+        "pos_share_pct": 27.9,
+        "neg_share_pct": 4.4
+      },
+      "executive_highlights": [
+        {
+          "tone": "navy",
+          "tag": "每月报道量及最多的月份",
+          "title": "「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰",
+          "body": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。"
+        },
+        {
+          "tone": "ok",
+          "tag": "核心商业议题与叙事主线",
+          "title": "「商业化落地与量产交付」为样本中最常见的报道主题（约 27.3%）",
+          "body": "经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）。按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。"
+        },
+        {
+          "tone": "accent",
+          "tag": "活跃头部玩家与生态共现",
+          "title": "识别 20 个高频提及企业/品牌主体",
+          "body": "样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。"
+        },
+        {
+          "tone": "navy",
+          "tag": "信源权威度与风险信号提示",
+          "title": "T1/T2 权威财经科技媒体占比约 100.0%",
+          "body": "覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇，建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。"
+        }
+      ],
+      "charts": {
+        "monthly_line": {
+          "type": "line",
+          "area": true,
+          "x": [
+            "2026-06",
+            "2026-07",
+            "2026-08",
+            "2026-09",
+            "2026-10",
+            "2026-11",
+            "2026-12*"
+          ],
+          "series": [
+            {
+              "name": "人形机器人月度资讯量",
+              "data": [
+                122,
+                189,
+                389,
+                161,
+                103,
+                156,
+                32
+              ]
+            }
+          ]
+        },
+        "theme_hbar": {
+          "type": "bar",
+          "orient": "h",
+          "names": [
+            "供应链与风险挑战",
+            "政策标准与产业集群",
+            "资本融资与上市IPO",
+            "常规赛道动态",
+            "技术突破与具身大模型",
+            "商业化落地与量产交付"
+          ],
+          "values": [
+            6,
+            19,
+            24,
+            35,
+            49,
+            50
+          ]
+        },
+        "player_hbar": {
+          "type": "bar",
+          "orient": "h",
+          "names": [
+            "逐际动力",
+            "傅利叶智能",
+            "Figure AI",
+            "小米",
+            "三星",
+            "优必选",
+            "DeepSeek",
+            "特斯拉(Optimus)",
+            "宇树科技",
+            "小鹏"
+          ],
+          "values": [
+            2,
+            2,
+            2,
+            3,
+            4,
+            6,
+            6,
+            12,
+            14,
+            16
+          ]
+        },
+        "source_pie": {
+          "type": "pie",
+          "donut": true,
+          "data": [
+            {
+              "name": "腾讯网",
+              "value": 128
+            },
+            {
+              "name": "IT之家",
+              "value": 39
+            },
+            {
+              "name": "中国新闻网",
+              "value": 9
+            },
+            {
+              "name": "新华网",
+              "value": 4
+            },
+            {
+              "name": "联合早报",
+              "value": 3
+            }
+          ]
+        }
+      },
+      "data_hygiene": {
+        "raw_records": 235,
+        "clean_records": 183,
+        "dedup_removed": 40,
+        "off_topic_filtered": 12,
+        "anomaly_count": 12,
+        "findings_and_actions": [
+          {
+            "问题类型": "跨通道重复与多媒通稿折叠",
+            "发现情况": "从行业资讯多页、月度切片及关联专题共采集原始资讯 235 条，检出跨通道及同题重复 40 条。",
+            "处理方式": "按归一化标题主键自动去重折叠，保留精确转载频次与全部来源媒体清单，最终沉淀 183 篇唯一有效报道。"
+          },
+          {
+            "问题类型": "单次检索上限突破与关联专题噪声过滤",
+            "发现情况": "全窗口单次检索受平台单查询 500 条上限约束；关联专题（具身智能）中检出 12 条低相关性泛娱乐/非赛道噪声（如「明星真要下岗，轮到权志龙了？」等）。",
+            "处理方式": "采用按自然月逐月切片还原完整窗口月度热度（合计 1,152 篇），并自动剔除低相关性噪声确保主题与玩家排行纯净。"
+          }
+        ],
+        "summary_text": "共核查多通道原始赛道资讯 235 条，去重折叠 40 条、过滤关联专题低相关噪声 12 条，沉淀唯一有效深度报道 183 篇，并按自然月切片还原全窗口 1,152 篇热度曲线。"
+      },
+      "caliber_formal": {
+        "data_scope": "观察主题为「人形机器人」及关联专题「具身智能」，时间窗口为 2026-06-01 至 2026-12-08；按 7 个自然月分别统计报道量（累计 1,152 篇），深度内容分析覆盖多页采样去重后的 183 篇独立报道（窗口单次查询命中总量 500 篇）。",
+        "reference_basis": "公开行业新闻资讯检索、专题资讯跟踪通道、媒体权威层级词典与标题商业信号规则模型。",
+        "attention_points": [
+          "公开性边界：基于公开新闻资讯渠道检索形成，未公开的闭门融资、保密合作协议与非公开产线交付数据不在覆盖范围内。",
+          "月度总量与明细样本分层：月度热度曲线采用逐自然月独立切片统计（规避单次查询 500 条上限截断）；主题聚类、玩家声量与共现基于多页深度采样的去重样本计算。",
+          "报道倾向与主题按标题中的关键词划分，引用个别报道前请查看原文。",
+          "时效说明：观察窗口末月如未满自然月（如截至 12-08），已标注为「进行中不完整月」，月度环比比较仅在完整自然月间执行。"
+        ],
+        "attention_text": "1. 公开性边界：基于公开新闻资讯渠道检索形成，未公开的闭门融资、保密合作协议与非公开产线交付数据不在覆盖范围内。 2. 月度总量与明细样本分层：月度热度曲线采用逐自然月独立切片统计（规避单次查询 500 条上限截断）；主题聚类、玩家声量与共现基于多页深度采样的去重样本计算。 3. 报道倾向与主题按标题中的关键词划分，引用个别报道前请查看原文。 4. 时效说明：观察窗口末月如未满自然月（如截至 12-08），已标注为「进行中不完整月」，月度环比比较仅在完整自然月间执行。"
+      },
+      "dry_run": false
+    }
+  },
+  "representative_records": [
+    {
+      "标题": "DeepSeek持续加码具身智能赛道，人形机器人概念探底回升，多股涨停",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-08",
+      "主题": "资本融资与上市IPO",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+      "来源": "IT之家",
+      "发布日期": "2026-12-08",
+      "主题": "商业化落地与量产交付",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "海量数据淬炼智脑",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-08",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "梁文锋再出手！物理AI概念大爆发，海天瑞声等多股20CM涨停",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-08",
+      "主题": "资本融资与上市IPO",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-08",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "大模型公司杀入，具身大脑的剧本变了",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-08",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "震惊！华强北正把机器人打成了白菜价？",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-07",
+      "主题": "供应链与风险挑战",
+      "情绪倾向": "偏谨慎/风险"
+    },
+    {
+      "标题": "揭幕！“冰丝带”迎来首届朝阳区中学生人形机器人足球联赛",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-07",
+      "主题": "政策标准与产业集群",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "身高2.05米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+      "来源": "IT之家",
+      "发布日期": "2026-12-07",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+      "来源": "IT之家",
+      "发布日期": "2026-12-07",
+      "主题": "政策标准与产业集群",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "具身智能热潮中，他们给AI恋人“手搓”身体",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-07",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "国华智能北上布局：在京建成机器人中试与组装基地",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-07",
+      "主题": "商业化落地与量产交付",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "香港具身智能产业加速“进化升级”",
+      "来源": "中国新闻网",
+      "发布日期": "2026-12-07",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段",
+      "来源": "IT之家",
+      "发布日期": "2026-12-06",
+      "主题": "商业化落地与量产交付",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "具身公司的桌子要被掀翻了",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-06",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "具身大脑公司劲敌来了！不止巨头，国产AI大模型三小龙也入局了",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-05",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用",
+      "来源": "IT之家",
+      "发布日期": "2026-12-05",
+      "主题": "技术突破与具身大模型",
+      "情绪倾向": "偏中性"
+    },
+    {
+      "标题": "被同行质疑“制造虚假收入”，银河通用撑得起200亿估值吗？",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-05",
+      "主题": "资本融资与上市IPO",
+      "情绪倾向": "偏谨慎/风险"
+    },
+    {
+      "标题": "八大园区托举科创团队，北京朝阳区“光智空间”拔节生长",
+      "来源": "腾讯网",
+      "发布日期": "2026-12-05",
+      "主题": "政策标准与产业集群",
+      "情绪倾向": "偏正面"
+    },
+    {
+      "标题": "广西—北京航空航天大学东盟具身智能创新中心落地运营",
+      "来源": "中国新闻网",
+      "发布日期": "2026-12-05",
+      "主题": "商业化落地与量产交付",
+      "情绪倾向": "偏正面"
+    }
+  ],
+  "insights": [
+    {
+      "feature": "每月报道量及最多的月份",
+      "evidence": "「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰",
+      "interpretation": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。"
+    },
+    {
+      "feature": "核心商业议题与叙事主线",
+      "evidence": "「商业化落地与量产交付」为样本中最常见的报道主题（约 27.3%）",
+      "interpretation": "经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）。按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。"
+    },
+    {
+      "feature": "活跃头部玩家与生态共现",
+      "evidence": "识别 20 个高频提及企业/品牌主体",
+      "interpretation": "样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。"
+    },
+    {
+      "feature": "信源权威度与风险信号提示",
+      "evidence": "T1/T2 权威财经科技媒体占比约 100.0%",
+      "interpretation": "覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇，建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。"
+    }
+  ],
+  "data_source": {
+    "mcp_server": "information-mcp-server",
+    "scenario_mode": "track",
+    "products": [
+      {
+        "name": "行业资讯检索",
+        "product_id": "6a60928a935bb6a5c6bbd68f"
+      },
+      {
+        "name": "资讯主题跟踪",
+        "product_id": "6a60928a935bb6a5c6bbd68f"
+      }
+    ],
+    "generated_at": "2026-12-09T00:17:49+08:00",
+    "dry_run": false,
+    "data_hygiene": {
+      "raw_records": 235,
+      "clean_records": 183,
+      "dedup_removed": 40,
+      "off_topic_filtered": 12,
+      "anomaly_count": 12,
+      "findings_and_actions": [
+        {
+          "问题类型": "跨通道重复与多媒通稿折叠",
+          "发现情况": "从行业资讯多页、月度切片及关联专题共采集原始资讯 235 条，检出跨通道及同题重复 40 条。",
+          "处理方式": "按归一化标题主键自动去重折叠，保留精确转载频次与全部来源媒体清单，最终沉淀 183 篇唯一有效报道。"
+        },
+        {
+          "问题类型": "单次检索上限突破与关联专题噪声过滤",
+          "发现情况": "全窗口单次检索受平台单查询 500 条上限约束；关联专题（具身智能）中检出 12 条低相关性泛娱乐/非赛道噪声（如「明星真要下岗，轮到权志龙了？」等）。",
+          "处理方式": "采用按自然月逐月切片还原完整窗口月度热度（合计 1,152 篇），并自动剔除低相关性噪声确保主题与玩家排行纯净。"
+        }
+      ],
+      "summary_text": "共核查多通道原始赛道资讯 235 条，去重折叠 40 条、过滤关联专题低相关噪声 12 条，沉淀唯一有效深度报道 183 篇，并按自然月切片还原全窗口 1,152 篇热度曲线。"
+    },
+    "pagination": {
+      "行业资讯检索": {
+        "sample_size": null,
+        "page_size": 20,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 6,
+        "collection_mode": "coverage",
+        "upstream_total": 500,
+        "latest_total": 500,
+        "total_pages": 25,
+        "pages_fetched": 6,
+        "pages_succeeded": 6,
+        "rows_fetched": 120,
+        "rows_accepted": 120,
+        "rows_scanned": 120,
+        "sample_count": 120,
+        "remaining_rows": 380,
+        "unfetched_rows": 380,
+        "remaining_pages": 19,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "关联专题(具身智能)": {
+        "sample_size": null,
+        "page_size": 20,
+        "max_pages": 3,
+        "call_budget": 3,
+        "estimated_calls": 3,
+        "collection_mode": "coverage",
+        "upstream_total": 500,
+        "latest_total": 500,
+        "total_pages": 25,
+        "pages_fetched": 3,
+        "pages_succeeded": 3,
+        "rows_fetched": 60,
+        "rows_accepted": 60,
+        "rows_scanned": 60,
+        "sample_count": 60,
+        "remaining_rows": 440,
+        "unfetched_rows": 440,
+        "remaining_pages": 22,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      }
+    },
+    "enabled_modules": {
+      "track_mode": true,
+      "deep_probe_enabled": false
+    },
+    "quality_report": {
+      "total_sections": 6,
+      "populated_sections": 6,
+      "empty_sections": 0,
+      "coverage_pct": 100,
+      "section_coverage_pct": 100,
+      "detail_coverage": [
+        {
+          "scope": "行业资讯检索",
+          "fetched": 120,
+          "total": 500,
+          "pct": 24.0,
+          "status": "partial"
+        },
+        {
+          "scope": "关联专题(具身智能)",
+          "fetched": 60,
+          "total": 500,
+          "pct": 12.0,
+          "status": "partial"
+        }
+      ],
+      "field_completeness": {
+        "basis": "代表记录",
+        "filled": 100,
+        "slots": 100,
+        "pct": 100.0
+      },
+      "scope_note": "章节覆盖 6/6 · 明细采集 行业资讯检索 120/500、关联专题(具身智能) 60/500，按样本解读 · 代表记录字段完整率约 100%（100/100）"
+    },
+    "call_usage": {
+      "executed_requests": 17,
+      "reused_requests": 0,
+      "scope": "current_report_only"
+    }
+  },
+  "deliverables": [
+    {
+      "kind": "docx",
+      "title": "行业报道与产业动态报告（Word可编辑）",
+      "path": "行业报道与产业动态报告_人形机器人.docx"
+    },
+    {
+      "kind": "xlsx",
+      "title": "赛道舆情与动态台账（Excel台账）",
+      "path": "赛道舆情与动态台账_人形机器人.xlsx"
+    },
+    {
+      "kind": "data_json",
+      "title": "结构化分析数据包",
+      "path": "data.json"
+    }
+  ],
+  "data_insights": [
+    {
+      "topic": "热点延续性",
+      "evidence": "观察期内各月报道合计 1,152 条，用于分析的去重样本有 183 篇",
+      "conclusion": "月度检索量与去重报道范围不同，应将峰值月份按独立事件重算，再查看次月是否有实质进展",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "观察期内各月报道合计 1,152 条，用于分析的去重样本有 183 篇。月度检索量与去重报道范围不同，应将峰值月份按独立事件重算，再查看次月是否有实质进展。",
+      "index": "01",
+      "scope_note": "章节覆盖 6/6 · 明细采集 行业资讯检索 120/500、关联专题(具身智能) 60/500，按样本解读 · 代表记录字段完整率约 100%（100/100）"
+    },
+    {
+      "topic": "「人形机器人」窗口累计月度切片 1,152 篇，2026-08 登峰",
+      "tag": "业务线索",
+      "tone": "opportunity",
+      "evidence": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。",
+      "conclusion": "建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。",
+      "index": "02",
+      "sentence": "在 2026-06-01 至 2026-12-08 观察窗口内，按自然月切片统计此主题公开报道合计 1,152 篇（完整月月均约 186.7 篇），热度峰值出现在 2026-08（389 篇）；最近完整月环比变动 +51.5%（2026-11 vs 2026-10）。建议结合波峰月重点事件与当月政策/展催化节奏安排跟踪频次。"
+    },
+    {
+      "topic": "「商业化落地与量产交付」为样本中最常见的报道主题（约 27.3%）",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）；按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。",
+      "conclusion": "按事件与首发时间合并转载，再核对后续公示、澄清或处置结果。",
+      "index": "03",
+      "sentence": "经跨通道去重与按主题筛选后保留 183 篇独立深度样本，报道最多的主题为「商业化落地与量产交付」（50 篇，约 27.3%），其次为「技术突破与具身大模型」（49 篇，约 26.8%）；按标题关键词分类，偏正面约 27.9%、偏谨慎/风险约 4.4%。按事件与首发时间合并转载，再核对后续公示、澄清或处置结果。"
+    },
+    {
+      "topic": "识别 20 个高频提及企业/品牌主体",
+      "tag": "相对优势",
+      "tone": "positive",
+      "evidence": "样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。",
+      "conclusion": "同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。",
+      "index": "04",
+      "sentence": "样本中声量最集中的头部玩家与产业链主体包括：「小鹏」(16篇)、「宇树科技」(14篇)、「特斯拉(Optimus)」(12篇)、「DeepSeek」(6篇)、「优必选」(6篇)。同题共现关系检出 9 组，典型联动包括「优必选 × 天翼电信」等，反映大模型/运营商/整机厂正加速生态协同。"
+    },
+    {
+      "topic": "T1/T2 权威财经科技媒体占比约 100.0%",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇。",
+      "conclusion": "建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。",
+      "index": "05",
+      "sentence": "覆盖媒体渠道 5 家，头部渠道包括 腾讯网(128篇)、IT之家(39篇)、中国新闻网(9篇)、新华网(4篇)；样本检出「供应链与风险挑战」类报道 6 篇。建议重点关注量产成本、核心零部件瓶颈与商业化回款验证。"
+    }
+  ],
+  "decision_evidence": [
+    {
+      "topic": "热点延续性",
+      "evidence": "观察期内各月报道合计 1,152 条，用于分析的去重样本有 183 篇",
+      "conclusion": "月度检索量与去重报道范围不同，应将峰值月份按独立事件重算，再查看次月是否有实质进展",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "观察期内各月报道合计 1,152 条，用于分析的去重样本有 183 篇。月度检索量与去重报道范围不同，应将峰值月份按独立事件重算，再查看次月是否有实质进展。"
+    }
+  ]
+}

@@ -1,0 +1,4177 @@
+{
+  "schema_version": "v3",
+  "report_type": "information_analysis",
+  "title": "宁德时代 vs 亿纬锂能 vs 比亚迪 舆情、经营动向与司法风险横向对标分析",
+  "banner": "资讯大数据报告",
+  "subject": {
+    "enterprise": "宁德时代 vs 亿纬锂能 vs 比亚迪",
+    "enterprises": [
+      "宁德时代新能源科技股份有限公司",
+      "惠州亿纬锂能股份有限公司",
+      "比亚迪股份有限公司"
+    ],
+    "subject_type": "compare",
+    "matchKeyword": "宁德时代 vs 亿纬锂能 vs 比亚迪",
+    "keywordType": "compare",
+    "match_raw": "宁德时代新能源科技股份有限公司,惠州亿纬锂能股份有限公司,比亚迪股份有限公司",
+    "resolved": true,
+    "resolve_reason": "多企业横向对标"
+  },
+  "abstract": "【全量声量与情感结构对标】「宁德时代」总声量领先，「宁德时代」净情感最优：「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。",
+  "summary": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。 「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。",
+  "executive_highlights": [
+    {
+      "tone": "navy",
+      "tag": "全量声量与情感结构对标",
+      "title": "「宁德时代」总声量领先，「宁德时代」净情感最优",
+      "body": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。"
+    },
+    {
+      "tone": "ok",
+      "tag": "经营扩张动能与资本节奏",
+      "title": "「宁德时代」经营扩张与资本信号最密集",
+      "body": "「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。"
+    },
+    {
+      "tone": "accent",
+      "tag": "近期与历史司法记录",
+      "title": "近期与历史司法记录对照",
+      "body": "经 12 个月窗口切分（切分点 2025-12-09）：「宁德时代」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2019-07-25）；「亿纬锂能」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2024-08-12）；「比亚迪」失信、限高及近期执行 0 条 / 历史被执行 59 条（最新 2016-02-03）。三家企业在本次查询范围内均未见失信、限高或近 12 个月新增执行记录；高累计历史被执行（如多年前陈案）已隔离至历史参考层，当前关注点应聚焦近12个月常规涉诉（专利/合同/劳动纠纷）动向。"
+    },
+    {
+      "tone": "accent",
+      "tag": "共现生态与关联网络",
+      "title": "检出 29 家多家企业报道共同提及的主体",
+      "body": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。"
+    }
+  ],
+  "executive_summary": [
+    "【全量声量与情感结构对标】「宁德时代」总声量领先，「宁德时代」净情感最优：「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。",
+    "【经营扩张动能与资本节奏】「宁德时代」经营扩张与资本信号最密集：「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。",
+    "【近期与历史司法记录】近期与历史司法记录对照：经 12 个月窗口切分（切分点 2025-12-09）：「宁德时代」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2019-07-25）；「亿纬锂能」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2024-08-12）；「比亚迪」失信、限高及近期执行 0 条 / 历史被执行 59 条（最新 2016-02-03）。三家企业在本次查询范围内均未见失信、限高或近 12 个月新增执行记录；高累计历史被执行（如多年前陈案）已隔离至历史参考层，当前关注点应聚焦近12个月常规涉诉（专利/合同/劳动纠纷）动向。",
+    "【共现生态与关联网络】检出 29 家多家企业报道共同提及的主体：在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。"
+  ],
+  "metrics": [
+    {
+      "label": "对标企业数",
+      "value": "3 家",
+      "hint": "宁德时代 vs 亿纬锂能 vs 比亚迪"
+    },
+    {
+      "label": "舆情总条数",
+      "value": "13,749",
+      "hint": "各对标企业全量舆情监控条数合计"
+    },
+    {
+      "label": "声量领先企业",
+      "value": "宁德时代",
+      "hint": "净情感最优：宁德时代"
+    },
+    {
+      "label": "失信、限高及近期执行",
+      "value": "0 条",
+      "hint": "历史被执行 63 条已分层隔离"
+    },
+    {
+      "label": "共同提及主体",
+      "value": "29 家",
+      "hint": "基于 418 篇去重近期样本提取"
+    }
+  ],
+  "caliber": {
+    "match_target": "宁德时代 vs 亿纬锂能 vs 比亚迪",
+    "match_type": "多企业全量舆情监控、经营动向、融资与司法双轨风险横向对标",
+    "data_scope": "横向对标主体为「宁德时代新能源科技股份有限公司、惠州亿纬锂能股份有限公司、比亚迪股份有限公司」共 3 家企业；覆盖各企业全量舆情情感统计、12个月月度声量曲线、近期多页新闻明细（合计有效 418 篇）、近3–12月经营动向标签、融资历程及司法诉讼记录分类。",
+    "reference_basis": "公开企业新闻舆情监控统计、企业新闻明细、企业经营动向标签、公开融资记录及司法诉讼公告记录。",
+    "products": [
+      "企业资讯查询",
+      "企业资讯监控",
+      "企业经营动向",
+      "企业融资历程",
+      "企业司法诉讼画像"
+    ],
+    "limit": "1. 公开性边界：报道量、经营动向标签、融资与司法记录均取自公开披露渠道，未公开的线下协议、内部经营财务与未上网裁判文书不在覆盖范围内。 2. 统计口径分层：全量情感统计与12个月月度走势取自全量舆情监控聚合接口；媒体权威占比与共现关联实体基于各企业近期多页新闻样本去重计算。 3. 风险记录分类口径：失信被执行人、限制高消费及近12个月新增被执行划入「失信、限高及近期执行」；12个月前立案/结案的历史被执行单列归档，不与当前履约风险混谈。 4. 对比使用边界：五维雷达得分为对标组内相对归一化结果，用于直观比较同行相对强弱势，不代表全行业绝对评级。"
+  },
+  "risk_dual_track": {
+    "cutoff_date": "2025-12-09",
+    "months": 12,
+    "verdict": "对标组当前均无失信/限高/近12月新增被执行红线（历史陈年被执行合计 54 条已隔离归档）",
+    "current_count": 3,
+    "historical_count": 3,
+    "current_items": [
+      {
+        "category": "宁德时代 · 近12月一般涉诉",
+        "count": 19,
+        "severity": "medium",
+        "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 3 / 公告 3 / 近期开庭样本 13）"
+      },
+      {
+        "category": "亿纬锂能 · 近12月一般涉诉",
+        "count": 9,
+        "severity": "medium",
+        "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 2 / 公告 7 / 近期开庭样本 0）"
+      },
+      {
+        "category": "比亚迪 · 近12月一般涉诉",
+        "count": 36,
+        "severity": "medium",
+        "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 4 / 公告 10 / 近期开庭样本 22）"
+      }
+    ],
+    "historical_items": [
+      {
+        "category": "宁德时代 · 历史被执行（12月前）",
+        "count": 2,
+        "label": "累计历史被执行 2 条（均发生在 2019-07-25 及以前，属历史陈案背景参考）"
+      },
+      {
+        "category": "亿纬锂能 · 历史被执行（12月前）",
+        "count": 2,
+        "label": "累计历史被执行 2 条（均发生在 2024-08-12 及以前，属历史陈案背景参考）"
+      },
+      {
+        "category": "比亚迪 · 历史被执行（12月前）",
+        "count": 50,
+        "label": "累计历史被执行 59 条（均发生在 2016-02-03 及以前，属历史陈案背景参考）"
+      }
+    ]
+  },
+  "core_analysis": {
+    "scenario_mode": "compare",
+    "peer_compare": {
+      "subject_name": "宁德时代 vs 亿纬锂能 vs 比亚迪",
+      "full_names": [
+        "宁德时代新能源科技股份有限公司",
+        "惠州亿纬锂能股份有限公司",
+        "比亚迪股份有限公司"
+      ],
+      "peers": [
+        {
+          "name": "宁德时代新能源科技股份有限公司",
+          "short_name": "宁德时代",
+          "news_total": 5573,
+          "positive": 2362,
+          "negative": 184,
+          "neutral": 3007,
+          "pos_pct": 42.4,
+          "neg_pct": 3.3,
+          "neu_pct": 54.0,
+          "net_ratio": 39.1,
+          "trend_map": {
+            "2025-09": {
+              "positive": 6,
+              "negative": 0,
+              "neutral": 0,
+              "total": 6
+            },
+            "2025-10": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2025-11": {
+              "positive": 4,
+              "negative": 0,
+              "neutral": 0,
+              "total": 4
+            },
+            "2025-12": {
+              "positive": 10,
+              "negative": 0,
+              "neutral": 0,
+              "total": 10
+            },
+            "2026-01": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2026-03": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2026-04": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2026-05": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2026-06": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2026-07": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2026-08": {
+              "positive": 6,
+              "negative": 0,
+              "neutral": 0,
+              "total": 6
+            },
+            "2026-09": {
+              "positive": 4,
+              "negative": 0,
+              "neutral": 0,
+              "total": 4
+            }
+          },
+          "trend_12m_total": 45,
+          "trend_12m_neg": 0,
+          "sample_clean_count": 139,
+          "authority_pct": 24.5,
+          "top_topic": "新品发布与技术突破",
+          "trend_tags": [
+            "近3月人员扩张",
+            "近3月拓展新城市",
+            "近6月新增融资",
+            "近3月异地中标",
+            "近3月新设子公司",
+            "近12月新增资质：企业技术中心"
+          ],
+          "trend_tag_count": 6,
+          "trend_tags_display": "近3月人员扩张、近3月拓展新城市、近6月新增融资、近3月异地中标、近3月新设子公司、近12月新增资质：企业技术中心",
+          "financing_count": 22,
+          "latest_financing": "定向增发｜2026-04-30｜391.2327亿港币",
+          "financing_samples": [
+            {
+              "round": "定向增发",
+              "date": "2026-04-30",
+              "amount": "391.2327亿港币",
+              "investors": "-"
+            },
+            {
+              "round": "IPO",
+              "date": "2025-05-20",
+              "amount": "-",
+              "investors": "-"
+            },
+            {
+              "round": "定向增发",
+              "date": "2022-06-01",
+              "amount": "近450亿人民币",
+              "investors": "财通基金、摩根士丹利、Barclays Bank、国泰君安创投"
+            },
+            {
+              "round": "上市后",
+              "date": "2022-04-29",
+              "amount": "450亿人民币",
+              "investors": "-"
+            },
+            {
+              "round": "定向增发",
+              "date": "2020-07-17",
+              "amount": "197亿人民币",
+              "investors": "北信瑞丰基金管理有限公司、摩根大通、本田技研工业(中国)投资有限公司、太平洋资产管理"
+            },
+            {
+              "round": "定向增发",
+              "date": "2020-07-01",
+              "amount": "196.18亿人民币",
+              "investors": "太保资产、摩根大通、UBS、北信瑞丰基金"
+            }
+          ],
+          "judicial_totals": {
+            "dishonest": 0,
+            "limited": 0,
+            "enforcement": 2,
+            "hearings": 232,
+            "judgements": 97,
+            "announcements": 137
+          },
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+            "current_redlines": 0,
+            "current_enforcement": 0,
+            "historical_enforcement": 2,
+            "historical_enforcement_latest": "2019-07-25",
+            "current_judgments": 3,
+            "historical_judgments": 47,
+            "current_hearings": 13,
+            "historical_hearings": 36,
+            "current_announcements": 3,
+            "historical_announcements": 44,
+            "current_routine_total": 19,
+            "current_items": [
+              {
+                "category": "裁判文书（近12月）",
+                "count": 3,
+                "latest_date": "2026-05-21",
+                "label": "近12月新增裁判文书 3 份（最新 2026-05-21）",
+                "severity": "medium"
+              },
+              {
+                "category": "法院公告（近12月）",
+                "count": 3,
+                "latest_date": "2026-09-28",
+                "label": "近12月新增法院公告 3 条（最新 2026-09-28）",
+                "severity": "medium"
+              },
+              {
+                "category": "开庭公告（当年/近期）",
+                "count": 13,
+                "label": "近期/当年案号开庭公告 13 条（累计总披露 232 条）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 2,
+                "latest_date": "2019-07-25",
+                "label": "12个月前历史被执行 2 条（历史最新 2019-07-25）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 47,
+                "latest_date": "2025-04-22",
+                "label": "12个月前历史裁判文书 47 份（历史最新 2025-04-22）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 44,
+                "latest_date": "2025-10-28",
+                "label": "12个月前历史法院公告 44 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 36,
+                "label": "历史年份开庭公告 36 条（按案号年份归类）"
+              }
+            ]
+          },
+          "risk_clean_score": 91.5
+        },
+        {
+          "name": "惠州亿纬锂能股份有限公司",
+          "short_name": "亿纬锂能",
+          "news_total": 3044,
+          "positive": 1214,
+          "negative": 79,
+          "neutral": 1749,
+          "pos_pct": 39.9,
+          "neg_pct": 2.6,
+          "neu_pct": 57.5,
+          "net_ratio": 37.3,
+          "trend_map": {
+            "2025-08": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2025-09": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2025-10": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2025-11": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2025-12": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2026-01": {
+              "positive": 13,
+              "negative": 0,
+              "neutral": 0,
+              "total": 13
+            },
+            "2026-04": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2026-05": {
+              "positive": 4,
+              "negative": 0,
+              "neutral": 0,
+              "total": 4
+            },
+            "2026-06": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2026-07": {
+              "positive": 3,
+              "negative": 1,
+              "neutral": 0,
+              "total": 4
+            },
+            "2026-08": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2026-11": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            }
+          },
+          "trend_12m_total": 39,
+          "trend_12m_neg": 1,
+          "sample_clean_count": 144,
+          "authority_pct": 31.9,
+          "top_topic": "新品发布与技术突破",
+          "trend_tags": [
+            "近3月人员扩张",
+            "近3月拓展新城市",
+            "近12月异地中标",
+            "近12月新增资质：重点实验室、企业技术中心、工业设计中心"
+          ],
+          "trend_tag_count": 4,
+          "trend_tags_display": "近3月人员扩张、近3月拓展新城市、近12月异地中标、近12月新增资质：重点实验室、企业技术中心、工业设计中心",
+          "financing_count": 6,
+          "latest_financing": "上市定增轮｜2019-05-10｜RMB25亿",
+          "financing_samples": [
+            {
+              "round": "上市定增轮",
+              "date": "2019-05-10",
+              "amount": "RMB25亿",
+              "investors": "汇安基金、北信瑞丰、中银基金、财通基金"
+            },
+            {
+              "round": "战略融资",
+              "date": "2017-10-01",
+              "amount": "未透露",
+              "investors": "易方达资产管理"
+            },
+            {
+              "round": "IPO",
+              "date": "2009-10-01",
+              "amount": "3.96亿人民币",
+              "investors": "公开发行"
+            },
+            {
+              "round": "战略融资",
+              "date": "2009-03-01",
+              "amount": "未透露",
+              "investors": "澳银资本"
+            },
+            {
+              "round": "战略融资",
+              "date": "2008-03-01",
+              "amount": "500万人民币",
+              "investors": "达晨财智"
+            },
+            {
+              "round": "天使轮",
+              "date": "2007-10-01",
+              "amount": "未透露",
+              "investors": "招商资本"
+            }
+          ],
+          "judicial_totals": {
+            "dishonest": 0,
+            "limited": 0,
+            "enforcement": 2,
+            "hearings": 103,
+            "judgements": 106,
+            "announcements": 331
+          },
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+            "current_redlines": 0,
+            "current_enforcement": 0,
+            "historical_enforcement": 2,
+            "historical_enforcement_latest": "2024-08-12",
+            "current_judgments": 2,
+            "historical_judgments": 48,
+            "current_hearings": 0,
+            "historical_hearings": 38,
+            "current_announcements": 7,
+            "historical_announcements": 43,
+            "current_routine_total": 9,
+            "current_items": [
+              {
+                "category": "裁判文书（近12月）",
+                "count": 2,
+                "latest_date": "2026-05-18",
+                "label": "近12月新增裁判文书 2 份（最新 2026-05-18）",
+                "severity": "medium"
+              },
+              {
+                "category": "法院公告（近12月）",
+                "count": 7,
+                "latest_date": "2026-10-22",
+                "label": "近12月新增法院公告 7 条（最新 2026-10-22）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 2,
+                "latest_date": "2024-08-12",
+                "label": "12个月前历史被执行 2 条（历史最新 2024-08-12）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 48,
+                "latest_date": "2025-10-21",
+                "label": "12个月前历史裁判文书 48 份（历史最新 2025-10-21）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 43,
+                "latest_date": "2025-11-26",
+                "label": "12个月前历史法院公告 43 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 38,
+                "label": "历史年份开庭公告 38 条（按案号年份归类）"
+              }
+            ]
+          },
+          "risk_clean_score": 96.0
+        },
+        {
+          "name": "比亚迪股份有限公司",
+          "short_name": "比亚迪",
+          "news_total": 5132,
+          "positive": 1537,
+          "negative": 156,
+          "neutral": 3406,
+          "pos_pct": 29.9,
+          "neg_pct": 3.0,
+          "neu_pct": 66.4,
+          "net_ratio": 26.9,
+          "trend_map": {
+            "2025-04": {
+              "positive": 4,
+              "negative": 0,
+              "neutral": 0,
+              "total": 4
+            },
+            "2025-05": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2025-08": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2025-09": {
+              "positive": 3,
+              "negative": 0,
+              "neutral": 0,
+              "total": 3
+            },
+            "2025-10": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2025-11": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2026-01": {
+              "positive": 13,
+              "negative": 0,
+              "neutral": 0,
+              "total": 13
+            },
+            "2026-03": {
+              "positive": 1,
+              "negative": 1,
+              "neutral": 0,
+              "total": 2
+            },
+            "2026-04": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            },
+            "2026-06": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2026-07": {
+              "positive": 1,
+              "negative": 0,
+              "neutral": 0,
+              "total": 1
+            },
+            "2026-08": {
+              "positive": 2,
+              "negative": 0,
+              "neutral": 0,
+              "total": 2
+            }
+          },
+          "trend_12m_total": 34,
+          "trend_12m_neg": 1,
+          "sample_clean_count": 135,
+          "authority_pct": 22.2,
+          "top_topic": "新品发布与技术突破",
+          "trend_tags": [
+            "近3月人员扩张",
+            "近3月拓展新城市",
+            "近3月异地中标"
+          ],
+          "trend_tag_count": 3,
+          "trend_tags_display": "近3月人员扩张、近3月拓展新城市、近3月异地中标",
+          "financing_count": 7,
+          "latest_financing": "定向增发｜2021-02-18｜2亿美元",
+          "financing_samples": [
+            {
+              "round": "定向增发",
+              "date": "2021-02-18",
+              "amount": "2亿美元",
+              "investors": "高瓴资本"
+            },
+            {
+              "round": "定向增发",
+              "date": "2018-09-01",
+              "amount": "未透露",
+              "investors": "国家先进制造业产业投资基金"
+            },
+            {
+              "round": "战略投资",
+              "date": "2016-07-22",
+              "amount": "30亿人民币",
+              "investors": "三星电子"
+            },
+            {
+              "round": "战略投资",
+              "date": "2016-03-01",
+              "amount": "金额未知",
+              "investors": "久奕资本、国投创新"
+            },
+            {
+              "round": "IPO",
+              "date": "2011-06-01",
+              "amount": "14.22亿人民币",
+              "investors": "公开发行"
+            },
+            {
+              "round": "IPO",
+              "date": "2002-07-01",
+              "amount": "16.37亿港元",
+              "investors": "公开发行"
+            }
+          ],
+          "judicial_totals": {
+            "dishonest": 0,
+            "limited": 0,
+            "enforcement": 59,
+            "hearings": 302,
+            "judgements": 126,
+            "announcements": 265
+          },
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+            "current_redlines": 0,
+            "current_enforcement": 0,
+            "historical_enforcement": 50,
+            "historical_enforcement_latest": "2016-02-03",
+            "current_judgments": 4,
+            "historical_judgments": 46,
+            "current_hearings": 22,
+            "historical_hearings": 20,
+            "current_announcements": 10,
+            "historical_announcements": 30,
+            "current_routine_total": 36,
+            "current_items": [
+              {
+                "category": "裁判文书（近12月）",
+                "count": 4,
+                "latest_date": "2026-09-11",
+                "label": "近12月新增裁判文书 4 份（最新 2026-09-11）",
+                "severity": "medium"
+              },
+              {
+                "category": "法院公告（近12月）",
+                "count": 10,
+                "latest_date": "2026-10-12",
+                "label": "近12月新增法院公告 10 条（最新 2026-10-12）",
+                "severity": "medium"
+              },
+              {
+                "category": "开庭公告（当年/近期）",
+                "count": 22,
+                "label": "近期/当年案号开庭公告 22 条（累计总披露 302 条）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 50,
+                "latest_date": "2016-02-03",
+                "label": "12个月前历史被执行 50 条（历史最新 2016-02-03）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 46,
+                "latest_date": "2025-07-11",
+                "label": "12个月前历史裁判文书 46 份（历史最新 2025-07-11）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 30,
+                "latest_date": "2025-11-25",
+                "label": "12个月前历史法院公告 30 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 20,
+                "label": "历史年份开庭公告 20 条（按案号年份归类）"
+              }
+            ]
+          },
+          "risk_clean_score": 83.8
+        }
+      ],
+      "shared_months": [
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-11"
+      ],
+      "monthly_total_series": [
+        {
+          "name": "宁德时代",
+          "data": [
+            1,
+            4,
+            10,
+            3,
+            2,
+            2,
+            3,
+            1,
+            3,
+            6,
+            4,
+            0
+          ]
+        },
+        {
+          "name": "亿纬锂能",
+          "data": [
+            1,
+            2,
+            2,
+            13,
+            0,
+            3,
+            4,
+            1,
+            4,
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "比亚迪",
+          "data": [
+            1,
+            1,
+            0,
+            13,
+            2,
+            2,
+            0,
+            1,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "monthly_neg_series": [
+        {
+          "name": "宁德时代",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "亿纬锂能",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "比亚迪",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "overlapping_entities": [
+        {
+          "entity": "中国化学与物理电源行业协会",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 4,
+          "breakdown_display": "宁德时代: 2次 ｜ 亿纬锂能: 2次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广东利元亨智能装备股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 3,
+          "breakdown_display": "宁德时代: 2次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广东高域科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 3,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 2次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广州鹏辉能源科技股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 3,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 2次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "海目星激光科技集团股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 3,
+          "breakdown_display": "宁德时代: 2次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "追梦空天科技(苏州)有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 3,
+          "breakdown_display": "宁德时代: 2次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "上海杉杉科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "上海福赛特技术股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "中国汽车技术研究中心有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "中电科蓝天科技股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "云山动力(宁波)有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "亿维特(南京)航空科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "北京卫蓝新能源科技股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "壹能(北京)网络科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "安徽海创新能源材料有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "安迈特科技(北京)有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广东聚圣科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广东邦普循环科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "广州小鹏汽车科技有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "无锡先导智能装备股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "时代长安动力电池有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "杭州五星铝业有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "深圳奥特迅电力设备股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "深圳市泰力废旧电池回收技术有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        },
+        {
+          "entity": "深圳新宙邦科技股份有限公司",
+          "type": "企业",
+          "peers_matched": 2,
+          "total_mentions": 2,
+          "breakdown_display": "宁德时代: 1次 ｜ 亿纬锂能: 1次 ｜ 比亚迪: 0次"
+        }
+      ],
+      "exclusive_entities": [
+        {
+          "owner": "宁德时代",
+          "entity": "厦门瑞庭投资有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "宜春时代新能源矿业有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "福建闽海能源有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "福建圣农控股集团有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "恒申控股集团有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "福建省金纶高纤股份有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "福建纵腾网络有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "宁德时代",
+          "entity": "永荣控股集团有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "西藏亿纬控股有限公司",
+          "type": "企业",
+          "count": 7
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "湖北亿纬动力有限公司",
+          "type": "企业",
+          "count": 4
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "惠州金源智能机器人有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "惠州亿纬创能电池有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "曲靖亿纬锂能有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "沈阳亿纬锂能有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "武汉孚安特科技有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "武汉亿纬储能有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "安特科技有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "宁波亿纬创能锂电池有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "亿纬锂能",
+          "entity": "浙江南都电源动力股份有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "比亚迪汽车工业有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "比亚迪丰田电动车科技有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "融捷投资控股集团",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "融捷投资控股集团有限公司",
+          "type": "企业",
+          "count": 3
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "深圳佛吉亚汽车部件有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "比亚迪汽车有限公司",
+          "type": "企业",
+          "count": 2
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "汕头市云轨交通有限公司",
+          "type": "企业",
+          "count": 1
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "一汽丰田汽车有限公司",
+          "type": "企业",
+          "count": 1
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "湖南华秋数字科技有限公司",
+          "type": "企业",
+          "count": 1
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "酒泉市邮政管理局",
+          "type": "企业",
+          "count": 1
+        },
+        {
+          "owner": "比亚迪",
+          "entity": "国际智能制造联盟",
+          "type": "企业",
+          "count": 1
+        }
+      ],
+      "recent_ledger": [
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-11-25",
+          "title": "亿纬锂能获得实用新型专利授权:“一种电芯和电池包”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-11-25",
+          "title": "亿纬锂能成都电池项目几经波折,砍掉24亿元投资缩减产能",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-11-21",
+          "title": "亿纬锂能申请负极极片相关专利,分区加固态电解质提升电池多性能并...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-11-21",
+          "title": "亿纬锂能取得内应力测量装置相关专利,该装置可测电池模组内应力并...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-10-24",
+          "title": "最新 - 爱集微",
+          "source": "laoyaoba.com",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-10-15",
+          "title": "徽商天下 | 云轨再造新比亚迪,3D玻璃机壳将成未来增长点",
+          "source": "搜狐号",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-10-11",
+          "title": "宁德时代 | 项目信息-36氪",
+          "source": "36氪",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-09-18",
+          "title": "亿纬锂能 | 项目信息-36氪",
+          "source": "36氪",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-11",
+          "title": "市场监管总局无条件批准安踏收购彪马股份公司股权案",
+          "source": "每日经济新闻",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 3
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-11",
+          "title": "宁德时代获得实用新型专利授权:“电池单体及装置、用电装置、储能...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-11",
+          "title": "宁德时代(300750)相关新闻_证券之星",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-11",
+          "title": "瑞浦兰钧回应“员工裸奔”:因离职问题与公司未达成一致,做出过激...",
+          "source": "上观",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-11",
+          "title": "预订价26.99万,宝马新世代iX3 30L已申报,将于11月交付!",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-10",
+          "title": "宁德时代回应“车间员工过激行为”:恶意造谣,已报警",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-09",
+          "title": "中国(福建)—芬兰经贸合作交流会在厦门举办",
+          "source": "同花顺财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-08",
+          "title": "《习近平生态文明思想概论》出版发行",
+          "source": "新华网",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-08",
+          "title": "宁德市知名企业名单v1.5.5",
+          "source": "伊秀女性网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-09-08",
+          "title": "比亚迪股份有限公司关于召开2026年第一次临时股东会的通知",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-09-07",
+          "title": "【学工动态】中南大学化学化工学院师生赴福建宁德开展走访调研活动",
+          "source": "中国教育网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-27",
+          "title": "资讯(无效)(共27403篇)",
+          "source": "前瞻网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-26",
+          "title": "最新新闻-南德认证检测(中国)有限公司上海分公司-美通社PR-...",
+          "source": "美通社",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-24",
+          "title": "电源概念股有哪些?电源板块龙头股及上市公司最新消息_云财经",
+          "source": "云财经网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-20",
+          "title": "亿纬锂能行情信息-钛媒体官方网站",
+          "source": "钛媒体",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-17",
+          "title": "“推动企业发展更上一层楼,为国家作出更大贡献”",
+          "source": "新华网",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-15",
+          "title": "一条北极航线,如何从“走得了”变成“走得稳”?",
+          "source": "浙江在线",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-15",
+          "title": "中欧北极快航,正式实现常态化运营!",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-15",
+          "title": "20天抵欧 !中欧北极快航开启周班运营,8个航次将穿越北极圈",
+          "source": "浙江在线",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-14",
+          "title": "外国企业对特定二次圆柱形电池、电池组件及包含该组件的产品提起...",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 2
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-14",
+          "title": "储能设备 - 北极星智能电网在线",
+          "source": "北极星电子网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "市场中标与榜单荣誉",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-08-13",
+          "title": "这才是强强联手!丰田首发bZ3,与比亚迪共开发",
+          "source": "爱卡汽车网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-12",
+          "title": "共探绿色能源转型新路径",
+          "source": "福建省人民政府",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-12",
+          "title": "联合国工业发展组织与宁德时代签署《联合宣言》 共探绿色能源转型新...",
+          "source": "东南网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-12",
+          "title": "【兴业电新 日报】 20170306要闻一览",
+          "source": "搜狐号",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-11",
+          "title": "宁德时代(03750.HK)8月11日收盘涨1.64%,主力资金净流入9008.6...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-11",
+          "title": "宁德观察 | 近悦远来聚贤才",
+          "source": "宁德网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-08",
+          "title": "泉州网络电视台",
+          "source": "泉州网络电视台",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-08",
+          "title": "宁德时代获得发明专利授权:“电池充电方法、装置、设备及存储介质”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-07",
+          "title": "全省深入学习贯彻习近平党建思想",
+          "source": "福建省人民政府",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-05",
+          "title": "宁德时代(300750) 主要股东",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-08-05",
+          "title": "宁德时代在宁德成立新销售公司 注册资本30亿",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-08-05",
+          "title": "2026-2031年全球及中国小动力锂电池行业发展前景与投资战略规划分...",
+          "source": "前瞻网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-08-05",
+          "title": "排行榜最新资讯-快科技--科技改变未来",
+          "source": "快科技",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "市场中标与榜单荣誉",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-07-25",
+          "title": "宁德时代(300750)_重大事项提醒与新闻公告_投资提醒_新浪财经_...",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 2
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-07-24",
+          "title": "会展信息-会展信息新闻-有色金属新闻-中国有色网-中国有色金属报主办",
+          "source": "www.cnmn.com.cn",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-07-21",
+          "title": "兆易创新:参与投资的小米智造基金投资期延长至五年07月21日08:03",
+          "source": "同花顺财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-20",
+          "title": "亿纬锂能:关于公司董事、高级管理人员增持公司股份计划的公告",
+          "source": "证券日报",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-20",
+          "title": "今日快讯|亿纬锂能上半年净赚超31……",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-20",
+          "title": "亿纬锂能董事刘建华拟增持10万股 彰显对公司长期发展信心",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-09",
+          "title": "行业景气度攀升 8家锂电产业链公司上半年业绩预喜",
+          "source": "中国经济网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-09",
+          "title": "亿纬锂能跌2.01%,成交额11.00亿元,主力资金净流出6259.80万元",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-08",
+          "title": "锂电池_有色资讯-上海有色网",
+          "source": "上海有色网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-07-07",
+          "title": "最新新闻-宁德时代新能源科技股份有限公司-美通社PR-Newswire",
+          "source": "美通社",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-06",
+          "title": "亿纬锂能股价连续4天下跌累计跌幅8.7%,交银施罗德基金旗下2只基...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "负面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-06",
+          "title": "亿纬锂能股价连续4天下跌累计跌幅8.7%,新华基金旗下1只基金持2....",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-07-06",
+          "title": "比亚迪跌1.05%,成交额42.64亿元,人气排名43位!后市是否有机会...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-07-06",
+          "title": "比亚迪股份-R(81211.HK)7月6日收盘跌0.21%",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-07-06",
+          "title": "比亚迪跌2.01%,成交额16.34亿元,主力资金净流出7040.56万元",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-07-05",
+          "title": "比亚迪秩鼎ESG评级维持AAA,位居A股同行业26家公司第1名,与长...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-07-04",
+          "title": "亿纬锂能-电子发烧友网",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-07-01",
+          "title": "宁德时代获得实用新型专利授权:“电池装置及用电设备”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-06-29",
+          "title": "从锂矿到“城市矿山” 头部企业全链条布局锂电循环",
+          "source": "新华网",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-06-29",
+          "title": "宁德时代伦交所ESG评级维持B+,位居A股同行业42家公司第6名,与...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-06-24",
+          "title": "亿纬锂能取得电池相关专利,简化组装流程,提升电池稳定性与能量密度",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-06-12",
+          "title": "宁德时代(300750)",
+          "source": "中财网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-06-11",
+          "title": "新华每日电讯",
+          "source": "新华网",
+          "media_tier": "T1 央媒与权威官媒/主流财经",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-06-08",
+          "title": "宁德时代(300750.SZ)",
+          "source": "新浪网新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-06-08",
+          "title": "自主品牌最新资讯-快科技--科技改变未来",
+          "source": "快科技",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-06-06",
+          "title": "汽车行业_汽车行业报告 - 新浪汽车",
+          "source": "新浪汽车",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-06-05",
+          "title": "亿纬锂能(300014)对外担保_新浪财经_新浪网",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-06-04",
+          "title": "CANdelaStudio 25的AI Feature功能助力CDD文件创建...",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-06-01",
+          "title": "深化产学研合作,服务汽车出海,打造知识产权赋能产业创新的“嘉...",
+          "source": "同济大学新闻网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-05-31",
+          "title": "2026年锂电池组生产厂家推荐榜 聚焦定制化与可靠性",
+          "source": "四尽哟做并3P",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-05-30",
+          "title": "我省1人入选全国“最美科技工作者”",
+          "source": "福建省人民政府",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-05-27",
+          "title": "19深圳10 (sh157328)",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-21",
+          "title": "亿纬锂能取得电池系统相关专利,该实用新型提升电池模组运行安全性",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-21",
+          "title": "亿纬锂能控股股东亿纬控股质押1030万股 用于生产经营 累计质押...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-21",
+          "title": "亿纬锂能取得电池系统相关专利,电池系统布局解决大尾车高能量需求...",
+          "source": "ZAKER",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-21",
+          "title": "亿纬锂能取得支架组件相关专利,支架组件结合设计,降成本重且稳连接",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-16",
+          "title": "亿纬锂能获得实用新型专利授权:“电池包固定治具及电池包冲击装置”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-16",
+          "title": "亿纬锂能获得发明专利授权:“一种电池防浮充控制方法及装置”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-16",
+          "title": "亿纬锂能获得实用新型专利授权:“温度传感器、信息采集装置及电池”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-05-15",
+          "title": "宁德时代两大项目落户岳阳",
+          "source": "岳阳市人民政府",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-05-11",
+          "title": "伊春职业学院_院校信息库_阳光高考",
+          "source": "阳光高考",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-05-09",
+          "title": "深入贯彻落实加强基础研究座谈会精神",
+          "source": "wjw.shanxi.gov.cn",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-05-09",
+          "title": "亿纬锂能-电子说-电子发烧友网",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-05-06",
+          "title": "比亚迪跌2.56%,成交额10.53亿元,主力资金净流出6049.04万元",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-29",
+          "title": "比亚迪行情信息-钛媒体官方网站",
+          "source": "钛媒体",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-04-24",
+          "title": "上海交通职业技术学院_院校信息库_阳光高考",
+          "source": "阳光高考",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-24",
+          "title": "锂电新闻中心_提供锂电行业新闻资讯 - OFweek锂电网",
+          "source": "OFweek维科网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-04-16",
+          "title": "宁德职业技术学院_院校信息库_阳光高考",
+          "source": "阳光高考",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-12",
+          "title": "亿纬锂能: 关于控股股东部分股份解除质押的公告",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-12",
+          "title": "亿纬锂能(300014):控股股东部分股份解除质押",
+          "source": "中财网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-11",
+          "title": "亿纬锂能新注册《EVE数字孪生系统V1.0》等3个项目的软件著作权",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-11",
+          "title": "亿纬锂能获得发明专利授权:“隔热垫的隔热性能确定方法、装置、电...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-04-10",
+          "title": "祁腾武率队赴宁德时代共商合作",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-09",
+          "title": "亿纬锂能股价连续3天上涨累计涨幅8.52%,兴银基金旗下1只基金持...",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-09",
+          "title": "钠离子电池商业化提速",
+          "source": "中国网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-08",
+          "title": "亿纬锂能股价涨5.03%,新沃基金旗下1只基金重仓,持有7000股浮盈...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-04-08",
+          "title": "去年净利仅增1.44%,出货“老二”地位难保,亿纬锂能“豪赌”110...",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-03",
+          "title": "比亚迪获得外观设计专利授权:“汽车座椅”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-03",
+          "title": "比亚迪股份(01211.HK):4月2日南向资金增持77.64万股",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-03",
+          "title": "比亚迪股份-R(81211.HK)4月2日收盘跌0.82%",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-03",
+          "title": "比亚迪获得外观设计专利授权:“功率半导体模块”",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-04-02",
+          "title": "比亚迪股份有限公司2026年3月产销快报",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-03-28",
+          "title": "(300014) 亿纬锂能:召开2025年度股东大会",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-03-26",
+          "title": "宁德时代获得发明专利授权:“正极活性材料及其制备方法、正极极片...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-03-26",
+          "title": "比亚迪:一年赚402.54亿元 平均每天卖出11698辆车-中国经营网",
+          "source": "中国经营网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-03-26",
+          "title": "比亚迪股份有限公司 PINK:BYDDF BYD Co., Ltd.",
+          "source": "新浪",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-03-25",
+          "title": "226家上市公司已披露2025年度分红方案 拟合计派现超1790亿元",
+          "source": "中国经济网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-03-25",
+          "title": "比亚迪(002594.SZ)",
+          "source": "新浪网新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-03-12",
+          "title": "亿纬锂能: 关于控股股东部分股份解除质押及质押的公告",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-03-09",
+          "title": "新能源汽车迈向全球价值链高端",
+          "source": "国务院新闻办公室",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-03-03",
+          "title": "比亚迪股份2026年2月产销数据发布,新能源汽车销量同比下滑",
+          "source": "湘湘带你看社会",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "负面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-02-27",
+          "title": "比亚迪跌2.00%,成交额18.70亿元,主力资金净流出4.33亿元",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-02-20",
+          "title": "2018年10月29日|《能源互联网与储能系统互动规范》国家标准第二次...",
+          "source": "电子工程世界",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-20",
+          "title": "碳中和新闻稿发布_碳中和新闻稿撰写-美通社PR-Newswire",
+          "source": "美通社",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-14",
+          "title": "中国长安汽车与宁德时代全面深化战略伙伴关系",
+          "source": "金十数据",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-13",
+          "title": "容百科技:收到上交所问询函 要求核实并补充披露与宁德时代合作...",
+          "source": "金十数据",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-12",
+          "title": "亿纬锂能跌2.12%,成交额7.30亿元,主力资金净流出3556.93万元",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-11",
+          "title": "亿纬锂能5000万元成立上海金滦贸易公司,背后意义何在?",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-09",
+          "title": "“A+H”热度不减 开年多家A股公司启动赴港上市",
+          "source": "半岛网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 3
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-09",
+          "title": "原材料涨价潮催生锂电池产业变革",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 2
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-09",
+          "title": "璞泰来筹划发行H股并在香港联交所主板上市",
+          "source": "北极星电力网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "从车企年报透视中国汽车产业突围密码",
+          "source": "红网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 6
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "比亚迪申请注册魔方全景声商标",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 5
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "从车企年报透视 中国汽车产业突围密码",
+          "source": "千龙网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 3
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "亿纬锂能:亿纬亚洲注册资本增至6.83亿美元",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "解放/福田巨资搞新能源 全柴/庆铃股东换血!2025商用车企资本“地震...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "亿纬锂能(300014):闲置募集资金现金管理专用结算账户签订募集...",
+          "source": "中财网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "亿纬锂能签订募集资金监管协议 规范两专户闲置资金管理",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-08",
+          "title": "正该闯!2025年亚洲40位企业知识产权精英榜单揭晓",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "市场中标与榜单荣誉",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "市场最前沿丨从车企年报透视中国汽车产业突围密码",
+          "source": "东南网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 3
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "亿纬锂能冲刺港股:9个月营收450亿元 毛利71.8亿元",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪跌2.39%,成交额55.03亿元,后市是否有机会?",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪股份-R(81211.HK)1月7日收盘跌3.66%",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "2025汽车行业十大年度金句 | 精进2025——汽车行业10个十大年度盘...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "金川集团镍都实业公司进入比亚迪供应商名录",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪股份-R(81211.HK)1月6日收盘涨3.32%",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪浙江嵊州动力电池及储能电池生产基地投产!",
+          "source": "北极星电力网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪取得车辆专利满足车窗除霜需求",
+          "source": "金融界",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-07",
+          "title": "比亚迪取得座椅减振装置及车辆专利",
+          "source": "金融界",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "比亚迪取得车辆控制系统及车辆专利",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 2
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "【储能】亿纬锂能二次递表港交所",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "祝贺!广东6家民企、2名个人获全国表彰",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "亿纬锂能冲刺港股:第三季扣非后净利降22%刘金成夫妇套现29亿",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "比亚迪1月5日获融资买入3.70亿元,融资余额127.57亿元",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "比亚迪股份(01211.HK):1月5日南向资金增持161.65万股",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "金川集团镍都实业有限公司进入比亚迪供应商名录",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "比亚迪取得列车横向偏移控制方法专利",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-06",
+          "title": "王传福口中的“重磅技术”,能否再让比亚迪领先3年?",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-05",
+          "title": "亿纬锂能港股再递表:2025前9个月",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-05",
+          "title": "比亚迪涨0.40%,成交额37.63亿元,后市是否有机会?",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2026-01-04",
+          "title": "三年净赚124亿!惠州电池公司冲击港交所,供货奔驰宝马小鹏零跑",
+          "source": "新浪财经",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-04",
+          "title": "5000亿巨头比亚迪股份加速拆分芯片子公司上市!",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2026-01-04",
+          "title": "比亚迪如今是新能源汽车全球销量第一的公司",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-03",
+          "title": "宁德时代(03750.HK)1月2日收盘涨1.78%,主力资金净流入7284万...",
+          "source": "证券之星",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-02",
+          "title": "中国企业“出海”迈出新步伐",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 6
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-02",
+          "title": "汤芳性感交配视频 - 免费阅读「下拉观看」",
+          "source": "www.ceoim.com",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2026-01-02",
+          "title": "第三届中国品牌形象海外传播论坛暨二〇二五中国企业ESG蓝皮书发布...",
+          "source": "云南网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,华银基金管理旗下4只基...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,国联基金旗下10只基金合...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,汇丰晋信基金旗下1只基...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,同泰基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "牵手国电电力,“宁王”150亿加码新领域!",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,中加基金旗下5只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,国融基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "国电电力投建百亿水电站项目 宁德时代入局",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,国新国证基金旗下1只基...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "...签署战略合作协议】12月31日,宁德时代新能源科技股份有限公司与...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,太平基金旗下4只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,东兴基金旗下1只基金持...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,宝盈基金旗下5只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,鹏扬基金旗下11只基金合...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,渤海汇金资管旗下2只基...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,浙商基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,华夏基金旗下81只基金合...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,惠升基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "10人入选福建省“最美科技工作者”",
+          "source": "福州新闻网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,德邦基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,民生加银基金旗下6只基金...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,长安基金旗下2只基金合...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,富荣基金旗下1只基金持...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代跌0.53%,成交额59.20亿元,人气排名48位!后市是否有机...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,财通证券资管旗下1只基...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,泓德基金旗下18只基金合...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,格林基金旗下1只基金持...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,蜂巢基金旗下1只基金持...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "宁德时代股价连续3天下跌累计跌幅1.81%,信达澳亚基金旗下7只基金...",
+          "source": "搜狐",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2025-12-31",
+          "title": "(300014) 亿纬锂能:拟披露年报",
+          "source": "新浪网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "高管与组织变动",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-30",
+          "title": "宁德时代取得提高电池单体散热效率专利,提高电池单体使用的稳定性",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-30",
+          "title": "宁德时代取得电池装置及用电设备专利,提高了电池装置的检修或维护...",
+          "source": "网易",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-30",
+          "title": "三大麒麟电池概念龙头股,名单收好(2025/12/29)",
+          "source": "南方财富网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-29",
+          "title": "国电电力:控股子公司与宁德时代新能源科技股份有限公司等共同投建...",
+          "source": "百家号",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 2
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-29",
+          "title": "国电电力董事长请辞,公司拟联手宁德时代等参投总额逾150亿元水电...",
+          "source": "腾讯网",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "正面",
+          "topic": "融资扩产与资本运作",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2025-12-24",
+          "title": "黑龙江商业职业学院2023年单招简章",
+          "source": "教育在线",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "宁德时代",
+          "peer_full": "宁德时代新能源科技股份有限公司",
+          "pub_date": "2025-12-20",
+          "title": "中国服务贸易指南网",
+          "source": "中国商务部",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "战略合作与生态签约",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2025-12-19",
+          "title": "专题新闻稿新闻稿发布_专题新闻稿新闻稿撰写-美通社PR-Newswire",
+          "source": "美通社",
+          "media_tier": "T4 聚合平台与自媒体",
+          "sentiment": "正面",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "比亚迪",
+          "peer_full": "比亚迪股份有限公司",
+          "pub_date": "2025-12-19",
+          "title": "比亚迪丰田电动车科技有限公司双方各持股一半",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "中性",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2025-12-18",
+          "title": "亿纬锂能:亿纬控股本次质押股份数量为470万股",
+          "source": "每日经济新闻",
+          "media_tier": "T2 头部财经科技媒体",
+          "sentiment": "中性",
+          "topic": "新品发布与技术突破",
+          "reprint_count": 1
+        },
+        {
+          "peer": "亿纬锂能",
+          "peer_full": "惠州亿纬锂能股份有限公司",
+          "pub_date": "2025-12-09",
+          "title": "亿纬锂能斩获ISO 37301与ISO 37001双国际认证",
+          "source": "电子发烧友网",
+          "media_tier": "T3 行业垂直与区域媒体",
+          "sentiment": "正面",
+          "topic": "常规企业/行业动态",
+          "reprint_count": 1
+        }
+      ],
+      "risk_dual_track": {
+        "cutoff_date": "2025-12-09",
+        "months": 12,
+        "verdict": "对标组当前均无失信/限高/近12月新增被执行红线（历史陈年被执行合计 54 条已隔离归档）",
+        "current_count": 3,
+        "historical_count": 3,
+        "current_items": [
+          {
+            "category": "宁德时代 · 近12月一般涉诉",
+            "count": 19,
+            "severity": "medium",
+            "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 3 / 公告 3 / 近期开庭样本 13）"
+          },
+          {
+            "category": "亿纬锂能 · 近12月一般涉诉",
+            "count": 9,
+            "severity": "medium",
+            "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 2 / 公告 7 / 近期开庭样本 0）"
+          },
+          {
+            "category": "比亚迪 · 近12月一般涉诉",
+            "count": 36,
+            "severity": "medium",
+            "label": "当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 4 / 公告 10 / 近期开庭样本 22）"
+          }
+        ],
+        "historical_items": [
+          {
+            "category": "宁德时代 · 历史被执行（12月前）",
+            "count": 2,
+            "label": "累计历史被执行 2 条（均发生在 2019-07-25 及以前，属历史陈案背景参考）"
+          },
+          {
+            "category": "亿纬锂能 · 历史被执行（12月前）",
+            "count": 2,
+            "label": "累计历史被执行 2 条（均发生在 2024-08-12 及以前，属历史陈案背景参考）"
+          },
+          {
+            "category": "比亚迪 · 历史被执行（12月前）",
+            "count": 50,
+            "label": "累计历史被执行 59 条（均发生在 2016-02-03 及以前，属历史陈案背景参考）"
+          }
+        ]
+      },
+      "kpis": {
+        "peer_count": 3,
+        "combined_news_total": 13749,
+        "sample_clean_total": 418,
+        "overlap_entity_count": 29,
+        "current_redlines_total": 0,
+        "historical_enforcements_total": 63,
+        "vol_leader": "宁德时代",
+        "pos_leader": "宁德时代"
+      },
+      "executive_highlights": [
+        {
+          "tone": "navy",
+          "tag": "全量声量与情感结构对标",
+          "title": "「宁德时代」总声量领先，「宁德时代」净情感最优",
+          "body": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。"
+        },
+        {
+          "tone": "ok",
+          "tag": "经营扩张动能与资本节奏",
+          "title": "「宁德时代」经营扩张与资本信号最密集",
+          "body": "「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。"
+        },
+        {
+          "tone": "accent",
+          "tag": "近期与历史司法记录",
+          "title": "近期与历史司法记录对照",
+          "body": "经 12 个月窗口切分（切分点 2025-12-09）：「宁德时代」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2019-07-25）；「亿纬锂能」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2024-08-12）；「比亚迪」失信、限高及近期执行 0 条 / 历史被执行 59 条（最新 2016-02-03）。三家企业在本次查询范围内均未见失信、限高或近 12 个月新增执行记录；高累计历史被执行（如多年前陈案）已隔离至历史参考层，当前关注点应聚焦近12个月常规涉诉（专利/合同/劳动纠纷）动向。"
+        },
+        {
+          "tone": "accent",
+          "tag": "共现生态与关联网络",
+          "title": "检出 29 家多家企业报道共同提及的主体",
+          "body": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。"
+        }
+      ],
+      "charts": {
+        "sentiment_bar": {
+          "type": "bar",
+          "names": [
+            "宁德时代",
+            "亿纬锂能",
+            "比亚迪"
+          ],
+          "series": [
+            {
+              "name": "正面资讯",
+              "data": [
+                2362,
+                1214,
+                1537
+              ]
+            },
+            {
+              "name": "中性资讯",
+              "data": [
+                3007,
+                1749,
+                3406
+              ]
+            },
+            {
+              "name": "负面资讯",
+              "data": [
+                184,
+                79,
+                156
+              ]
+            }
+          ]
+        },
+        "trend_line": {
+          "type": "line",
+          "area": false,
+          "x": [
+            "2025-10",
+            "2025-11",
+            "2025-12",
+            "2026-01",
+            "2026-03",
+            "2026-04",
+            "2026-05",
+            "2026-06",
+            "2026-07",
+            "2026-08",
+            "2026-09",
+            "2026-11"
+          ],
+          "series": [
+            {
+              "name": "宁德时代",
+              "data": [
+                1,
+                4,
+                10,
+                3,
+                2,
+                2,
+                3,
+                1,
+                3,
+                6,
+                4,
+                0
+              ]
+            },
+            {
+              "name": "亿纬锂能",
+              "data": [
+                1,
+                2,
+                2,
+                13,
+                0,
+                3,
+                4,
+                1,
+                4,
+                3,
+                0,
+                1
+              ]
+            },
+            {
+              "name": "比亚迪",
+              "data": [
+                1,
+                1,
+                0,
+                13,
+                2,
+                2,
+                0,
+                1,
+                1,
+                2,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "risk_dual_bar": {
+          "type": "bar",
+          "names": [
+            "宁德时代",
+            "亿纬锂能",
+            "比亚迪"
+          ],
+          "series": [
+            {
+              "name": "当前红线(失信/限高/近12月被执行)",
+              "data": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "name": "近12月常规涉诉样本(文书+公告+开庭)",
+              "data": [
+                19,
+                9,
+                36
+              ]
+            },
+            {
+              "name": "历史被执行(12月前累计)",
+              "data": [
+                2,
+                2,
+                59
+              ]
+            }
+          ]
+        },
+        "radar": {
+          "type": "radar",
+          "indicators": [
+            {
+              "name": "全量声量体量",
+              "max": 100
+            },
+            {
+              "name": "正面舆情占比",
+              "max": 100
+            },
+            {
+              "name": "权威媒体占比",
+              "max": 100
+            },
+            {
+              "name": "经营扩张动能",
+              "max": 100
+            },
+            {
+              "name": "近期司法记录对应的评分",
+              "max": 100
+            }
+          ],
+          "series": [
+            {
+              "name": "宁德时代",
+              "value": [
+                100.0,
+                100.0,
+                76.8,
+                100.0,
+                91.5
+              ]
+            },
+            {
+              "name": "亿纬锂能",
+              "value": [
+                54.6,
+                94.1,
+                100.0,
+                66.7,
+                96.0
+              ]
+            },
+            {
+              "name": "比亚迪",
+              "value": [
+                92.1,
+                70.5,
+                69.6,
+                50.0,
+                83.8
+              ]
+            }
+          ]
+        }
+      },
+      "data_hygiene": {
+        "raw_records": 450,
+        "clean_records": 418,
+        "dedup_removed": 32,
+        "anomaly_count": 0,
+        "findings_and_actions": [
+          {
+            "问题类型": "多企业新闻通稿分通道去重",
+            "发现情况": "共采集 3 家企业近期企业资讯 450 条，检出同题转载及重复收录 32 条。",
+            "处理方式": "分企业按归一化标题折叠同题通稿并保留精确转载频次，沉淀 418 条有效明细参与权威度与共现统计。"
+          },
+          {
+            "问题类型": "司法风险时间分层隔离（防历史陈案误报）",
+            "发现情况": "对标企业累计披露被执行记录合计 63 条，其中历史陈案（12个月前）占比高。",
+            "处理方式": "按 2025-12-09 为界自动切分「当前存续/近12个月新增」与「12个月前历史已结」双轨，精准区分实质履约红线与历史背景记录。"
+          }
+        ],
+        "summary_text": "共核查 3 家对标企业近期资讯 450 条（去重后有效 418 条，折叠通稿 32 条），并完成全部企业司法记录 12 个月双轨时效分层。"
+      },
+      "caliber_formal": {
+        "data_scope": "横向对标主体为「宁德时代新能源科技股份有限公司、惠州亿纬锂能股份有限公司、比亚迪股份有限公司」共 3 家企业；覆盖各企业全量舆情情感统计、12个月月度声量曲线、近期多页新闻明细（合计有效 418 篇）、近3–12月经营动向标签、融资历程及司法诉讼记录分类。",
+        "reference_basis": "公开企业新闻舆情监控统计、企业新闻明细、企业经营动向标签、公开融资记录及司法诉讼公告记录。",
+        "attention_points": [
+          "公开性边界：报道量、经营动向标签、融资与司法记录均取自公开披露渠道，未公开的线下协议、内部经营财务与未上网裁判文书不在覆盖范围内。",
+          "统计口径分层：全量情感统计与12个月月度走势取自全量舆情监控聚合接口；媒体权威占比与共现关联实体基于各企业近期多页新闻样本去重计算。",
+          "风险记录分类口径：失信被执行人、限制高消费及近12个月新增被执行划入「失信、限高及近期执行」；12个月前立案/结案的历史被执行单列归档，不与当前履约风险混谈。",
+          "对比使用边界：五维雷达得分为对标组内相对归一化结果，用于直观比较同行相对强弱势，不代表全行业绝对评级。"
+        ],
+        "attention_text": "1. 公开性边界：报道量、经营动向标签、融资与司法记录均取自公开披露渠道，未公开的线下协议、内部经营财务与未上网裁判文书不在覆盖范围内。 2. 统计口径分层：全量情感统计与12个月月度走势取自全量舆情监控聚合接口；媒体权威占比与共现关联实体基于各企业近期多页新闻样本去重计算。 3. 风险记录分类口径：失信被执行人、限制高消费及近12个月新增被执行划入「失信、限高及近期执行」；12个月前立案/结案的历史被执行单列归档，不与当前履约风险混谈。 4. 对比使用边界：五维雷达得分为对标组内相对归一化结果，用于直观比较同行相对强弱势，不代表全行业绝对评级。"
+      },
+      "dry_run": false
+    }
+  },
+  "representative_records": [
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-11-25",
+      "标题": "亿纬锂能获得实用新型专利授权:“一种电芯和电池包”",
+      "来源": "证券之星",
+      "情感": "正面"
+    },
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-11-25",
+      "标题": "亿纬锂能成都电池项目几经波折,砍掉24亿元投资缩减产能",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-11-21",
+      "标题": "亿纬锂能申请负极极片相关专利,分区加固态电解质提升电池多性能并...",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-11-21",
+      "标题": "亿纬锂能取得内应力测量装置相关专利,该装置可测电池模组内应力并...",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-10-24",
+      "标题": "最新 - 爱集微",
+      "来源": "laoyaoba.com",
+      "情感": "中性"
+    },
+    {
+      "企业": "比亚迪",
+      "发布日期": "2026-10-15",
+      "标题": "徽商天下 | 云轨再造新比亚迪,3D玻璃机壳将成未来增长点",
+      "来源": "搜狐号",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-10-11",
+      "标题": "宁德时代 | 项目信息-36氪",
+      "来源": "36氪",
+      "情感": "中性"
+    },
+    {
+      "企业": "亿纬锂能",
+      "发布日期": "2026-09-18",
+      "标题": "亿纬锂能 | 项目信息-36氪",
+      "来源": "36氪",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-11",
+      "标题": "市场监管总局无条件批准安踏收购彪马股份公司股权案",
+      "来源": "每日经济新闻",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-11",
+      "标题": "宁德时代获得实用新型专利授权:“电池单体及装置、用电装置、储能...",
+      "来源": "证券之星",
+      "情感": "正面"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-11",
+      "标题": "宁德时代(300750)相关新闻_证券之星",
+      "来源": "证券之星",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-11",
+      "标题": "瑞浦兰钧回应“员工裸奔”:因离职问题与公司未达成一致,做出过激...",
+      "来源": "上观",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-11",
+      "标题": "预订价26.99万,宝马新世代iX3 30L已申报,将于11月交付!",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-10",
+      "标题": "宁德时代回应“车间员工过激行为”:恶意造谣,已报警",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-09",
+      "标题": "中国(福建)—芬兰经贸合作交流会在厦门举办",
+      "来源": "同花顺财经",
+      "情感": "正面"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-08",
+      "标题": "《习近平生态文明思想概论》出版发行",
+      "来源": "新华网",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-08",
+      "标题": "宁德市知名企业名单v1.5.5",
+      "来源": "伊秀女性网",
+      "情感": "正面"
+    },
+    {
+      "企业": "比亚迪",
+      "发布日期": "2026-09-08",
+      "标题": "比亚迪股份有限公司关于召开2026年第一次临时股东会的通知",
+      "来源": "新浪财经",
+      "情感": "中性"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-09-07",
+      "标题": "【学工动态】中南大学化学化工学院师生赴福建宁德开展走访调研活动",
+      "来源": "中国教育网",
+      "情感": "正面"
+    },
+    {
+      "企业": "宁德时代",
+      "发布日期": "2026-08-27",
+      "标题": "资讯(无效)(共27403篇)",
+      "来源": "前瞻网",
+      "情感": "正面"
+    }
+  ],
+  "insights": [
+    {
+      "feature": "全量声量与情感结构对标",
+      "evidence": "「宁德时代」总声量领先，「宁德时代」净情感最优",
+      "interpretation": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。"
+    },
+    {
+      "feature": "经营扩张动能与资本节奏",
+      "evidence": "「宁德时代」经营扩张与资本信号最密集",
+      "interpretation": "「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。"
+    },
+    {
+      "feature": "近期与历史司法记录",
+      "evidence": "近期与历史司法记录对照",
+      "interpretation": "经 12 个月窗口切分（切分点 2025-12-09）：「宁德时代」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2019-07-25）；「亿纬锂能」失信、限高及近期执行 0 条 / 历史被执行 2 条（最新 2024-08-12）；「比亚迪」失信、限高及近期执行 0 条 / 历史被执行 59 条（最新 2016-02-03）。三家企业在本次查询范围内均未见失信、限高或近 12 个月新增执行记录；高累计历史被执行（如多年前陈案）已隔离至历史参考层，当前关注点应聚焦近12个月常规涉诉（专利/合同/劳动纠纷）动向。"
+    },
+    {
+      "feature": "共现生态与关联网络",
+      "evidence": "检出 29 家多家企业报道共同提及的主体",
+      "interpretation": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。"
+    }
+  ],
+  "data_source": {
+    "mcp_server": "information-mcp-server",
+    "scenario_mode": "compare",
+    "products": [
+      {
+        "name": "企业资讯查询",
+        "product_id": "66b485eadaf8c77fb249a455"
+      },
+      {
+        "name": "企业资讯监控",
+        "product_id": "66b338e274bf098447db7efd"
+      },
+      {
+        "name": "企业经营动向",
+        "product_id": "66f2804464bd2be52d689d01"
+      },
+      {
+        "name": "企业融资历程",
+        "product_id": "66d5b7e0537c3f61d646c473"
+      },
+      {
+        "name": "企业司法诉讼画像",
+        "product_id": "66bb1aa834d3cd3e43928163"
+      }
+    ],
+    "generated_at": "2026-12-09T00:18:05+08:00",
+    "dry_run": false,
+    "data_hygiene": {
+      "raw_records": 450,
+      "clean_records": 418,
+      "dedup_removed": 32,
+      "anomaly_count": 0,
+      "findings_and_actions": [
+        {
+          "问题类型": "多企业新闻通稿分通道去重",
+          "发现情况": "共采集 3 家企业近期企业资讯 450 条，检出同题转载及重复收录 32 条。",
+          "处理方式": "分企业按归一化标题折叠同题通稿并保留精确转载频次，沉淀 418 条有效明细参与权威度与共现统计。"
+        },
+        {
+          "问题类型": "司法风险时间分层隔离（防历史陈案误报）",
+          "发现情况": "对标企业累计披露被执行记录合计 63 条，其中历史陈案（12个月前）占比高。",
+          "处理方式": "按 2025-12-09 为界自动切分「当前存续/近12个月新增」与「12个月前历史已结」双轨，精准区分实质履约红线与历史背景记录。"
+        }
+      ],
+      "summary_text": "共核查 3 家对标企业近期资讯 450 条（去重后有效 418 条，折叠通稿 32 条），并完成全部企业司法记录 12 个月双轨时效分层。"
+    },
+    "pagination": {
+      "宁德时代企业资讯": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 3,
+        "call_budget": 3,
+        "estimated_calls": 3,
+        "collection_mode": "coverage",
+        "upstream_total": 5573,
+        "latest_total": 5573,
+        "total_pages": 112,
+        "pages_fetched": 3,
+        "pages_succeeded": 3,
+        "rows_fetched": 150,
+        "rows_accepted": 150,
+        "rows_scanned": 150,
+        "sample_count": 150,
+        "remaining_rows": 5423,
+        "unfetched_rows": 5423,
+        "remaining_pages": 109,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "亿纬锂能企业资讯": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 3,
+        "call_budget": 3,
+        "estimated_calls": 3,
+        "collection_mode": "coverage",
+        "upstream_total": 3044,
+        "latest_total": 3044,
+        "total_pages": 61,
+        "pages_fetched": 3,
+        "pages_succeeded": 3,
+        "rows_fetched": 150,
+        "rows_accepted": 150,
+        "rows_scanned": 150,
+        "sample_count": 150,
+        "remaining_rows": 2894,
+        "unfetched_rows": 2894,
+        "remaining_pages": 58,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "比亚迪企业资讯": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 3,
+        "call_budget": 3,
+        "estimated_calls": 3,
+        "collection_mode": "coverage",
+        "upstream_total": 5132,
+        "latest_total": 5132,
+        "total_pages": 103,
+        "pages_fetched": 3,
+        "pages_succeeded": 3,
+        "rows_fetched": 150,
+        "rows_accepted": 150,
+        "rows_scanned": 150,
+        "sample_count": 150,
+        "remaining_rows": 4982,
+        "unfetched_rows": 4982,
+        "remaining_pages": 100,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      }
+    },
+    "enabled_modules": {
+      "compare_mode": true,
+      "deep_probe_enabled": true
+    },
+    "quality_report": {
+      "total_sections": 5,
+      "populated_sections": 5,
+      "empty_sections": 0,
+      "coverage_pct": 100,
+      "section_coverage_pct": 100,
+      "detail_coverage": [
+        {
+          "scope": "宁德时代企业资讯",
+          "fetched": 150,
+          "total": 5573,
+          "pct": 2.69,
+          "status": "partial"
+        },
+        {
+          "scope": "亿纬锂能企业资讯",
+          "fetched": 150,
+          "total": 3044,
+          "pct": 4.93,
+          "status": "partial"
+        },
+        {
+          "scope": "比亚迪企业资讯",
+          "fetched": 150,
+          "total": 5132,
+          "pct": 2.92,
+          "status": "partial"
+        }
+      ],
+      "field_completeness": {
+        "basis": "代表记录",
+        "filled": 100,
+        "slots": 100,
+        "pct": 100.0
+      },
+      "scope_note": "章节覆盖 5/5 · 明细采集 宁德时代企业资讯 150/5,573、亿纬锂能企业资讯 150/3,044、比亚迪企业资讯 150/5,132，按样本解读 · 代表记录字段完整率约 100%（100/100）"
+    },
+    "call_usage": {
+      "executed_requests": 12,
+      "reused_requests": 0,
+      "scope": "current_report_only"
+    }
+  },
+  "deliverables": [
+    {
+      "kind": "docx",
+      "title": "多企业舆情与司法记录对标专报（Word可编辑）",
+      "path": "多企业舆情与司法记录对标专报_宁德时代_vs_亿纬锂能_vs_比亚迪.docx"
+    },
+    {
+      "kind": "data_json",
+      "title": "结构化分析数据包",
+      "path": "data.json"
+    }
+  ],
+  "data_insights": [
+    {
+      "topic": "关联线索",
+      "evidence": "共查到 13,749 条报道，各方报道共同提及 29 家企业",
+      "conclusion": "多家企业被同篇报道提及只能提示关联，核对合同公告或产品合作记录后再判断合作关系",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "共查到 13,749 条报道，各方报道共同提及 29 家企业。多家企业被同篇报道提及只能提示关联，核对合同公告或产品合作记录后再判断合作关系。",
+      "index": "01",
+      "scope_note": "章节覆盖 5/5 · 明细采集 宁德时代企业资讯 150/5,573、亿纬锂能企业资讯 150/3,044、比亚迪企业资讯 150/5,132，按样本解读 · 代表记录字段完整率约 100%（100/100）"
+    },
+    {
+      "topic": "「宁德时代」总声量领先，「宁德时代」净情感最优",
+      "tag": "相对优势",
+      "tone": "positive",
+      "evidence": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。",
+      "conclusion": "各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。",
+      "index": "02",
+      "sentence": "「宁德时代」全量舆情 5,573 条（正面 42.4% / 负面 3.3%，净情感 +39.1%）；「亿纬锂能」全量舆情 3,044 条（正面 39.9% / 负面 2.6%，净情感 +37.3%）；「比亚迪」全量舆情 5,132 条（正面 29.9% / 负面 3.0%，净情感 +26.9%）。各方负面标签占比均处于较低水平，但在正面传播转化效率与权威媒体覆盖上存在分化。"
+    },
+    {
+      "topic": "「宁德时代」经营扩张与资本信号最密集",
+      "tag": "相对优势",
+      "tone": "positive",
+      "evidence": "「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。",
+      "conclusion": "结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。",
+      "index": "03",
+      "sentence": "「宁德时代」近3–12月活跃动向 6 项（历史融资 22 轮）；「亿纬锂能」近3–12月活跃动向 4 项（历史融资 6 轮）；「比亚迪」近3–12月活跃动向 3 项（历史融资 7 轮）。结合近期人员扩张、新设主体、拓展城市、异地中标与新增资质标签，可辅助判断各同行产能与市场推进节奏。"
+    },
+    {
+      "topic": "检出 29 家多家企业报道共同提及的主体",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。",
+      "conclusion": "按事件与首发时间合并转载，再核对后续公示、澄清或处置结果。",
+      "index": "04",
+      "sentence": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。按事件与首发时间合并转载，再核对后续公示、澄清或处置结果。"
+    },
+    {
+      "topic": "共现生态与关联网络",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "检出 29 家多家企业报道共同提及的主体。",
+      "conclusion": "在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。",
+      "index": "05",
+      "sentence": "检出 29 家多家企业报道共同提及的主体。在近期 418 篇去重新闻样本中，多家企业高频共现的生态/行业伙伴包括 「中国化学与物理电源行业协会」、「广东利元亨智能装备股份有限公司」、「广东高域科技有限公司」、「广州鹏辉能源科技股份有限公司」 等，反映同行在行业协会、上游供应链或头部车企客户侧的交集程度。"
+    },
+    {
+      "topic": "当前与历史风险记录",
+      "tag": "风险记录待核",
+      "tone": "warn",
+      "evidence": "近 12 个月核查起点为 2025-12-09。当前存续或近 12 个月新增的风险事项 3 类（当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 3 / 公告 3 / 近期开庭样本 13） 19 条、当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 2 / 公告 7 / 近期开庭样本 0） 9 条、当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 4 / 公告 10 / 近期开庭样本 22） 36 条），历史风险记录 3 类（累计历史被执行 2 条（均发生在 2019-07-25 及以前，属历史陈案背景参考）、累计历史被执行 2 条（均发生在 2024-08-12 及以前，属历史陈案背景参考）、累计历史被执行 59 条（均发生在 2016-02-03 及以前，属历史陈案背景参考） 50 条）。",
+      "conclusion": "先按案号区分在办与历史事项，再核对涉案金额、履行状态与本次合作的关联。",
+      "index": "06",
+      "sentence": "近 12 个月核查起点为 2025-12-09。当前存续或近 12 个月新增的风险事项 3 类（当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 3 / 公告 3 / 近期开庭样本 13） 19 条、当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 2 / 公告 7 / 近期开庭样本 0） 9 条、当前失信 0 / 限高 0 / 近12月被执行 0；近12月常规涉诉（文书 4 / 公告 10 / 近期开庭样本 22） 36 条），历史风险记录 3 类（累计历史被执行 2 条（均发生在 2019-07-25 及以前，属历史陈案背景参考）、累计历史被执行 2 条（均发生在 2024-08-12 及以前，属历史陈案背景参考）、累计历史被执行 59 条（均发生在 2016-02-03 及以前，属历史陈案背景参考） 50 条）。先按案号区分在办与历史事项，再核对涉案金额、履行状态与本次合作的关联。"
+    }
+  ],
+  "decision_evidence": [
+    {
+      "topic": "关联线索",
+      "evidence": "共查到 13,749 条报道，各方报道共同提及 29 家企业",
+      "conclusion": "多家企业被同篇报道提及只能提示关联，核对合同公告或产品合作记录后再判断合作关系",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "共查到 13,749 条报道，各方报道共同提及 29 家企业。多家企业被同篇报道提及只能提示关联，核对合同公告或产品合作记录后再判断合作关系。"
+    }
+  ]
+}

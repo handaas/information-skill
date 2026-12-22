@@ -83,6 +83,14 @@
 | 细分赛道舆情全景追踪 | Word 专报 + Excel 台账 + JSON 数据 | 自然月热度曲线、主导商业主题、高频玩家排行与生态共现 |
 | 多企业舆情与风险横向对标 | Word 专报 + JSON 数据 | 同行声量与净情感对比、经营动向标签、融资与双轨司法风险 |
 
+**快速查看示例交付物**（更多说明见 [示例总览](examples/README.md)）：
+
+| 示例场景 | 快速查看 |
+| --- | --- |
+| 宁德时代新能源科技股份有限公司 资讯大数据报告 | [Word](examples/info_catl/企业多源资讯监测专报_宁德时代新能源科技股份有限公司.docx) · [JSON](examples/info_catl/data.json) · [说明](examples/info_catl/README.md) |
+| 宁德时代 vs 亿纬锂能 vs 比亚迪 舆情、经营动向与司法风险横向对标分析 | [Word](examples/info_compare_battery/多企业舆情与司法记录对标专报_宁德时代_vs_亿纬锂能_vs_比亚迪.docx) · [JSON](examples/info_compare_battery/data.json) · [说明](examples/info_compare_battery/README.md) |
+| 人形机器人 赛道舆情与产业动态全景分析 | [Word](examples/info_track_humanoid_robot/行业报道与产业动态报告_人形机器人.docx) · [Excel](examples/info_track_humanoid_robot/赛道舆情与动态台账_人形机器人.xlsx) · [JSON](examples/info_track_humanoid_robot/data.json) · [说明](examples/info_track_humanoid_robot/README.md) |
+
 ## 💡 使用数据时，请留意
 
 - **报道条数不等于独立事件数。** 同一热点常被数十家媒体同题转载，报告会尽量按标题折叠通稿并标明传播次数；不同资讯通道的记录数不可直接相加。
