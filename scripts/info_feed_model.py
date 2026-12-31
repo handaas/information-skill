@@ -66,7 +66,7 @@ def build_info_feed_model(payload: Mapping[str, Any], *, dry_run: bool = False) 
     insights = [dict(i) for i in (payload.get("insights") or []) if isinstance(i, Mapping)]
 
     disclosures: List[str] = [
-        "【跨产品计数独立声明】企业资讯、行业全文检索与主题跟踪来自各自检索产品口径，可能存在同题转载或跨接口重条，严禁直接相加替代独立事件总数。",
+        "【跨产品计数独立声明】企业资讯、行业全文检索与主题跟踪来自各自检索产品口径，可能存在同题转载或跨通道重条，严禁直接相加替代独立事件总数。",
     ]
     if dry_run or ds.get("dry_run"):
         disclosures.append("当前为 dry-run 样例模式（未配置线上数据凭证时默认仅提供离线样例与协议握手验证）。")

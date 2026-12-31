@@ -14,10 +14,34 @@ from typing import Any, Dict, List, Mapping, Sequence, Tuple
 
 DOMAIN_NAME = '行业多源资讯动态与共现监测'
 DOMAIN_REF_BASIS = '公开行业新闻、企业官网动态、公众号及其他媒体报道、媒体来源分类，以及用于核对的经营与司法记录。'
+DOMAIN_REF_BASIS_BASIC = '公开行业新闻、企业官网动态、公众号及其他媒体报道与媒体来源分类。'
 BRIEF_PREFIX = '行业情报晨报'
 LAYOUT_MODE = 'standard'
 
 DOMAIN_GLOSSARY: List[Tuple[str, str]] = [('分通道通稿折叠', '按官网、主流财经媒体、垂直行业号分通道去重，折叠一稿多发通稿并保留真实传播量级。'), ('媒体权威度 T1–T4 分级', '依据信息源公信力对权威官媒/顶级财经（T1）、主流商业媒体（T2）、垂直行业号（T3）与一般自媒体（T4）分层。'), ('主题聚类与实体共现', '自动提取高频商业主题（新品、扩产、合作、融资、出海）及高频共现伙伴/竞品企业。'), ('经营与司法记录对照', '将资讯动态与企业工商融资及司法记录对照，剔除转载与宣传性内容，核对公开披露的业务变化。'), ('多源通道独立口径', '企业主体资讯、全文/行业检索与主题跟踪源自各自独立通道，按通道分列统计、不直接跨通道相加替代独立事件总数。'), ('传播时效性', '资讯收录与摘要按发布日期倒序展示，重大商业合作建议溯源企业官方公告确认。')]
+
+
+def _is_deep_probe_enabled(payload: Mapping[str, Any] | None) -> bool:
+    if not isinstance(payload, Mapping):
+        return True
+    ds = payload.get("data_source")
+    if isinstance(ds, Mapping):
+        en = ds.get("enabled_modules")
+        if isinstance(en, Mapping) and "deep_probe_enabled" in en:
+            return bool(en.get("deep_probe_enabled"))
+    core = payload.get("core_analysis")
+    if isinstance(core, Mapping):
+        inf = core.get("info_forensics")
+        if isinstance(inf, Mapping) and "deep_probe_enabled" in inf:
+            return bool(inf.get("deep_probe_enabled"))
+    return True
+
+
+def get_domain_glossary(payload: Mapping[str, Any] | None = None) -> List[Tuple[str, str]]:
+    """Return glossary terms pruned to active modules (omits '经营与司法记录对照' when deep_probe_enabled=False)."""
+    if _is_deep_probe_enabled(payload):
+        return list(DOMAIN_GLOSSARY)
+    return [(term, defn) for term, defn in DOMAIN_GLOSSARY if term != "经营与司法记录对照"]
 
 _LEGACY_COPY_REPLACEMENTS: Tuple[Tuple[str, str], ...] = (
     (
@@ -291,7 +315,7 @@ def _extract_caliber(payload: Mapping[str, Any]) -> Dict[str, Any]:
 
     ref = sanitize_scope_copy(cal.get("reference_basis") or "")
     if not ref or ref == "-":
-        ref = DOMAIN_REF_BASIS
+        ref = DOMAIN_REF_BASIS if _is_deep_probe_enabled(payload) else DOMAIN_REF_BASIS_BASIC
 
     attn_points = [
         "资料范围：报告采用公开登记、公告和统计资料。未公开的协议及内部台账不在本次查阅范围内，部分公示可能晚于实际变更。",
@@ -583,7 +607,7 @@ def _render_top_v2_blocks(payload: Mapping[str, Any]) -> Tuple[str, str]:
 
     gloss_items = "".join(
         f'<div class="bv-gloss-item"><div class="bv-gloss-term">{_esc(term)}</div><div class="bv-gloss-def">{_esc(defn)}</div></div>'
-        for term, defn in DOMAIN_GLOSSARY
+        for term, defn in get_domain_glossary(payload)
     )
     bottom_html = (
         '<section class="v2-sec" id="v2-glossary">'
@@ -601,6 +625,8 @@ def _render_top_v2_blocks(payload: Mapping[str, Any]) -> Tuple[str, str]:
 
 def _extract_or_compute_risk_dual(payload: Mapping[str, Any]) -> Dict[str, Any]:
     """Read precomputed payload['risk_dual_track'] or auto-derive Current vs Historical risk split from core_analysis."""
+    if not _is_deep_probe_enabled(payload):
+        return {}
     existing = payload.get("risk_dual_track")
     if isinstance(existing, Mapping) and (existing.get("current_items") or existing.get("historical_items")):
         return dict(existing)
@@ -669,7 +695,7 @@ def _render_risk_dual_section_html(payload: Mapping[str, Any]) -> str:
 def _apply_flow_safe(_d: str, _payload: Mapping[str, Any]) -> str:
     try:
         from report_layout_flow import apply_institutional_html_flow as _af
-        return _af(_d, _payload, fallback_glossary=DOMAIN_GLOSSARY)
+        return _af(_d, _payload, fallback_glossary=get_domain_glossary(_payload))
     except Exception:
         return _d
 
@@ -740,7 +766,7 @@ def enhance_flagship_html(raw_html: str, payload: Mapping[str, Any]) -> str:
 
     try:
         from report_layout_flow import apply_institutional_html_flow as _apply_flow
-        doc = _apply_flow(doc, payload, fallback_glossary=DOMAIN_GLOSSARY)
+        doc = _apply_flow(doc, payload, fallback_glossary=get_domain_glossary(payload))
     except Exception:
         pass
     return _apply_flow_safe(doc, payload)
@@ -804,7 +830,7 @@ def render_domain_brief_md(payload: Mapping[str, Any]) -> str:
     for it in hyg["findings"]:
         lines.append(f"- **{it.get('问题类型', '-')}**：{highlight_conclusion_markdown(it.get('发现情况', '-'))} → 处理方式：{highlight_conclusion_markdown(it.get('处理方式', '-'))}")
     lines.extend(["", "## 五、指标口径与专业术语注释", ""])
-    for term, defn in DOMAIN_GLOSSARY:
+    for term, defn in get_domain_glossary(payload):
         lines.append(f"- **{term}**：{defn}")
     lines.extend([
         "",

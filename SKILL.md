@@ -48,7 +48,7 @@ python3 <SKILL_DIR>/scripts/collect_data.py \
 # 可选参数：
 #   --related-topics "词1,词2"   赛道模式下自定义关联专题词
 #   --sentiment 0|1|2|3          单企业模式情感过滤（0负面/1正面/2中性/3未知）
-#   --no-deep-probe              关闭单企业经营与司法交叉核对
+#   --no-deep-probe              关闭单企业经营与司法交叉核对（同步裁剪数据建模、核对章节、追踪建议与附录术语表，关闭后由 verify_gate.py 强制零残留校验）
 #   --dry-run                    离线样例验证（三种模式均支持，不消耗额度）
 ```
 
@@ -58,6 +58,8 @@ python3 <SKILL_DIR>/scripts/collect_data.py \
 python3 <SKILL_DIR>/scripts/build_deliverables.py --input <输出目录>/data.json --output-dir <输出目录>
 python3 <SKILL_DIR>/scripts/verify_gate.py <输出目录>
 ```
+
+> **输出目录隔离提示**：`<输出目录>` 仅存放 V3 标准成品（`build_deliverables.py` 会清理且 `verify_gate.py` 会拦截目录内任何 `.md`/`.pdf`/`.pptx`/`.html` 及非 `track` 模式的 `.xlsx`）。若用户任务额外要求将完整回应或自检结论写入 Markdown 文件，请写入 `<输出目录>` 之外的指定路径，并在 `verify_gate.py` 通过后原样引用其 JSON 结论。
 
 ## 3. 分场景交付物矩阵与 V3 排版检查
 

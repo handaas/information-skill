@@ -146,7 +146,7 @@ def build_info_workbook(payload: Mapping[str, Any], output_path: str | pathlib.P
 
     ws1.cell(r, 1, "三、共现关联企业与情感趋势洞察").font = _SEC_FONT
     ins_rows = [[i.get("feature"), i.get("evidence"), i.get("interpretation")] for i in model["insights"]] + [
-        ["口径提示", d, "严格保留跨接口边界"] for d in model["disclosures"]
+        ["口径提示", d, "严格保留跨通道边界"] for d in model["disclosures"]
     ]
     _table(ws1, r + 1, ["洞察主题", "事实依据", "解读建议"], ins_rows, [22, 46, 50], wrap_cols={2, 3})
     ws1.freeze_panes = "A6"

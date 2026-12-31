@@ -174,6 +174,13 @@ def compile_deliverables(
             core["info_feed"] = build_info_feed_model(bundle, dry_run=dry_run)
         if "info_forensics" not in core:
             core["info_forensics"] = build_info_forensics(bundle, dry_run=dry_run, deep_probe_enabled=deep_on)
+        elif not deep_on and isinstance(core.get("info_forensics"), dict):
+            core["info_forensics"]["deep_probe_enabled"] = False
+            core["info_forensics"]["consistency_check"] = {}
+            if isinstance(core["info_forensics"].get("summary_kpis"), dict):
+                core["info_forensics"]["summary_kpis"]["consistency_verdict"] = ""
+        if not deep_on:
+            bundle.pop("risk_dual_track", None)
 
     if bundle.get("data_insights_source") != "ai_override" or not bundle.get("data_insights"):
         from data_insights_engine import build_data_insights as _build_di

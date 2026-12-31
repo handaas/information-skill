@@ -37,7 +37,9 @@ from static_charts import embed_static_charts
 from v2_visual_kit import (
     DOMAIN_GLOSSARY,
     DOMAIN_REF_BASIS,
+    DOMAIN_REF_BASIS_BASIC,
     V2_ENHANCE_CSS,
+    get_domain_glossary,
     highlight_conclusion_html,
     highlight_conclusion_markdown,
     sanitize_scope_copy,
@@ -49,12 +51,12 @@ _SCENARIO_GLOSSARY: Dict[str, List[Tuple[str, str]]] = {
         ("逐月自然月切片热度", "按自然月分别统计公开报道。月份未完整覆盖或查询达到上限时，在曲线旁注明。"),
         ("跨来源同题去重", "对行业资讯、月度精选与关联专题返回的相同或高度一致标题进行归一化折叠，保留真实多媒转载频次与完整来源媒体列表。"),
         ("关联专题筛选", "关联专题用于补充报道。只保留符合观察主题的内容，重复报道按同题归并。"),
-        ("标题信号词情绪与主题归类", "行业与专题公开接口不返回模型情感枚举，报告基于公开标题中的商业动向与风险信号词透明标注「偏正面 / 偏中性 / 偏谨慎风险」及六大商业主题。"),
+        ("标题信号词情绪与主题归类", "行业与专题公开资讯未附带预置情感标签，报告基于公开标题中的商业动向与风险信号词透明标注「偏正面 / 偏中性 / 偏谨慎风险」及六大商业主题。"),
         ("媒体权威度 T1–T4 分级", "按渠道公信力划分为 T1 央媒与主流官媒财经、T2 头部财经科技媒体、T3 行业垂直与区域媒体、T4 聚合平台与自媒体。"),
         ("高频主体提取与同题共现", "用企业全称和品牌别名识别报道提及的主体。共同出现的记录可用于查找合作公告。"),
     ],
     "compare": [
-        ("全量舆情监控与净情感率", "基于企业舆情监控统计接口获取的累计正面、中性、负面条数与近12个月月度走势；净情感率 = (正面 - 负面) / 总计，反映正向声量优势。"),
+        ("全量舆情监控与净情感率", "基于企业舆情监控统计数据获取的累计正面、中性、负面条数与近12个月月度走势；净情感率 = (正面 - 负面) / 总计，反映正向声量优势。"),
         ("当前与历史司法记录", "分别列示当前存续、近 12 个月新增及历史事项，按案号核对履行与结案日期。"),
         ("近3–12月经营动向标签", "汇总企业近3个月、6个月与12个月维度的人员扩张、新设分子公司、拓展新城市、新增融资、异地中标及权威资质获批等活跃经营信号。"),
         ("媒体权威度占比（T1+T2）", "各企业近期多页新闻去重样本中，来自 T1 央媒官媒与 T2 头部财经科技媒体的报道占比，用于衡量主流财经舆论关注质量。"),
@@ -886,6 +888,7 @@ def _xl_report_copy(value: Any) -> str:
         "逐月自然月切片热度": "月度报道量",
         "对行业资讯、月度精选与关联专题返回的相同或高度一致标题进行归一化折叠，保留真实多媒转载频次与完整来源媒体列表。": "同题报道合并计数。转载次数和媒体来源另列。",
         "标题信号词情绪与主题归类": "报道倾向与主题",
+        "行业与专题公开资讯未附带预置情感标签，报告基于公开标题中的商业动向与风险信号词透明标注「偏正面 / 偏中性 / 偏谨慎风险」及六大商业主题。": "按报道标题中的关键词判断倾向并归类主题。",
         "行业与专题公开接口不返回模型情感枚举，报告基于公开标题中的商业动向与风险信号词透明标注「偏正面 / 偏中性 / 偏谨慎风险」及六大商业主题。": "按报道标题中的关键词判断倾向并归类主题。",
         "高频主体提取与同题共现": "企业及品牌共同提及",
     }
@@ -1743,8 +1746,8 @@ def build_info_scenario_docx(
         fore = core.get("info_forensics") if isinstance(core.get("info_forensics"), Mapping) else build_info_forensics(payload, dry_run=dry_run, deep_probe_enabled=deep_on)
         fk = fore.get("summary_kpis") or {}
         td = fore.get("temporal_density") or {}
-        cc = fore.get("consistency_check") or {}
-        dual = payload.get("risk_dual_track") or {}
+        cc = (fore.get("consistency_check") or {}) if deep_on else {}
+        dual = (payload.get("risk_dual_track") or {}) if deep_on else {}
 
         ent_name = str(subj.get("enterprise") or feed.get("subject_name") or subj.get("matchKeyword") or subj.get("match_raw") or "目标企业")
         sub_bits = [
@@ -1905,41 +1908,45 @@ def build_info_scenario_docx(
         if sig_rows:
             _add_docx_table(doc, ["信号类别", "发布日期", "重点资讯标题与关键线索", "来源媒体"], sig_rows, [2.7, 2.3, 9.4, 2.6])
 
-        # Chapter 4: Operational Momentum, Financing & Judicial Risk Dual-Track Cross-Verification
-        _add_sec_h(doc, "四、经营、融资与司法记录对照", "对照公开报道、经营情况和近 12 个月司法记录")
-        chk_rows = [
-            [c.get("dimension", "-"), c.get("media_signal", "-"), c.get("cross_mcp_fact", "-"), c.get("status", "-")]
-            for c in (cc.get("checks") or [])
-            if isinstance(c, Mapping)
-        ]
-        if chk_rows:
-            _add_docx_table(doc, ["核验维度", "媒体侧舆情信号", "经营与司法记录", "核对判定"], chk_rows, [3.2, 3.6, 7.2, 3.0])
+        # Chapter 4 (Opt-in): Operational Momentum, Financing & Judicial Risk Dual-Track Cross-Verification
+        if deep_on:
+            _add_sec_h(doc, "四、经营、融资与司法记录对照", "对照公开报道、经营情况和近 12 个月司法记录")
+            chk_rows = [
+                [c.get("dimension", "-"), c.get("media_signal", "-"), c.get("cross_mcp_fact", "-"), c.get("status", "-")]
+                for c in (cc.get("checks") or [])
+                if isinstance(c, Mapping)
+            ]
+            if chk_rows:
+                _add_docx_table(doc, ["核验维度", "媒体侧舆情信号", "经营与司法记录", "核对判定"], chk_rows, [3.2, 3.6, 7.2, 3.0])
 
-        probe_info = cc.get("probe") if isinstance(cc.get("probe"), Mapping) else {}
-        fin_samples = list(probe_info.get("financing_samples") or [])[:5]
-        if fin_samples:
-            _add_docx_table(
-                doc,
-                ["融资轮次", "披露日期", "融资金额", "参与投资方（公开披露）"],
-                [[f.get("round", "-"), f.get("date", "-"), f.get("amount", "-"), f.get("investors", "-")] for f in fin_samples],
-                [2.6, 2.5, 3.4, 8.5],
-            )
+            probe_info = cc.get("probe") if isinstance(cc.get("probe"), Mapping) else {}
+            fin_samples = list(probe_info.get("financing_samples") or [])[:5]
+            if fin_samples:
+                _add_docx_table(
+                    doc,
+                    ["融资轮次", "披露日期", "融资金额", "参与投资方（公开披露）"],
+                    [[f.get("round", "-"), f.get("date", "-"), f.get("amount", "-"), f.get("investors", "-")] for f in fin_samples],
+                    [2.6, 2.5, 3.4, 8.5],
+                )
 
-        if dual.get("current_items") or dual.get("historical_items"):
-            cur_txt = "\n".join(f"• {x.get('category', '')}：{x.get('label', '')}" for x in (dual.get("current_items") or [])) or "当前存续及近12个月内未检出新增实质风险"
-            hist_txt = "\n".join(f"• {x.get('category', '')}：{x.get('label', '')}" for x in (dual.get("historical_items") or [])) or "未检出12个月前历史风险记录"
-            _add_docx_table(
-                doc,
-                ["风险时效轨道", f"核查明细（切分点：{dual.get('cutoff_date', '-')} ｜ {wording(str(dual.get('verdict', '-')))}）"],
-                [
-                    ["当前存续 / 近12个月新增（优先核验）", cur_txt],
-                    ["历史已结 / 12个月前记录（背景参考）", hist_txt],
-                ],
-                [4.8, 12.2],
-            )
+            if dual.get("current_items") or dual.get("historical_items"):
+                cur_txt = "\n".join(f"• {x.get('category', '')}：{x.get('label', '')}" for x in (dual.get("current_items") or [])) or "当前存续及近12个月内未检出新增实质风险"
+                hist_txt = "\n".join(f"• {x.get('category', '')}：{x.get('label', '')}" for x in (dual.get("historical_items") or [])) or "未检出12个月前历史风险记录"
+                _add_docx_table(
+                    doc,
+                    ["风险时效轨道", f"核查明细（切分点：{dual.get('cutoff_date', '-')} ｜ {wording(str(dual.get('verdict', '-')))}）"],
+                    [
+                        ["当前存续 / 近12个月新增（优先核验）", cur_txt],
+                        ["历史已结 / 12个月前记录（背景参考）", hist_txt],
+                    ],
+                    [4.8, 12.2],
+                )
 
-        # Chapter 5: Co-occurring Entities & Actionable Tracking Recommendations
-        _add_sec_h(doc, "五、高频共现生态主体与后续定向追踪建议", "识别新闻高频伴生上下游/竞品主体，输出可执行的分层情报监测方案")
+        # Chapter 5 (or 4 when deep_on=False): Co-occurring Entities & Actionable Tracking Recommendations
+        ch_co = "五" if deep_on else "四"
+        ch_app1 = "六" if deep_on else "五"
+        ch_app2 = "七" if deep_on else "六"
+        _add_sec_h(doc, f"{ch_co}、高频共现生态主体与后续定向追踪建议", "识别新闻高频伴生上下游/竞品主体，输出可执行的分层情报监测方案")
         rel_ents = list(feed.get("related_enterprises") or [])[:12]
         if rel_ents:
             _add_docx_table(
@@ -1961,37 +1968,71 @@ def build_info_scenario_docx(
         # Actionable Tracking Recommendations table
         top_topic_name = str(fk.get("top_topic") or "核心主营业务动态")
         top_rel_names = "、".join(str(e.get("name") or "") for e in rel_ents[:3] if e.get("name")) or "头部关联生态方"
-        trend_tags_str = "、".join(str(t) for t in (cc.get("trend_tags") or [])[:4]) or "日常经营与产能动态"
-        rec_rows = [
-            [
-                "权威信源与主议题定向盯盘",
-                f"当前头部议题为「{top_topic_name}」，T1+T2 权威媒体占比 {fk.get('authority_media_share', '-')}",
-                "以周度频率定向监测 T1/T2 财经媒体及官方披露渠道，过滤低权威聚合转载噪音，优先跟踪重大产品发布与战略签约落地。",
-            ],
-            [
-                "近12个月涉诉与负面信号复核",
-                f"全量负面资讯标签 {next((m.get('value') for m in (payload.get('metrics') or []) if '负面' in str(m.get('label') or '')), '-')} 条，司法记录核查：{dual.get('verdict') or '常规监测'}",
-                "对负面/知识产权争议及近 12 个月新增裁判文书、法院公告与开庭动态逐项核验原被告角色与涉案标的，剥离历史已结陈案干扰。",
-            ],
-            [
-                "经营与融资事件核对",
-                f"经营侧检出近期动向（{trend_tags_str}）与历史融资 {cc.get('financing_count', 0)} 轮",
-                "将外部扩产、签约及融资报道与工商变更、中标公示及定期财报交叉比对，识别仅停留在公关层面的预期炒作与实质业务增长。",
-            ],
-            [
-                "高频共现生态圈联动监测",
-                f"高频共现主体包括 {top_rel_names}",
-                "将 Top 共现供应链伙伴、大客户与同业竞品纳入同步观察池，提前捕捉产业链订单转移、技术合作升级与专利竞争态势。",
-            ],
-        ]
+        neg_metric_val = next((m.get("value") for m in (payload.get("metrics") or []) if "负面" in str(m.get("label") or "")), "-")
+        if deep_on:
+            trend_tags_str = "、".join(str(t) for t in (cc.get("trend_tags") or [])[:4]) or "日常经营与产能动态"
+            rec_rows = [
+                [
+                    "权威信源与主议题定向盯盘",
+                    f"当前头部议题为「{top_topic_name}」，T1+T2 权威媒体占比 {fk.get('authority_media_share', '-')}",
+                    "以周度频率定向监测 T1/T2 财经媒体及官方披露渠道，过滤低权威聚合转载噪音，优先跟踪重大产品发布与战略签约落地。",
+                ],
+                [
+                    "近12个月涉诉与负面信号复核",
+                    f"全量负面资讯标签 {neg_metric_val} 条，司法记录核查：{dual.get('verdict') or '常规监测'}",
+                    "对负面/知识产权争议及近 12 个月新增裁判文书、法院公告与开庭动态逐项核验原被告角色与涉案标的，剥离历史已结陈案干扰。",
+                ],
+                [
+                    "经营与融资事件核对",
+                    f"经营侧检出近期动向（{trend_tags_str}）与历史融资 {cc.get('financing_count', 0)} 轮",
+                    "将外部扩产、签约及融资报道与工商变更、中标公示及定期财报交叉比对，识别仅停留在公关层面的预期炒作与实质业务增长。",
+                ],
+                [
+                    "高频共现生态圈联动监测",
+                    f"高频共现主体包括 {top_rel_names}",
+                    "将 Top 共现供应链伙伴、大客户与同业竞品纳入同步观察池，提前捕捉产业链订单转移、技术合作升级与专利竞争态势。",
+                ],
+            ]
+        else:
+            rec_rows = [
+                [
+                    "权威信源与主议题定向盯盘",
+                    f"当前头部议题为「{top_topic_name}」，T1+T2 权威媒体占比 {fk.get('authority_media_share', '-')}",
+                    "以周度频率定向监测 T1/T2 财经媒体及官方披露渠道，过滤低权威聚合转载噪音，优先跟踪重大产品发布与战略签约落地。",
+                ],
+                [
+                    "负面舆情信号溯源复核",
+                    f"全量负面资讯标签 {neg_metric_val} 条",
+                    "对负面报道优先溯源首发媒体、官方公告与企业公开回应，核验事件进展、传播范围与同题转载脉络。",
+                ],
+                [
+                    "高频共现生态圈联动监测",
+                    f"高频共现主体包括 {top_rel_names}",
+                    "将 Top 共现供应链伙伴、大客户与同业竞品纳入同步观察池，提前捕捉产业链订单转移、技术合作升级与市场竞争动向。",
+                ],
+            ]
         _add_docx_table(doc, ["优先追踪方向", "数据触发依据", "建议监测动作与复核频次"], rec_rows, [3.6, 5.4, 8.0])
 
         # Appendix 1: Caliber & Boundaries (strictly 口径与边界 ONLY — ZERO hygiene/cleaning disclosure)
         cal = payload.get("caliber") or {}
-        scope_txt = str(cal.get("data_scope") or "企业资讯查询、企业资讯监控、资讯全文检索、资讯主题跟踪及关联经营/司法公开核查。")
-        ref_txt = str(cal.get("reference_basis") or DOMAIN_REF_BASIS)
-        attn_txt = str(cal.get("limit") or "各通道数据来自公开新闻与合规公示渠道，跨通道记录数不可直接相加，重大决策建议核验原文与官方公告。")
-        _add_sec_h(doc, "六、口径与边界", "明确数据范围、公开参考依据与使用边界")
+        scope_txt = str(
+            cal.get("data_scope")
+            or (
+                "企业资讯查询、企业资讯监控、资讯全文检索、资讯主题跟踪及关联经营/司法公开核查。"
+                if deep_on
+                else "企业资讯查询、企业资讯监控、资讯全文检索与资讯主题跟踪。"
+            )
+        )
+        ref_txt = str(cal.get("reference_basis") or (DOMAIN_REF_BASIS if deep_on else DOMAIN_REF_BASIS_BASIC))
+        attn_txt = str(
+            cal.get("limit")
+            or (
+                "各通道数据来自公开新闻与合规公示渠道，跨通道记录数不可直接相加，重大决策建议核验原文与官方公告。"
+                if deep_on
+                else "各通道数据来自公开新闻资讯渠道，跨通道记录数不可直接相加，重大决策建议核验原文与官方公告。"
+            )
+        )
+        _add_sec_h(doc, f"{ch_app1}、口径与边界", "明确数据范围、公开参考依据与使用边界")
         _add_docx_table(
             doc,
             ["口径项", "详细说明"],
@@ -2004,8 +2045,8 @@ def build_info_scenario_docx(
         )
 
         # Appendix 2: Glossary
-        _add_sec_h(doc, "七、指标口径与专业术语注释", "")
-        _add_docx_table(doc, ["专业术语 / 指标", "口径定义与解读提示"], [[t, d] for t, d in DOMAIN_GLOSSARY], [4.2, 12.8])
+        _add_sec_h(doc, f"{ch_app2}、指标口径与专业术语注释", "")
+        _add_docx_table(doc, ["专业术语 / 指标", "口径定义与解读提示"], [[t, d] for t, d in get_domain_glossary(payload)], [4.2, 12.8])
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(output_path))

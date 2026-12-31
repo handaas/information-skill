@@ -1268,13 +1268,13 @@ def build_dry_run_track_bundle(
         {"month": "2026-12", "start": "2026-12-01", "end": "2026-12-08", "count": 38, "partial": True},
     ]
     sample_articles = [
-        {"informationTitle": f"天翼电信联合优必选发布{kw}商用服务新品，首批启动全国门店拓展（样例）", "informationSource": "IT之家", "informationPublishTime": "2026-12-06", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
-        {"informationTitle": f"宇树科技宣布新一代{kw}量产产线投产，年产能迈向万台规模（样例）", "informationSource": "36氪", "informationPublishTime": "2026-11-22", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
-        {"informationTitle": f"智元机器人完成新一轮战略融资，携手华为推进工业场景联合交付（样例）", "informationSource": "财联社", "informationPublishTime": "2026-10-18", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
-        {"informationTitle": f"DeepSeek 持续加码{rels[0]}大模型研发，海天瑞声等产业链标的大涨（样例）", "informationSource": "第一财经", "informationPublishTime": "2026-12-05", "_channel": f"关联专题-{rels[0]}", "_is_related_topic": True, "_topic_keyword": rels[0]},
-        {"informationTitle": f"{kw}供应链成本与灵巧手触觉瓶颈仍是规模商用核心挑战（样例）", "informationSource": "界面新闻", "informationPublishTime": "2026-09-14", "_channel": "月度精选(2026-09)", "_is_related_topic": False, "_topic_keyword": kw},
-        {"informationTitle": f"小鹏{kw}开启小批量试生产，聚焦总装产线巡检与物流分拣（样例）", "informationSource": "证券时报", "informationPublishTime": "2026-08-21", "_channel": "月度精选(2026-08)", "_is_related_topic": False, "_topic_keyword": kw},
-        {"informationTitle": f"工信部发布{kw}行业标准征求意见稿，明确安全与评测规范（样例）", "informationSource": "新华社", "informationPublishTime": "2026-07-12", "_channel": "月度精选(2026-07)", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"天翼电信联合优必选发布{kw}商用服务新品，首批启动全国门店拓展", "informationSource": "IT之家", "informationPublishTime": "2026-12-06", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"宇树科技宣布新一代{kw}量产产线投产，年产能迈向万台规模", "informationSource": "36氪", "informationPublishTime": "2026-11-22", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"智元机器人完成新一轮战略融资，携手华为推进工业场景联合交付", "informationSource": "财联社", "informationPublishTime": "2026-10-18", "_channel": "行业资讯", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"DeepSeek 持续加码{rels[0]}大模型研发，海天瑞声等产业链标的大涨", "informationSource": "第一财经", "informationPublishTime": "2026-12-05", "_channel": f"关联专题-{rels[0]}", "_is_related_topic": True, "_topic_keyword": rels[0]},
+        {"informationTitle": f"{kw}供应链成本与灵巧手触觉瓶颈仍是规模商用核心挑战", "informationSource": "界面新闻", "informationPublishTime": "2026-09-14", "_channel": "月度精选(2026-09)", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"小鹏{kw}开启小批量试生产，聚焦总装产线巡检与物流分拣", "informationSource": "证券时报", "informationPublishTime": "2026-08-21", "_channel": "月度精选(2026-08)", "_is_related_topic": False, "_topic_keyword": kw},
+        {"informationTitle": f"工信部发布{kw}行业标准征求意见稿，明确安全与评测规范", "informationSource": "新华社", "informationPublishTime": "2026-07-12", "_channel": "月度精选(2026-07)", "_is_related_topic": False, "_topic_keyword": kw},
     ]
     model = build_track_intelligence_model(
         keyword=kw,
@@ -1697,7 +1697,7 @@ def build_peer_compare_model(
     full_joined = "、".join(p["name"] for p in peers)
     attn_points = [
         "公开性边界：报道量、经营动向标签、融资与司法记录均取自公开披露渠道，未公开的线下协议、内部经营财务与未上网裁判文书不在覆盖范围内。",
-        "统计口径分层：全量情感统计与12个月月度走势取自全量舆情监控聚合接口；媒体权威占比与共现关联实体基于各企业近期多页新闻样本去重计算。",
+        "统计口径分层：全量情感统计与12个月月度走势取自全量舆情监控聚合统计；媒体权威占比与共现关联实体基于各企业近期多页新闻样本去重计算。",
         "风险记录分类口径：失信被执行人、限制高消费及近12个月新增被执行划入「失信、限高及近期执行」；12个月前立案/结案的历史被执行单列归档，不与当前履约风险混谈。",
         "对比使用边界：五维雷达得分为对标组内相对归一化结果，用于直观比较同行相对强弱势，不代表全行业绝对评级。",
     ]
@@ -1973,7 +1973,7 @@ def build_dry_run_compare_bundle(enterprises: Sequence[str]) -> Dict[str, Any]:
         }
         news_items = [
             {
-                "newsTitle": f"{ent}发布新一代高能量密度电池量产计划（样例）",
+                "newsTitle": f"{ent}发布新一代高能量密度电池量产计划",
                 "newsSource": "财联社",
                 "newsPublishTime": f"{cur_yr}-08-18",
                 "sentimentLabel": "1",
@@ -1982,7 +1982,7 @@ def build_dry_run_compare_bundle(enterprises: Sequence[str]) -> Dict[str, Any]:
                 "_reprint_count": 3 - idx if idx < 2 else 1,
             },
             {
-                "newsTitle": f"{ent}签署海外储能系统战略合作协议（样例）",
+                "newsTitle": f"{ent}签署海外储能系统战略合作协议",
                 "newsSource": "第一财经",
                 "newsPublishTime": f"{cur_yr}-07-24",
                 "sentimentLabel": "1",
@@ -2001,7 +2001,7 @@ def build_dry_run_compare_bundle(enterprises: Sequence[str]) -> Dict[str, Any]:
                 "enterprise": ent,
                 "probed": True,
                 "financing_count": 8 - idx * 2,
-                "financing_samples": [{"round": "定向增发（样例）", "date": f"{cur_yr}-03-10", "amount": f"{50 - idx * 10}亿元", "investors": "示例产业基金"}],
+                "financing_samples": [{"round": "定向增发", "date": f"{cur_yr}-03-10", "amount": f"{50 - idx * 10}亿元", "investors": "示例产业基金"}],
                 "trend_tags": ["近3月人员扩张", "近3月拓展新城市", "近6月异地中标"][: 3 - (idx % 2)],
                 "risk_dual_track": dual,
                 "judicial": {"dishonest": 0, "limited": 0, "enforcement": 2 + idx * 3, "hearings": 40 + idx * 15, "judgements": 30 + idx * 10, "announcements": 12},

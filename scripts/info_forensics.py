@@ -90,7 +90,7 @@ def _build_dry_run_consistency_probe(enterprise: str) -> Dict[str, Any]:
         "probed": True,
         "financing_count": 3,
         "financing_samples": [
-            {"round": "B+轮（样例）", "date": "2025-10-18", "amount": "数亿元人民币", "investors": "示例创投"}
+            {"round": "B+轮", "date": "2025-10-18", "amount": "数亿元人民币", "investors": "示例创投"}
         ],
         "trend_tags": ["近3月人员扩张", "近6月新增融资", "近3月异地中标", "近12月新增资质：企业技术中心"],
         "risk_dual_track": risk_time_split.analyze_risk_bundle_dual(litigation_profile=sample_lp),

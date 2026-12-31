@@ -886,7 +886,7 @@ def build_dry_run_payload(raw: str, keyword_type: str, opts: Mapping[str, Any]) 
         subject["resolve_reason"] = subject_sample["resolve_reason"]
     core = copy.deepcopy(sample.get("core_analysis") or {})
     audits: List[Dict[str, Any]] = []
-    for k, lbl in (("company_news", "企业资讯(样例)"), ("industry_news", "行业资讯(样例)"), ("topic_news", "主题资讯(样例)")):
+    for k, lbl in (("company_news", "企业资讯"), ("industry_news", "行业资讯"), ("topic_news", "主题资讯")):
         if isinstance(core.get(k), list):
             cleaned_ch, aud_ch = clean_info_payload(core[k], dataset=lbl)
             core[k] = cleaned_ch
